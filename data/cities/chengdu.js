@@ -1,11 +1,11 @@
 window.NEW_DATA = {
  "meta": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "city": "成都市",
   "anchor": "春熙路",
   "poolAt": "chengdu",
-  "matrixAt": "2026-11-28 10:53:08",
-  "generatedAt": "2026-11-28 10:58:23",
+  "matrixAt": "2026-11-29 03:29:02",
+  "generatedAt": "2026-11-29 03:34:03",
   "stores": [
    {
     "code": "3450410",

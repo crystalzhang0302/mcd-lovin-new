@@ -1,11 +1,11 @@
 window.NEW_DATA = {
  "meta": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "city": "北京市",
   "anchor": "国贸",
   "poolAt": "beijing",
-  "matrixAt": "2026-11-28 10:49:32",
-  "generatedAt": "2026-11-28 10:58:23",
+  "matrixAt": "2026-11-29 03:25:27",
+  "generatedAt": "2026-11-29 03:34:03",
   "stores": [
    {
     "code": "1950564",
