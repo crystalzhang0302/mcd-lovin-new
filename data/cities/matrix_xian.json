@@ -3,7 +3,7 @@
     "date": "2026-11-29",
     "city": "西安市",
     "anchor": "钟楼",
-    "generatedAt": "2026-11-29 03:33:17",
+    "generatedAt": "2026-11-29 11:06:38",
     "stores": [
       {
         "code": "1960622",
@@ -38,9 +38,9 @@
     ]
   },
   "stats": {
-    "raw_new": 8,
+    "raw_new": 5,
     "dropped_nonfood": [],
-    "items": 7
+    "items": 5
   },
   "items": [
     {
@@ -263,12 +263,12 @@
       "storeCount": 5
     },
     {
-      "name": "蘸酱麦麦脆汁鸡",
-      "price": 18.0,
+      "name": "蘸酱脆皮鸡块8块",
+      "price": 19.9,
       "priceRange": null,
-      "category": "蘸酱炸鸡",
+      "category": "小食拼盘/多人餐",
       "tags": [
-        "蘸酱炸鸡",
+        "上新",
         "蘸酱炸鸡新吃法"
       ],
       "variants": null,
@@ -278,98 +278,8 @@
           "name": "麦当劳西安开元餐厅",
           "distance": 152,
           "address": "东大街解放市场6号首层",
-          "productCode": "9900016078",
-          "price": 18.0
-        },
-        {
-          "code": "1960668",
-          "name": "麦当劳西安北大街餐厅",
-          "distance": 255,
-          "address": "北大街28号",
-          "productCode": "9900016078",
-          "price": 18.0
-        },
-        {
-          "code": "1960602",
-          "name": "麦当劳西安钟鼓楼餐厅",
-          "distance": 296,
-          "address": "西大街1号钟鼓楼广场",
-          "productCode": "9900016078",
-          "price": 18.0
-        }
-      ],
-      "storeCount": 3
-    },
-    {
-      "name": "蘸酱BFF四宫格小食盘",
-      "price": 43.3,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡新吃法"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1960622",
-          "name": "麦当劳西安开元餐厅",
-          "distance": 152,
-          "address": "东大街解放市场6号首层",
-          "productCode": "9900015729",
-          "price": 43.3
-        },
-        {
-          "code": "1960668",
-          "name": "麦当劳西安北大街餐厅",
-          "distance": 255,
-          "address": "北大街28号",
-          "productCode": "9900015729",
-          "price": 43.3
-        },
-        {
-          "code": "1960602",
-          "name": "麦当劳西安钟鼓楼餐厅",
-          "distance": 296,
-          "address": "西大街1号钟鼓楼广场",
-          "productCode": "9900015729",
-          "price": 43.3
-        }
-      ],
-      "storeCount": 3
-    },
-    {
-      "name": "蘸酱脆皮鸡块4块",
-      "price": 11.9,
-      "priceRange": [
-        11.9,
-        19.9
-      ],
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡新吃法"
-      ],
-      "variants": [
-        {
-          "name": "蘸酱脆皮鸡块4块",
-          "code": "9900016099",
-          "price": 11.9
-        },
-        {
-          "name": "蘸酱脆皮鸡块8块",
-          "code": "9900016308",
+          "productCode": "9900016308",
           "price": 19.9
-        }
-      ],
-      "stores": [
-        {
-          "code": "1960622",
-          "name": "麦当劳西安开元餐厅",
-          "distance": 152,
-          "address": "东大街解放市场6号首层",
-          "productCode": "9900016099",
-          "price": 11.9
         }
       ],
       "storeCount": 1

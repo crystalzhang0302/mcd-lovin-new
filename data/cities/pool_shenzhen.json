@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 03:27:18",
+  "generated_at": "2026-11-29 10:59:13",
   "date": "2026-11-29",
   "anchor": {
     "city": "深圳市",
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 123,
-    "tagged_new": 13,
+    "menu_total": 117,
+    "tagged_new": 14,
     "non_food_dropped": 5,
-    "food_new": 8,
-    "after_fold": 8
+    "food_new": 9,
+    "after_fold": 9
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -106,6 +106,17 @@
       "tags": [
         "上新",
         "灰焰"
+      ]
+    },
+    {
+      "code": "521917",
+      "name": "泷愿成真麦旋风——大米风味",
+      "price_fen": 1650,
+      "price_yuan": 16.5,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
       ]
     },
     {

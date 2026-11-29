@@ -3,7 +3,7 @@
     "date": "2026-11-29",
     "city": "重庆市",
     "anchor": "解放碑",
-    "generatedAt": "2026-11-29 03:32:33",
+    "generatedAt": "2026-11-29 11:05:34",
     "stores": [
       {
         "code": "3450149",
@@ -38,12 +38,12 @@
     ]
   },
   "stats": {
-    "raw_new": 3,
+    "raw_new": 4,
     "dropped_nonfood": [
       "旋旋水手帽",
       "旋旋星愿贴"
     ],
-    "items": 1
+    "items": 2
   },
   "items": [
     {
@@ -100,6 +100,28 @@
         }
       ],
       "storeCount": 5
+    },
+    {
+      "name": "韩式甜辣酱鸡块8块",
+      "price": 33.0,
+      "priceRange": null,
+      "category": "小食拼盘/多人餐",
+      "tags": [
+        "上新",
+        "韩式风味"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3450149",
+          "name": "麦当劳重庆金鹰财富中心餐厅",
+          "distance": 73,
+          "address": "解放碑邹容路82号负一层",
+          "productCode": "9900015726",
+          "price": 33.0
+        }
+      ],
+      "storeCount": 1
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 03:25:44",
+  "generated_at": "2026-11-29 10:57:19",
   "date": "2026-11-29",
   "anchor": {
     "city": "广州市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 102,
-    "tagged_new": 8,
+    "menu_total": 107,
+    "tagged_new": 9,
     "non_food_dropped": 4,
-    "food_new": 3,
-    "after_fold": 3
+    "food_new": 4,
+    "after_fold": 4
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -28,31 +28,43 @@
   ],
   "pool": [
     {
-      "code": "9900005462",
-      "name": "板烧鸡腿堡三件套",
-      "price_fen": 3450,
-      "price_yuan": 34.5,
+      "code": "522016",
+      "name": "海陆双全堡",
+      "price_fen": 2550,
+      "price_yuan": 25.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "全新海陆双全来袭"
+      ]
+    },
+    {
+      "code": "9900015008",
+      "name": "酥酥多笋卷三件套",
+      "price_fen": 3200,
+      "price_yuan": 32.0,
       "category": "鸡肉汉堡/卷",
       "tags": [
         "套餐",
-        "新升级",
-        "更多汁"
+        "全新升级",
+        "川香风味"
+      ]
+    },
+    {
+      "code": "522032",
+      "name": "酥酥多笋卷",
+      "price_fen": 2100,
+      "price_yuan": 21.0,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "单品",
+        "全新升级",
+        "川香风味"
       ]
     },
     {
       "code": "521917",
       "name": "泷愿成真麦旋风——大米风味",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ]
-    },
-    {
-      "code": "521836",
-      "name": "柠檬脆脆麦旋风",
       "price_fen": 1650,
       "price_yuan": 16.5,
       "category": "小食甜品/其他",

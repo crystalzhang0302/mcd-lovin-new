@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 03:29:15",
+  "generated_at": "2026-11-29 11:01:38",
   "date": "2026-11-29",
   "anchor": {
     "city": "杭州市",
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 118,
+    "menu_total": 117,
     "tagged_new": 6,
     "non_food_dropped": 0,
     "food_new": 6,

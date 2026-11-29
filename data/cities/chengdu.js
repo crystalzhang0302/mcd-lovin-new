@@ -4,8 +4,8 @@ window.NEW_DATA = {
   "city": "成都市",
   "anchor": "春熙路",
   "poolAt": "chengdu",
-  "matrixAt": "2026-11-29 03:29:02",
-  "generatedAt": "2026-11-29 03:34:03",
+  "matrixAt": "2026-11-29 11:01:23",
+  "generatedAt": "2026-11-29 11:07:35",
   "stores": [
    {
     "code": "3450410",
