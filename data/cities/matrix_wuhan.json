@@ -3,7 +3,7 @@
     "date": "2026-11-30",
     "city": "武汉市",
     "anchor": "江汉路",
-    "generatedAt": "2026-11-30 04:01:43",
+    "generatedAt": "2026-11-30 12:24:50",
     "stores": [
       {
         "code": "1960008",
@@ -716,17 +716,9 @@
           "address": "中山大道888号新佳丽广场负一楼happy站台",
           "productCode": "521836",
           "price": 16.5
-        },
-        {
-          "code": "1960258",
-          "name": "麦当劳武汉民众乐园餐厅",
-          "distance": 610,
-          "address": "中山大道704号",
-          "productCode": "521836",
-          "price": 16.5
         }
       ],
-      "storeCount": 2
+      "storeCount": 1
     }
   ]
 }
