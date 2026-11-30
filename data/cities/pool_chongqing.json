@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 11:05:05",
-  "date": "2026-11-29",
+  "generated_at": "2026-11-30 04:02:02",
+  "date": "2026-11-30",
   "anchor": {
     "city": "重庆市",
     "keyword": "解放碑"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 90,
-    "tagged_new": 4,
+    "menu_total": 103,
+    "tagged_new": 10,
     "non_food_dropped": 2,
-    "food_new": 2,
-    "after_fold": 2
+    "food_new": 8,
+    "after_fold": 6
   },
   "dropped_non_food": [
     "旋旋水手帽",
@@ -26,14 +26,42 @@
   ],
   "pool": [
     {
-      "code": "9900015726",
-      "name": "韩式甜辣酱鸡块",
-      "price_fen": 3300,
-      "price_yuan": 33.0,
-      "category": "小食拼盘/多人餐",
+      "code": "9900016937",
+      "name": "蘸酱麦辣鸡翅",
+      "price_fen": 1850,
+      "price_yuan": 18.5,
+      "category": "人气热卖",
       "tags": [
-        "上新",
-        "韩式风味"
+        "蘸酱炸鸡上新"
+      ],
+      "variants": [
+        "蘸酱麦辣鸡翅",
+        "蘸酱麦辣鸡翅"
+      ]
+    },
+    {
+      "code": "9900016953",
+      "name": "蘸酱BFF四宫格小食盘",
+      "price_fen": 6400,
+      "price_yuan": 64.0,
+      "category": "人气热卖",
+      "tags": [
+        "蘸酱炸鸡新吃法"
+      ],
+      "variants": [
+        "蘸酱BFF四宫格小食盘",
+        "蘸酱BFF四宫格小食盘"
+      ]
+    },
+    {
+      "code": "9900016940",
+      "name": "蘸酱麦麦脆汁鸡",
+      "price_fen": 1900,
+      "price_yuan": 19.0,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
       ]
     },
     {
@@ -46,6 +74,28 @@
         "套餐",
         "新升级",
         "更多汁"
+      ]
+    },
+    {
+      "code": "522081",
+      "name": "经典布朗尼风味麦旋风",
+      "price_fen": 1750,
+      "price_yuan": 17.5,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "冬日限定"
+      ]
+    },
+    {
+      "code": "522074",
+      "name": "苹果橙子热饮",
+      "price_fen": 1450,
+      "price_yuan": 14.5,
+      "category": "饮品",
+      "tags": [
+        "上新",
+        "双重果香"
       ]
     }
   ]

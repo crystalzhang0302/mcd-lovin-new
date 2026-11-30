@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29 11:00:26",
-  "date": "2026-11-29",
+  "generated_at": "2026-11-30 03:56:41",
+  "date": "2026-11-30",
   "anchor": {
     "city": "成都市",
     "keyword": "春熙路"
@@ -14,38 +14,66 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 117,
-    "tagged_new": 9,
+    "menu_total": 112,
+    "tagged_new": 12,
     "non_food_dropped": 0,
-    "food_new": 9,
-    "after_fold": 8
+    "food_new": 12,
+    "after_fold": 12
   },
   "dropped_non_food": [],
   "pool": [
     {
-      "code": "9900016308",
-      "name": "蘸酱脆皮鸡块",
-      "price_fen": 1990,
-      "price_yuan": 19.9,
-      "category": "小食拼盘/多人餐",
+      "code": "9900016936",
+      "name": "蘸酱炸鸡三选一",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "人气热卖",
       "tags": [
-        "上新",
-        "蘸酱炸鸡新吃法"
-      ],
-      "variants": [
-        "蘸酱脆皮鸡块8块",
-        "蘸酱脆皮鸡块4块"
+        "蘸酱炸鸡上新"
       ]
     },
     {
-      "code": "9900016078",
+      "code": "9900016938",
+      "name": "蘸蘸脆鸡柳3重奏",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016939",
+      "name": "蘸酱麦辣大四角",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016941",
+      "name": "蘸酱麦辣鸡翅",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016940",
       "name": "蘸酱麦麦脆汁鸡",
       "price_fen": 1800,
       "price_yuan": 18.0,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
-        "蘸酱炸鸡新吃法"
+        "蘸酱炸鸡上新"
       ]
     },
     {
@@ -60,14 +88,25 @@
       ]
     },
     {
-      "code": "522016",
-      "name": "海陆双全堡",
-      "price_fen": 2500,
-      "price_yuan": 25.0,
+      "code": "517047",
+      "name": "好好吃饭一人食",
+      "price_fen": 3990,
+      "price_yuan": 39.9,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "整整五件套"
+      ]
+    },
+    {
+      "code": "515295",
+      "name": "双层脆鸡堡",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
       "category": "鸡肉汉堡/卷",
       "tags": [
         "上新",
-        "全新海陆双全来袭"
+        "特惠"
       ]
     },
     {
@@ -83,27 +122,14 @@
       ]
     },
     {
-      "code": "9900015008",
-      "name": "酥酥多笋卷三件套",
-      "price_fen": 3200,
-      "price_yuan": 32.0,
-      "category": "鸡肉汉堡/卷",
+      "code": "522081",
+      "name": "经典布朗尼风味麦旋风",
+      "price_fen": 1650,
+      "price_yuan": 16.5,
+      "category": "小食甜品/其他",
       "tags": [
-        "套餐",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
-      "code": "522032",
-      "name": "酥酥多笋卷",
-      "price_fen": 2100,
-      "price_yuan": 21.0,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "单品",
-        "全新升级",
-        "川香风味"
+        "上新",
+        "第二份半价"
       ]
     },
     {
@@ -115,6 +141,17 @@
       "tags": [
         "上新",
         "第二份半价"
+      ]
+    },
+    {
+      "code": "522074",
+      "name": "苹果橙子热饮",
+      "price_fen": 990,
+      "price_yuan": 9.9,
+      "category": "饮品",
+      "tags": [
+        "上新",
+        "双重果香"
       ]
     }
   ]

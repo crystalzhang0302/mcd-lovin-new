@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "city": "嘉兴市",
     "anchor": "月河历史街区",
-    "generatedAt": "2026-11-29 11:07:35",
+    "generatedAt": "2026-11-30 04:05:06",
     "stores": [
       {
         "code": "3330756",
@@ -38,13 +38,336 @@
     ]
   },
   "stats": {
-    "raw_new": 5,
+    "raw_new": 14,
     "dropped_nonfood": [
       "旋旋水手帽"
     ],
-    "items": 4
+    "items": 13
   },
   "items": [
+    {
+      "name": "苹果橙子热饮",
+      "price": 9.9,
+      "priceRange": null,
+      "category": "饮品",
+      "tags": [
+        "上新",
+        "双重果香"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330756",
+          "name": "麦当劳嘉兴南湖区华庭街餐厅",
+          "distance": 251,
+          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
+          "productCode": "522074",
+          "price": 9.9
+        },
+        {
+          "code": "3330325",
+          "name": "麦当劳嘉兴戴梦得餐厅",
+          "distance": 1316,
+          "address": "禾兴南路520号",
+          "productCode": "522074",
+          "price": 9.9
+        },
+        {
+          "code": "3330749",
+          "name": "麦当劳嘉兴中山东路餐厅",
+          "distance": 2408,
+          "address": "中山东路",
+          "productCode": "522074",
+          "price": 9.9
+        },
+        {
+          "code": "3330225",
+          "name": "麦当劳嘉兴中山西路得来速餐厅",
+          "distance": 2959,
+          "address": "中山西路50号",
+          "productCode": "522074",
+          "price": 9.9
+        },
+        {
+          "code": "3330625",
+          "name": "麦当劳嘉兴南湖区合乐城餐厅",
+          "distance": 3476,
+          "address": "东栅街道合乐城B区内一层 B-129B号 ",
+          "productCode": "522074",
+          "price": 9.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "双层脆鸡堡",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "特惠"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330756",
+          "name": "麦当劳嘉兴南湖区华庭街餐厅",
+          "distance": 251,
+          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
+          "productCode": "515295",
+          "price": 11.9
+        },
+        {
+          "code": "3330325",
+          "name": "麦当劳嘉兴戴梦得餐厅",
+          "distance": 1316,
+          "address": "禾兴南路520号",
+          "productCode": "515295",
+          "price": 11.9
+        },
+        {
+          "code": "3330749",
+          "name": "麦当劳嘉兴中山东路餐厅",
+          "distance": 2408,
+          "address": "中山东路",
+          "productCode": "515295",
+          "price": 11.9
+        },
+        {
+          "code": "3330225",
+          "name": "麦当劳嘉兴中山西路得来速餐厅",
+          "distance": 2959,
+          "address": "中山西路50号",
+          "productCode": "515295",
+          "price": 11.9
+        },
+        {
+          "code": "3330625",
+          "name": "麦当劳嘉兴南湖区合乐城餐厅",
+          "distance": 3476,
+          "address": "东栅街道合乐城B区内一层 B-129B号 ",
+          "productCode": "515295",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "蘸酱炸鸡三选一",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "人气热卖",
+      "tags": [
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330756",
+          "name": "麦当劳嘉兴南湖区华庭街餐厅",
+          "distance": 251,
+          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
+          "productCode": "9900016936",
+          "price": 11.9
+        },
+        {
+          "code": "3330325",
+          "name": "麦当劳嘉兴戴梦得餐厅",
+          "distance": 1316,
+          "address": "禾兴南路520号",
+          "productCode": "9900016936",
+          "price": 11.9
+        },
+        {
+          "code": "3330749",
+          "name": "麦当劳嘉兴中山东路餐厅",
+          "distance": 2408,
+          "address": "中山东路",
+          "productCode": "9900016936",
+          "price": 11.9
+        },
+        {
+          "code": "3330225",
+          "name": "麦当劳嘉兴中山西路得来速餐厅",
+          "distance": 2959,
+          "address": "中山西路50号",
+          "productCode": "9900016936",
+          "price": 11.9
+        },
+        {
+          "code": "3330625",
+          "name": "麦当劳嘉兴南湖区合乐城餐厅",
+          "distance": 3476,
+          "address": "东栅街道合乐城B区内一层 B-129B号 ",
+          "productCode": "9900016936",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "蘸蘸脆鸡柳3重奏",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330756",
+          "name": "麦当劳嘉兴南湖区华庭街餐厅",
+          "distance": 251,
+          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "3330325",
+          "name": "麦当劳嘉兴戴梦得餐厅",
+          "distance": 1316,
+          "address": "禾兴南路520号",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "3330749",
+          "name": "麦当劳嘉兴中山东路餐厅",
+          "distance": 2408,
+          "address": "中山东路",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "3330225",
+          "name": "麦当劳嘉兴中山西路得来速餐厅",
+          "distance": 2959,
+          "address": "中山西路50号",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "3330625",
+          "name": "麦当劳嘉兴南湖区合乐城餐厅",
+          "distance": 3476,
+          "address": "东栅街道合乐城B区内一层 B-129B号 ",
+          "productCode": "9900016938",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "蘸酱麦辣大四角",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330756",
+          "name": "麦当劳嘉兴南湖区华庭街餐厅",
+          "distance": 251,
+          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
+          "productCode": "9900016939",
+          "price": 11.9
+        },
+        {
+          "code": "3330325",
+          "name": "麦当劳嘉兴戴梦得餐厅",
+          "distance": 1316,
+          "address": "禾兴南路520号",
+          "productCode": "9900016939",
+          "price": 11.9
+        },
+        {
+          "code": "3330749",
+          "name": "麦当劳嘉兴中山东路餐厅",
+          "distance": 2408,
+          "address": "中山东路",
+          "productCode": "9900016939",
+          "price": 11.9
+        },
+        {
+          "code": "3330225",
+          "name": "麦当劳嘉兴中山西路得来速餐厅",
+          "distance": 2959,
+          "address": "中山西路50号",
+          "productCode": "9900016939",
+          "price": 11.9
+        },
+        {
+          "code": "3330625",
+          "name": "麦当劳嘉兴南湖区合乐城餐厅",
+          "distance": 3476,
+          "address": "东栅街道合乐城B区内一层 B-129B号 ",
+          "productCode": "9900016939",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "蘸酱麦辣鸡翅",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330756",
+          "name": "麦当劳嘉兴南湖区华庭街餐厅",
+          "distance": 251,
+          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
+          "productCode": "9900016941",
+          "price": 11.9
+        },
+        {
+          "code": "3330325",
+          "name": "麦当劳嘉兴戴梦得餐厅",
+          "distance": 1316,
+          "address": "禾兴南路520号",
+          "productCode": "9900016941",
+          "price": 11.9
+        },
+        {
+          "code": "3330749",
+          "name": "麦当劳嘉兴中山东路餐厅",
+          "distance": 2408,
+          "address": "中山东路",
+          "productCode": "9900016941",
+          "price": 11.9
+        },
+        {
+          "code": "3330225",
+          "name": "麦当劳嘉兴中山西路得来速餐厅",
+          "distance": 2959,
+          "address": "中山西路50号",
+          "productCode": "9900016941",
+          "price": 11.9
+        },
+        {
+          "code": "3330625",
+          "name": "麦当劳嘉兴南湖区合乐城餐厅",
+          "distance": 3476,
+          "address": "东栅街道合乐城B区内一层 B-129B号 ",
+          "productCode": "9900016941",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 5
+    },
     {
       "name": "酥酥多笋卷",
       "price": 20.5,
@@ -96,60 +419,6 @@
           "address": "东栅街道合乐城B区内一层 B-129B号 ",
           "productCode": "522032",
           "price": 20.5
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "海陆双全堡",
-      "price": 25.5,
-      "priceRange": null,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "上新",
-        "全新海陆双全来袭"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3330756",
-          "name": "麦当劳嘉兴南湖区华庭街餐厅",
-          "distance": 251,
-          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
-          "productCode": "522016",
-          "price": 25.5
-        },
-        {
-          "code": "3330325",
-          "name": "麦当劳嘉兴戴梦得餐厅",
-          "distance": 1316,
-          "address": "禾兴南路520号",
-          "productCode": "522016",
-          "price": 25.5
-        },
-        {
-          "code": "3330749",
-          "name": "麦当劳嘉兴中山东路餐厅",
-          "distance": 2408,
-          "address": "中山东路",
-          "productCode": "522016",
-          "price": 25.5
-        },
-        {
-          "code": "3330225",
-          "name": "麦当劳嘉兴中山西路得来速餐厅",
-          "distance": 2959,
-          "address": "中山西路50号",
-          "productCode": "522016",
-          "price": 25.5
-        },
-        {
-          "code": "3330625",
-          "name": "麦当劳嘉兴南湖区合乐城餐厅",
-          "distance": 3476,
-          "address": "东栅街道合乐城B区内一层 B-129B号 ",
-          "productCode": "522016",
-          "price": 25.5
         }
       ],
       "storeCount": 5
@@ -263,6 +532,206 @@
         }
       ],
       "storeCount": 5
+    },
+    {
+      "name": "好好吃饭一人食",
+      "price": 39.9,
+      "priceRange": null,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "整整五件套"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330756",
+          "name": "麦当劳嘉兴南湖区华庭街餐厅",
+          "distance": 251,
+          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "3330325",
+          "name": "麦当劳嘉兴戴梦得餐厅",
+          "distance": 1316,
+          "address": "禾兴南路520号",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "3330749",
+          "name": "麦当劳嘉兴中山东路餐厅",
+          "distance": 2408,
+          "address": "中山东路",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "3330225",
+          "name": "麦当劳嘉兴中山西路得来速餐厅",
+          "distance": 2959,
+          "address": "中山西路50号",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "3330625",
+          "name": "麦当劳嘉兴南湖区合乐城餐厅",
+          "distance": 3476,
+          "address": "东栅街道合乐城B区内一层 B-129B号 ",
+          "productCode": "517047",
+          "price": 39.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "蘸酱BFF四宫格小食盘",
+      "price": 42.8,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡新吃法"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330756",
+          "name": "麦当劳嘉兴南湖区华庭街餐厅",
+          "distance": 251,
+          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
+          "productCode": "9900015729",
+          "price": 42.8
+        },
+        {
+          "code": "3330325",
+          "name": "麦当劳嘉兴戴梦得餐厅",
+          "distance": 1316,
+          "address": "禾兴南路520号",
+          "productCode": "9900015729",
+          "price": 42.8
+        },
+        {
+          "code": "3330749",
+          "name": "麦当劳嘉兴中山东路餐厅",
+          "distance": 2408,
+          "address": "中山东路",
+          "productCode": "9900015729",
+          "price": 42.8
+        },
+        {
+          "code": "3330225",
+          "name": "麦当劳嘉兴中山西路得来速餐厅",
+          "distance": 2959,
+          "address": "中山西路50号",
+          "productCode": "9900015729",
+          "price": 42.8
+        },
+        {
+          "code": "3330625",
+          "name": "麦当劳嘉兴南湖区合乐城餐厅",
+          "distance": 3476,
+          "address": "东栅街道合乐城B区内一层 B-129B号 ",
+          "productCode": "9900015729",
+          "price": 42.8
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "经典布朗尼风味麦旋风",
+      "price": 16.0,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330756",
+          "name": "麦当劳嘉兴南湖区华庭街餐厅",
+          "distance": 251,
+          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
+          "productCode": "522081",
+          "price": 16.0
+        },
+        {
+          "code": "3330325",
+          "name": "麦当劳嘉兴戴梦得餐厅",
+          "distance": 1316,
+          "address": "禾兴南路520号",
+          "productCode": "522081",
+          "price": 16.0
+        },
+        {
+          "code": "3330749",
+          "name": "麦当劳嘉兴中山东路餐厅",
+          "distance": 2408,
+          "address": "中山东路",
+          "productCode": "522081",
+          "price": 16.0
+        },
+        {
+          "code": "3330225",
+          "name": "麦当劳嘉兴中山西路得来速餐厅",
+          "distance": 2959,
+          "address": "中山西路50号",
+          "productCode": "522081",
+          "price": 16.0
+        }
+      ],
+      "storeCount": 4
+    },
+    {
+      "name": "蘸酱麦麦脆汁鸡",
+      "price": 18.0,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330756",
+          "name": "麦当劳嘉兴南湖区华庭街餐厅",
+          "distance": 251,
+          "address": "华庭街购物中心N区营业用房N118、N233号商铺",
+          "productCode": "9900016940",
+          "price": 18.0
+        },
+        {
+          "code": "3330749",
+          "name": "麦当劳嘉兴中山东路餐厅",
+          "distance": 2408,
+          "address": "中山东路",
+          "productCode": "9900016940",
+          "price": 18.0
+        },
+        {
+          "code": "3330225",
+          "name": "麦当劳嘉兴中山西路得来速餐厅",
+          "distance": 2959,
+          "address": "中山西路50号",
+          "productCode": "9900016940",
+          "price": 18.0
+        },
+        {
+          "code": "3330625",
+          "name": "麦当劳嘉兴南湖区合乐城餐厅",
+          "distance": 3476,
+          "address": "东栅街道合乐城B区内一层 B-129B号 ",
+          "productCode": "9900016940",
+          "price": 18.0
+        }
+      ],
+      "storeCount": 4
     }
   ]
 }
