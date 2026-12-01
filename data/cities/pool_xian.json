@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30 12:26:39",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-01 11:36:31",
+  "date": "2026-12-01",
   "anchor": {
     "city": "西安市",
     "keyword": "钟楼"
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 112,
+    "menu_total": 117,
     "tagged_new": 13,
     "non_food_dropped": 0,
     "food_new": 13,

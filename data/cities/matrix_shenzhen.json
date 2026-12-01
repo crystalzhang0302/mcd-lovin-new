@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "city": "深圳市",
     "anchor": "华强北",
-    "generatedAt": "2026-11-30 12:18:54",
+    "generatedAt": "2026-12-01 11:28:40",
     "stores": [
       {
         "code": "1421180",
@@ -154,6 +154,114 @@
           "address": "华强北上步工业区102栋部分一层、部分二层",
           "productCode": "515295",
           "price": 11.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "泷愿成真麦旋风——大米风味",
+      "price": 16.5,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1421180",
+          "name": "麦当劳深圳华强北茂业餐厅",
+          "distance": 127,
+          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
+          "productCode": "521917",
+          "price": 16.5
+        },
+        {
+          "code": "1420245",
+          "name": "麦当劳深圳振中路餐厅",
+          "distance": 169,
+          "address": "华强北路华强广场1栋101建筑物的一部分",
+          "productCode": "521917",
+          "price": 16.5
+        },
+        {
+          "code": "1420609",
+          "name": "麦当劳深圳中航城君尚餐厅",
+          "distance": 316,
+          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
+          "productCode": "521917",
+          "price": 16.5
+        },
+        {
+          "code": "1420416",
+          "name": "麦当劳深圳中航路餐厅",
+          "distance": 385,
+          "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
+          "productCode": "521917",
+          "price": 16.5
+        },
+        {
+          "code": "1420077",
+          "name": "麦当劳深圳华强北餐厅",
+          "distance": 430,
+          "address": "华强北上步工业区102栋部分一层、部分二层",
+          "productCode": "521917",
+          "price": 16.5
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "经典布朗尼风味麦旋风",
+      "price": 16.5,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1421180",
+          "name": "麦当劳深圳华强北茂业餐厅",
+          "distance": 127,
+          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1420245",
+          "name": "麦当劳深圳振中路餐厅",
+          "distance": 169,
+          "address": "华强北路华强广场1栋101建筑物的一部分",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1420609",
+          "name": "麦当劳深圳中航城君尚餐厅",
+          "distance": 316,
+          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1420416",
+          "name": "麦当劳深圳中航路餐厅",
+          "distance": 385,
+          "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1420077",
+          "name": "麦当劳深圳华强北餐厅",
+          "distance": 430,
+          "address": "华强北上步工业区102栋部分一层、部分二层",
+          "productCode": "522081",
+          "price": 16.5
         }
       ],
       "storeCount": 5
@@ -376,98 +484,6 @@
         }
       ],
       "storeCount": 5
-    },
-    {
-      "name": "泷愿成真麦旋风——大米风味",
-      "price": 16.5,
-      "priceRange": null,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1421180",
-          "name": "麦当劳深圳华强北茂业餐厅",
-          "distance": 127,
-          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-          "productCode": "521917",
-          "price": 16.5
-        },
-        {
-          "code": "1420245",
-          "name": "麦当劳深圳振中路餐厅",
-          "distance": 169,
-          "address": "华强北路华强广场1栋101建筑物的一部分",
-          "productCode": "521917",
-          "price": 16.5
-        },
-        {
-          "code": "1420609",
-          "name": "麦当劳深圳中航城君尚餐厅",
-          "distance": 316,
-          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
-          "productCode": "521917",
-          "price": 16.5
-        },
-        {
-          "code": "1420077",
-          "name": "麦当劳深圳华强北餐厅",
-          "distance": 430,
-          "address": "华强北上步工业区102栋部分一层、部分二层",
-          "productCode": "521917",
-          "price": 16.5
-        }
-      ],
-      "storeCount": 4
-    },
-    {
-      "name": "经典布朗尼风味麦旋风",
-      "price": 16.5,
-      "priceRange": null,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1421180",
-          "name": "麦当劳深圳华强北茂业餐厅",
-          "distance": 127,
-          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1420245",
-          "name": "麦当劳深圳振中路餐厅",
-          "distance": 169,
-          "address": "华强北路华强广场1栋101建筑物的一部分",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1420609",
-          "name": "麦当劳深圳中航城君尚餐厅",
-          "distance": 316,
-          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1420077",
-          "name": "麦当劳深圳华强北餐厅",
-          "distance": 430,
-          "address": "华强北上步工业区102栋部分一层、部分二层",
-          "productCode": "522081",
-          "price": 16.5
-        }
-      ],
-      "storeCount": 4
     },
     {
       "name": "蘸酱炸鸡三选一",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30 12:27:56",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-01 11:37:34",
+  "date": "2026-12-01",
   "anchor": {
     "city": "嘉兴市",
     "keyword": "月河历史街区"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 107,
-    "tagged_new": 14,
+    "menu_total": 99,
+    "tagged_new": 11,
     "non_food_dropped": 1,
-    "food_new": 13,
-    "after_fold": 13
+    "food_new": 10,
+    "after_fold": 10
   },
   "dropped_non_food": [
     "旋旋水手帽"
@@ -68,17 +68,6 @@
       ]
     },
     {
-      "code": "9900016940",
-      "name": "蘸酱麦麦脆汁鸡",
-      "price_fen": 1800,
-      "price_yuan": 18.0,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
       "price_fen": 4280,
@@ -121,30 +110,6 @@
         "套餐",
         "新升级",
         "更多汁"
-      ]
-    },
-    {
-      "code": "9900015008",
-      "name": "酥酥多笋卷三件套",
-      "price_fen": 3150,
-      "price_yuan": 31.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
-      "code": "522032",
-      "name": "酥酥多笋卷",
-      "price_fen": 2050,
-      "price_yuan": 20.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "单品",
-        "全新升级",
-        "川香风味"
       ]
     },
     {
