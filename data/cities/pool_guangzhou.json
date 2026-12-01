@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 11:25:23",
+  "generated_at": "2026-12-01 19:51:12",
   "date": "2026-12-01",
   "anchor": {
     "city": "广州市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 124,
-    "tagged_new": 20,
+    "menu_total": 88,
+    "tagged_new": 17,
     "non_food_dropped": 5,
-    "food_new": 14,
-    "after_fold": 14
+    "food_new": 11,
+    "after_fold": 11
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -128,60 +128,25 @@
       ]
     },
     {
-      "code": "9900015008",
-      "name": "酥酥多笋卷三件套",
-      "price_fen": 3200,
-      "price_yuan": 32.0,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
-      "code": "522032",
-      "name": "酥酥多笋卷",
-      "price_fen": 2100,
-      "price_yuan": 21.0,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "单品",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
-      "code": "522081",
-      "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ]
-    },
-    {
-      "code": "521917",
-      "name": "泷愿成真麦旋风——大米风味",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ]
-    },
-    {
       "code": "522074",
       "name": "苹果橙子热饮",
-      "price_fen": 990,
-      "price_yuan": 9.9,
+      "price_fen": 1300,
+      "price_yuan": 13.0,
       "category": "饮品",
       "tags": [
         "上新",
         "双重果香"
+      ]
+    },
+    {
+      "code": "521337",
+      "name": "鲜萃冰咖",
+      "price_fen": 1150,
+      "price_yuan": 11.5,
+      "category": "饮品",
+      "tags": [
+        "冷饮",
+        "冰爽上新"
       ]
     }
   ]

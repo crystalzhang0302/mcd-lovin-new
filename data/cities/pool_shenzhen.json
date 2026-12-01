@@ -1,31 +1,29 @@
 {
-  "generated_at": "2026-12-01 11:27:27",
+  "generated_at": "2026-12-01 19:51:58",
   "date": "2026-12-01",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
   },
   "store": {
-    "storeCode": "1421180",
-    "storeName": "麦当劳深圳华强北茂业餐厅",
-    "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-    "distance_m": 127,
-    "businessStartTime": "08:00",
-    "businessEndTime": "22:00"
+    "storeCode": "1420077",
+    "storeName": "麦当劳深圳华强北餐厅",
+    "address": "华强北上步工业区102栋部分一层、部分二层",
+    "distance_m": 430,
+    "businessStartTime": "00:00",
+    "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 127,
-    "tagged_new": 21,
-    "non_food_dropped": 5,
-    "food_new": 16,
-    "after_fold": 16
+    "menu_total": 72,
+    "tagged_new": 11,
+    "non_food_dropped": 3,
+    "food_new": 8,
+    "after_fold": 8
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
     "麦当劳联名徽章",
-    "麦当劳联名复古棒球帽",
-    "旋旋水手帽",
-    "旋旋星愿贴"
+    "旋旋水手帽"
   ],
   "pool": [
     {
@@ -39,30 +37,8 @@
       ]
     },
     {
-      "code": "9900016938",
-      "name": "蘸蘸脆鸡柳3重奏",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
       "code": "9900016939",
       "name": "蘸酱麦辣大四角",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016941",
-      "name": "蘸酱麦辣鸡翅",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",
@@ -85,23 +61,12 @@
     {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 4280,
-      "price_yuan": 42.8,
+      "price_fen": 4380,
+      "price_yuan": 43.8,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
         "蘸酱炸鸡新吃法"
-      ]
-    },
-    {
-      "code": "517047",
-      "name": "好好吃饭一人食",
-      "price_fen": 3990,
-      "price_yuan": 39.9,
-      "category": "精选单人餐",
-      "tags": [
-        "上新",
-        "整整五件套"
       ]
     },
     {
@@ -128,82 +93,25 @@
       ]
     },
     {
-      "code": "9900015008",
-      "name": "酥酥多笋卷三件套",
-      "price_fen": 3150,
-      "price_yuan": 31.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
-      "code": "522032",
-      "name": "酥酥多笋卷",
-      "price_fen": 2050,
-      "price_yuan": 20.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "单品",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
-      "code": "522081",
-      "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ]
-    },
-    {
-      "code": "521951",
-      "name": "灰焰圆筒",
-      "price_fen": 500,
-      "price_yuan": 5.0,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "灰焰"
-      ]
-    },
-    {
-      "code": "521917",
-      "name": "泷愿成真麦旋风——大米风味",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ]
-    },
-    {
-      "code": "521836",
-      "name": "柠檬脆脆麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ]
-    },
-    {
       "code": "522074",
       "name": "苹果橙子热饮",
-      "price_fen": 990,
-      "price_yuan": 9.9,
+      "price_fen": 1300,
+      "price_yuan": 13.0,
       "category": "饮品",
       "tags": [
         "上新",
         "双重果香"
+      ]
+    },
+    {
+      "code": "521337",
+      "name": "鲜萃冰咖",
+      "price_fen": 1150,
+      "price_yuan": 11.5,
+      "category": "饮品",
+      "tags": [
+        "冷饮",
+        "冰爽上新"
       ]
     }
   ]
