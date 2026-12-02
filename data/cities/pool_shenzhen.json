@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01 19:51:58",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-02 17:58:28",
+  "date": "2026-12-02",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 72,
-    "tagged_new": 11,
+    "menu_total": 83,
+    "tagged_new": 15,
     "non_food_dropped": 3,
-    "food_new": 8,
-    "after_fold": 8
+    "food_new": 12,
+    "after_fold": 12
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -37,8 +37,8 @@
       ]
     },
     {
-      "code": "9900016939",
-      "name": "蘸酱麦辣大四角",
+      "code": "9900016941",
+      "name": "蘸酱麦辣鸡翅",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",
@@ -61,8 +61,8 @@
     {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 4380,
-      "price_yuan": 43.8,
+      "price_fen": 4280,
+      "price_yuan": 42.8,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
@@ -90,6 +90,49 @@
         "套餐",
         "新升级",
         "更多汁"
+      ]
+    },
+    {
+      "code": "522084",
+      "name": "初号机款炸鸡桶",
+      "price_fen": 6600,
+      "price_yuan": 66.0,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
+      ]
+    },
+    {
+      "code": "522081",
+      "name": "经典布朗尼风味麦旋风",
+      "price_fen": 1650,
+      "price_yuan": 16.5,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ]
+    },
+    {
+      "code": "521917",
+      "name": "泷愿成真麦旋风——大米风味",
+      "price_fen": 1650,
+      "price_yuan": 16.5,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ]
+    },
+    {
+      "code": "521836",
+      "name": "柠檬脆脆麦旋风",
+      "price_fen": 1650,
+      "price_yuan": 16.5,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
       ]
     },
     {

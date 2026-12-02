@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "city": "西安市",
     "anchor": "钟楼",
-    "generatedAt": "2026-12-01 19:55:26",
+    "generatedAt": "2026-12-02 18:02:08",
     "stores": [
       {
         "code": "1960622",
@@ -20,9 +20,9 @@
     ]
   },
   "stats": {
-    "raw_new": 12,
+    "raw_new": 14,
     "dropped_nonfood": [],
-    "items": 12
+    "items": 14
   },
   "items": [
     {
@@ -266,6 +266,36 @@
       "storeCount": 2
     },
     {
+      "name": "经典布朗尼风味麦旋风",
+      "price": 16.5,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1960622",
+          "name": "麦当劳西安开元餐厅",
+          "distance": 152,
+          "address": "东大街解放市场6号首层",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1960602",
+          "name": "麦当劳西安钟鼓楼餐厅",
+          "distance": 296,
+          "address": "西大街1号钟鼓楼广场",
+          "productCode": "522081",
+          "price": 16.5
+        }
+      ],
+      "storeCount": 2
+    },
+    {
       "name": "蘸酱麦麦脆汁鸡",
       "price": 18.0,
       "priceRange": null,
@@ -382,6 +412,35 @@
           "address": "西大街1号钟鼓楼广场",
           "productCode": "9900015729",
           "price": 42.8
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "初号机款炸鸡桶",
+      "price": 66.0,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1960622",
+          "name": "麦当劳西安开元餐厅",
+          "distance": 152,
+          "address": "东大街解放市场6号首层",
+          "productCode": "522084",
+          "price": 66.0
+        },
+        {
+          "code": "1960602",
+          "name": "麦当劳西安钟鼓楼餐厅",
+          "distance": 296,
+          "address": "西大街1号钟鼓楼广场",
+          "productCode": "522084",
+          "price": 66.0
         }
       ],
       "storeCount": 2

@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "city": "广州市",
     "anchor": "体育西路",
-    "generatedAt": "2026-12-01 19:51:40",
+    "generatedAt": "2026-12-02 17:58:03",
     "stores": [
       {
         "code": "1400011",
@@ -20,7 +20,7 @@
     ]
   },
   "stats": {
-    "raw_new": 18,
+    "raw_new": 22,
     "dropped_nonfood": [
       "薯条脆卜卜嘭嘭单肩包",
       "“葱不求人”按摩捶痒痒挠",
@@ -29,7 +29,7 @@
       "麦当劳联名徽章",
       "麦当劳限定丝巾"
     ],
-    "items": 12
+    "items": 16
   },
   "items": [
     {
@@ -362,6 +362,108 @@
         }
       ],
       "storeCount": 2
+    },
+    {
+      "name": "EVA联动套餐",
+      "price": 59.9,
+      "priceRange": null,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400011",
+          "name": "麦当劳广州今日广场餐厅",
+          "distance": 82,
+          "address": "体育西路77号首层及二层",
+          "productCode": "517043",
+          "price": 59.9
+        },
+        {
+          "code": "1400489",
+          "name": "麦当劳广州富力盈通餐厅",
+          "distance": 563,
+          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
+          "productCode": "517043",
+          "price": 59.9
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "初号机款炸鸡桶",
+      "price": 66.0,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400011",
+          "name": "麦当劳广州今日广场餐厅",
+          "distance": 82,
+          "address": "体育西路77号首层及二层",
+          "productCode": "522084",
+          "price": 66.0
+        },
+        {
+          "code": "1400489",
+          "name": "麦当劳广州富力盈通餐厅",
+          "distance": 563,
+          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
+          "productCode": "522084",
+          "price": 66.0
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "泷愿成真麦旋风——大米风味",
+      "price": 16.5,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400011",
+          "name": "麦当劳广州今日广场餐厅",
+          "distance": 82,
+          "address": "体育西路77号首层及二层",
+          "productCode": "521917",
+          "price": 16.5
+        }
+      ],
+      "storeCount": 1
+    },
+    {
+      "name": "经典布朗尼风味麦旋风",
+      "price": 16.5,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400011",
+          "name": "麦当劳广州今日广场餐厅",
+          "distance": 82,
+          "address": "体育西路77号首层及二层",
+          "productCode": "522081",
+          "price": 16.5
+        }
+      ],
+      "storeCount": 1
     },
     {
       "name": "蘸酱麦麦脆汁鸡",

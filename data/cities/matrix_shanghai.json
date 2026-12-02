@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "city": "上海市",
     "anchor": "人民广场",
-    "generatedAt": "2026-12-01 19:50:43",
+    "generatedAt": "2026-12-02 17:56:57",
     "stores": [
       {
         "code": "1450713",
@@ -14,11 +14,11 @@
     ]
   },
   "stats": {
-    "raw_new": 8,
+    "raw_new": 9,
     "dropped_nonfood": [
       "旋旋水手帽"
     ],
-    "items": 6
+    "items": 7
   },
   "items": [
     {
@@ -161,6 +161,27 @@
           "address": "南京东路街道西藏中路336号",
           "productCode": "9900015729",
           "price": 43.8
+        }
+      ],
+      "storeCount": 1
+    },
+    {
+      "name": "初号机款炸鸡桶",
+      "price": 66.0,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1450713",
+          "name": "麦当劳上海黄浦华旭国际大厦餐厅",
+          "distance": 144,
+          "address": "南京东路街道西藏中路336号",
+          "productCode": "522084",
+          "price": 66.0
         }
       ],
       "storeCount": 1

@@ -1,11 +1,11 @@
 window.NEW_DATA = {
  "meta": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "city": "重庆市",
   "anchor": "解放碑",
   "poolAt": "chongqing",
   "matrixAt": "2026-12-01 11:36:02",
-  "generatedAt": "2026-12-01 19:55:30",
+  "generatedAt": "2026-12-02 18:02:12",
   "stores": [
    {
     "code": "3450149",

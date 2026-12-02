@@ -1,11 +1,11 @@
 window.NEW_DATA = {
  "meta": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "city": "嘉兴市",
   "anchor": "月河历史街区",
   "poolAt": "jiaxing",
   "matrixAt": "2026-12-01 11:38:25",
-  "generatedAt": "2026-12-01 19:55:30",
+  "generatedAt": "2026-12-02 18:02:12",
   "stores": [
    {
     "code": "3330756",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01 19:55:06",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-02 18:01:47",
+  "date": "2026-12-02",
   "anchor": {
     "city": "西安市",
     "keyword": "钟楼"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 83,
-    "tagged_new": 11,
+    "menu_total": 92,
+    "tagged_new": 13,
     "non_food_dropped": 0,
-    "food_new": 11,
-    "after_fold": 11
+    "food_new": 13,
+    "after_fold": 13
   },
   "dropped_non_food": [],
   "pool": [
@@ -119,6 +119,27 @@
         "套餐",
         "新升级",
         "更多汁"
+      ]
+    },
+    {
+      "code": "522084",
+      "name": "初号机款炸鸡桶",
+      "price_fen": 6600,
+      "price_yuan": 66.0,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
+      ]
+    },
+    {
+      "code": "522081",
+      "name": "经典布朗尼风味麦旋风",
+      "price_fen": 1650,
+      "price_yuan": 16.5,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
       ]
     },
     {

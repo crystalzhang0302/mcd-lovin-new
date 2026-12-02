@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "city": "南京市",
     "anchor": "新街口",
-    "generatedAt": "2026-12-01 19:53:54",
+    "generatedAt": "2026-12-02 18:00:20",
     "stores": [
       {
         "code": "1990043",
@@ -20,9 +20,9 @@
     ]
   },
   "stats": {
-    "raw_new": 12,
+    "raw_new": 14,
     "dropped_nonfood": [],
-    "items": 12
+    "items": 14
   },
   "items": [
     {
@@ -115,6 +115,66 @@
       "storeCount": 2
     },
     {
+      "name": "蘸蘸脆鸡柳3重奏",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990043",
+          "name": "麦当劳南京洪武餐厅",
+          "distance": 519,
+          "address": "洪武路119号",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "9900016938",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "蘸酱麦辣大四角",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990043",
+          "name": "麦当劳南京洪武餐厅",
+          "distance": 519,
+          "address": "洪武路119号",
+          "productCode": "9900016939",
+          "price": 11.9
+        },
+        {
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "9900016939",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 2
+    },
+    {
       "name": "蘸酱麦辣鸡翅",
       "price": 11.9,
       "priceRange": null,
@@ -170,6 +230,67 @@
           "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
           "productCode": "522074",
           "price": 13.0
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "麦辣大四角",
+      "price": 16.0,
+      "priceRange": null,
+      "category": "炸鸡",
+      "tags": [
+        "单品",
+        "惊喜回归",
+        "黄金酥脆"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990043",
+          "name": "麦当劳南京洪武餐厅",
+          "distance": 519,
+          "address": "洪武路119号",
+          "productCode": "522083",
+          "price": 16.0
+        },
+        {
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "522083",
+          "price": 16.0
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "经典布朗尼风味麦旋风",
+      "price": 16.5,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990043",
+          "name": "麦当劳南京洪武餐厅",
+          "distance": 519,
+          "address": "洪武路119号",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "522081",
+          "price": 16.5
         }
       ],
       "storeCount": 2
@@ -236,6 +357,36 @@
       "storeCount": 2
     },
     {
+      "name": "好好吃饭一人食",
+      "price": 39.9,
+      "priceRange": null,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "整整五件套"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990043",
+          "name": "麦当劳南京洪武餐厅",
+          "distance": 519,
+          "address": "洪武路119号",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "517047",
+          "price": 39.9
+        }
+      ],
+      "storeCount": 2
+    },
+    {
       "name": "蘸酱BFF四宫格小食盘",
       "price": 42.8,
       "priceRange": null,
@@ -266,13 +417,12 @@
       "storeCount": 2
     },
     {
-      "name": "蘸蘸脆鸡柳3重奏",
-      "price": 11.9,
+      "name": "初号机款炸鸡桶",
+      "price": 66.0,
       "priceRange": null,
-      "category": "蘸酱炸鸡",
+      "category": "小食甜品/其他",
       "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
+        "上新"
       ],
       "variants": null,
       "stores": [
@@ -281,78 +431,19 @@
           "name": "麦当劳南京洪武餐厅",
           "distance": 519,
           "address": "洪武路119号",
-          "productCode": "9900016938",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 1
-    },
-    {
-      "name": "蘸酱麦辣大四角",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
+          "productCode": "522084",
+          "price": 66.0
+        },
         {
-          "code": "1990043",
-          "name": "麦当劳南京洪武餐厅",
-          "distance": 519,
-          "address": "洪武路119号",
-          "productCode": "9900016939",
-          "price": 11.9
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "522084",
+          "price": 66.0
         }
       ],
-      "storeCount": 1
-    },
-    {
-      "name": "麦辣大四角",
-      "price": 16.0,
-      "priceRange": null,
-      "category": "炸鸡",
-      "tags": [
-        "单品",
-        "惊喜回归",
-        "黄金酥脆"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1990043",
-          "name": "麦当劳南京洪武餐厅",
-          "distance": 519,
-          "address": "洪武路119号",
-          "productCode": "522083",
-          "price": 16.0
-        }
-      ],
-      "storeCount": 1
-    },
-    {
-      "name": "好好吃饭一人食",
-      "price": 39.9,
-      "priceRange": null,
-      "category": "精选单人餐",
-      "tags": [
-        "上新",
-        "整整五件套"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1990043",
-          "name": "麦当劳南京洪武餐厅",
-          "distance": 519,
-          "address": "洪武路119号",
-          "productCode": "517047",
-          "price": 39.9
-        }
-      ],
-      "storeCount": 1
+      "storeCount": 2
     }
   ]
 }
