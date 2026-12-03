@@ -3,14 +3,8 @@
     "date": "2026-12-03",
     "city": "武汉市",
     "anchor": "江汉路",
-    "generatedAt": "2026-12-03 01:03:35",
+    "generatedAt": "2026-12-03 21:56:26",
     "stores": [
-      {
-        "code": "1960008",
-        "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
-        "distance": 144,
-        "address": "中山大道888号新佳丽广场负一楼happy站台"
-      },
       {
         "code": "1960138",
         "name": "麦当劳武汉江汉路大汉口餐厅",
@@ -18,29 +12,16 @@
         "address": "水塔街中山大道539号"
       },
       {
-        "code": "1960073",
-        "name": "麦当劳武汉宝利金餐厅",
-        "distance": 169,
-        "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺"
-      },
-      {
         "code": "1960327",
         "name": "麦当劳武汉江汉路X118餐厅",
         "distance": 348,
         "address": "江汉路118号港澳中心一层L104、二层L203号商铺"
-      },
-      {
-        "code": "1960258",
-        "name": "麦当劳武汉民众乐园餐厅",
-        "distance": 610,
-        "address": "中山大道704号"
       }
     ]
   },
   "stats": {
-    "raw_new": 6,
+    "raw_new": 5,
     "dropped_nonfood": [
-      "薯条脆卜卜绒绒耳机包",
       "薯条脆卜卜嘭嘭单肩包",
       "麦当劳联名徽章",
       "麦当劳限定丝巾"
@@ -48,60 +29,6 @@
     "items": 2
   },
   "items": [
-    {
-      "name": "经典布朗尼风味麦旋风",
-      "price": 16.5,
-      "priceRange": null,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1960008",
-          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
-          "distance": 144,
-          "address": "中山大道888号新佳丽广场负一楼happy站台",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1960138",
-          "name": "麦当劳武汉江汉路大汉口餐厅",
-          "distance": 149,
-          "address": "水塔街中山大道539号",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1960073",
-          "name": "麦当劳武汉宝利金餐厅",
-          "distance": 169,
-          "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1960327",
-          "name": "麦当劳武汉江汉路X118餐厅",
-          "distance": 348,
-          "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1960258",
-          "name": "麦当劳武汉民众乐园餐厅",
-          "distance": 610,
-          "address": "中山大道704号",
-          "productCode": "522081",
-          "price": 16.5
-        }
-      ],
-      "storeCount": 5
-    },
     {
       "name": "【美汁源】“多汁柠柠”",
       "price": 12.0,
@@ -114,14 +41,6 @@
       "variants": null,
       "stores": [
         {
-          "code": "1960008",
-          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
-          "distance": 144,
-          "address": "中山大道888号新佳丽广场负一楼happy站台",
-          "productCode": "521817",
-          "price": 12.0
-        },
-        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
@@ -136,17 +55,39 @@
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "521817",
           "price": 12.0
-        },
-        {
-          "code": "1960258",
-          "name": "麦当劳武汉民众乐园餐厅",
-          "distance": 610,
-          "address": "中山大道704号",
-          "productCode": "521817",
-          "price": 12.0
         }
       ],
-      "storeCount": 4
+      "storeCount": 2
+    },
+    {
+      "name": "经典布朗尼风味麦旋风",
+      "price": 16.0,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1960138",
+          "name": "麦当劳武汉江汉路大汉口餐厅",
+          "distance": 149,
+          "address": "水塔街中山大道539号",
+          "productCode": "522081",
+          "price": 16.0
+        },
+        {
+          "code": "1960327",
+          "name": "麦当劳武汉江汉路X118餐厅",
+          "distance": 348,
+          "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
+          "productCode": "522081",
+          "price": 16.0
+        }
+      ],
+      "storeCount": 2
     }
   ]
 }

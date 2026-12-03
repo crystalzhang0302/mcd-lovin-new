@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 00:59:22",
+  "generated_at": "2026-12-03 21:54:53",
   "date": "2026-12-03",
   "anchor": {
     "city": "上海市",
@@ -14,27 +14,16 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 97,
-    "tagged_new": 4,
+    "menu_total": 88,
+    "tagged_new": 2,
     "non_food_dropped": 1,
-    "food_new": 3,
-    "after_fold": 3
+    "food_new": 1,
+    "after_fold": 1
   },
   "dropped_non_food": [
     "旋旋水手帽"
   ],
   "pool": [
-    {
-      "code": "522081",
-      "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ]
-    },
     {
       "code": "521817",
       "name": "【美汁源】“多汁柠柠”",
@@ -44,17 +33,6 @@
       "tags": [
         "上新",
         "清爽上新"
-      ]
-    },
-    {
-      "code": "9900014092",
-      "name": "麦当劳奶昔",
-      "price_fen": 1500,
-      "price_yuan": 15.0,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "奶昔回归"
       ]
     }
   ]

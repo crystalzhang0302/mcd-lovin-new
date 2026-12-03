@@ -3,46 +3,22 @@
     "date": "2026-12-03",
     "city": "上海市",
     "anchor": "人民广场",
-    "generatedAt": "2026-12-03 00:59:39",
+    "generatedAt": "2026-12-03 21:54:57",
     "stores": [
       {
         "code": "1450713",
         "name": "麦当劳上海黄浦华旭国际大厦餐厅",
         "distance": 144,
         "address": "南京东路街道西藏中路336号"
-      },
-      {
-        "code": "1450441",
-        "name": "麦当劳上海福州路餐厅",
-        "distance": 235,
-        "address": "福州路666号"
-      },
-      {
-        "code": "1450056",
-        "name": "麦当劳上海食品一店餐厅",
-        "distance": 355,
-        "address": "南京东路720号"
-      },
-      {
-        "code": "1450195",
-        "name": "麦当劳上海雅居乐餐厅",
-        "distance": 382,
-        "address": "西藏中路525号"
-      },
-      {
-        "code": "1450124",
-        "name": "麦当劳上海南京西路NX258餐厅",
-        "distance": 412,
-        "address": "南京西路258号1幢一层"
       }
     ]
   },
   "stats": {
-    "raw_new": 4,
+    "raw_new": 2,
     "dropped_nonfood": [
       "旋旋水手帽"
     ],
-    "items": 3
+    "items": 1
   },
   "items": [
     {
@@ -63,90 +39,6 @@
           "address": "南京东路街道西藏中路336号",
           "productCode": "521817",
           "price": 12.0
-        },
-        {
-          "code": "1450441",
-          "name": "麦当劳上海福州路餐厅",
-          "distance": 235,
-          "address": "福州路666号",
-          "productCode": "521817",
-          "price": 12.0
-        },
-        {
-          "code": "1450056",
-          "name": "麦当劳上海食品一店餐厅",
-          "distance": 355,
-          "address": "南京东路720号",
-          "productCode": "521817",
-          "price": 12.0
-        },
-        {
-          "code": "1450195",
-          "name": "麦当劳上海雅居乐餐厅",
-          "distance": 382,
-          "address": "西藏中路525号",
-          "productCode": "521817",
-          "price": 12.0
-        },
-        {
-          "code": "1450124",
-          "name": "麦当劳上海南京西路NX258餐厅",
-          "distance": 412,
-          "address": "南京西路258号1幢一层",
-          "productCode": "521817",
-          "price": 12.0
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "经典布朗尼风味麦旋风",
-      "price": 16.5,
-      "priceRange": null,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1450713",
-          "name": "麦当劳上海黄浦华旭国际大厦餐厅",
-          "distance": 144,
-          "address": "南京东路街道西藏中路336号",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1450441",
-          "name": "麦当劳上海福州路餐厅",
-          "distance": 235,
-          "address": "福州路666号",
-          "productCode": "522081",
-          "price": 16.5
-        }
-      ],
-      "storeCount": 2
-    },
-    {
-      "name": "麦当劳奶昔",
-      "price": 15.0,
-      "priceRange": null,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "奶昔回归"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1450713",
-          "name": "麦当劳上海黄浦华旭国际大厦餐厅",
-          "distance": 144,
-          "address": "南京东路街道西藏中路336号",
-          "productCode": "9900014092",
-          "price": 15.0
         }
       ],
       "storeCount": 1

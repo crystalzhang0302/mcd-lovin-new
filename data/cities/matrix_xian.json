@@ -3,7 +3,7 @@
     "date": "2026-12-03",
     "city": "西安市",
     "anchor": "钟楼",
-    "generatedAt": "2026-12-03 01:04:20",
+    "generatedAt": "2026-12-03 21:56:42",
     "stores": [
       {
         "code": "1960622",
@@ -12,28 +12,10 @@
         "address": "东大街解放市场6号首层"
       },
       {
-        "code": "1960668",
-        "name": "麦当劳西安北大街餐厅",
-        "distance": 255,
-        "address": "北大街28号"
-      },
-      {
         "code": "1960602",
         "name": "麦当劳西安钟鼓楼餐厅",
         "distance": 296,
         "address": "西大街1号钟鼓楼广场"
-      },
-      {
-        "code": "1960701",
-        "name": "麦当劳西安北大街地铁站下沉广场餐厅",
-        "distance": 1114,
-        "address": "北大街地铁站下沉广场"
-      },
-      {
-        "code": "1960737",
-        "name": "麦当劳西安合生汇餐厅",
-        "distance": 1177,
-        "address": "南大街合生汇"
       }
     ]
   },
@@ -63,39 +45,15 @@
           "price": 12.0
         },
         {
-          "code": "1960668",
-          "name": "麦当劳西安北大街餐厅",
-          "distance": 255,
-          "address": "北大街28号",
-          "productCode": "521817",
-          "price": 12.0
-        },
-        {
           "code": "1960602",
           "name": "麦当劳西安钟鼓楼餐厅",
           "distance": 296,
           "address": "西大街1号钟鼓楼广场",
           "productCode": "521817",
           "price": 12.0
-        },
-        {
-          "code": "1960701",
-          "name": "麦当劳西安北大街地铁站下沉广场餐厅",
-          "distance": 1114,
-          "address": "北大街地铁站下沉广场",
-          "productCode": "521817",
-          "price": 12.0
-        },
-        {
-          "code": "1960737",
-          "name": "麦当劳西安合生汇餐厅",
-          "distance": 1177,
-          "address": "南大街合生汇",
-          "productCode": "521817",
-          "price": 12.0
         }
       ],
-      "storeCount": 5
+      "storeCount": 2
     },
     {
       "name": "经典布朗尼风味麦旋风",
@@ -117,31 +75,15 @@
           "price": 16.5
         },
         {
-          "code": "1960668",
-          "name": "麦当劳西安北大街餐厅",
-          "distance": 255,
-          "address": "北大街28号",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
           "code": "1960602",
           "name": "麦当劳西安钟鼓楼餐厅",
           "distance": 296,
           "address": "西大街1号钟鼓楼广场",
           "productCode": "522081",
           "price": 16.5
-        },
-        {
-          "code": "1960737",
-          "name": "麦当劳西安合生汇餐厅",
-          "distance": 1177,
-          "address": "南大街合生汇",
-          "productCode": "522081",
-          "price": 16.5
         }
       ],
-      "storeCount": 4
+      "storeCount": 2
     }
   ]
 }

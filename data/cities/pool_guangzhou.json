@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 01:00:23",
+  "generated_at": "2026-12-03 21:55:09",
   "date": "2026-12-03",
   "anchor": {
     "city": "广州市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 78,
-    "tagged_new": 6,
+    "menu_total": 92,
+    "tagged_new": 5,
     "non_food_dropped": 2,
-    "food_new": 3,
-    "after_fold": 3
+    "food_new": 2,
+    "after_fold": 2
   },
   "dropped_non_food": [
     "旋旋水手帽",
@@ -28,17 +28,6 @@
     {
       "code": "522081",
       "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ]
-    },
-    {
-      "code": "521917",
-      "name": "泷愿成真麦旋风——大米风味",
       "price_fen": 1650,
       "price_yuan": 16.5,
       "category": "小食甜品/其他",

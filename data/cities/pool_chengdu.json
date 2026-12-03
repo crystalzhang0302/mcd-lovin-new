@@ -1,26 +1,29 @@
 {
-  "generated_at": "2026-12-03 01:01:26",
+  "generated_at": "2026-12-03 21:55:43",
   "date": "2026-12-03",
   "anchor": {
     "city": "成都市",
     "keyword": "春熙路"
   },
   "store": {
-    "storeCode": "3450410",
-    "storeName": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-    "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-    "distance_m": 173,
-    "businessStartTime": "07:00",
+    "storeCode": "3450339",
+    "storeName": "麦当劳成都锦江总府路茂业百货餐厅",
+    "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
+    "distance_m": 288,
+    "businessStartTime": "00:00",
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 90,
-    "tagged_new": 3,
-    "non_food_dropped": 0,
+    "menu_total": 74,
+    "tagged_new": 5,
+    "non_food_dropped": 2,
     "food_new": 3,
     "after_fold": 3
   },
-  "dropped_non_food": [],
+  "dropped_non_food": [
+    "旋旋星愿贴",
+    "薯条脆卜卜嘭嘭单肩包"
+  ],
   "pool": [
     {
       "code": "522081",

@@ -5,7 +5,7 @@ window.NEW_DATA = {
   "anchor": "国贸",
   "poolAt": "beijing",
   "matrixAt": "2026-12-03 01:00:10",
-  "generatedAt": "2026-12-03 01:04:51",
+  "generatedAt": "2026-12-03 21:56:45",
   "stores": [
    {
     "code": "1950564",

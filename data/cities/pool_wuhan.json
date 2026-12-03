@@ -1,34 +1,32 @@
 {
-  "generated_at": "2026-12-03 01:03:15",
+  "generated_at": "2026-12-03 21:56:13",
   "date": "2026-12-03",
   "anchor": {
     "city": "武汉市",
     "keyword": "江汉路"
   },
   "store": {
-    "storeCode": "1960008",
-    "storeName": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
-    "address": "中山大道888号新佳丽广场负一楼happy站台",
-    "distance_m": 144,
-    "businessStartTime": "07:00",
-    "businessEndTime": "00:15"
+    "storeCode": "1960138",
+    "storeName": "麦当劳武汉江汉路大汉口餐厅",
+    "address": "水塔街中山大道539号",
+    "distance_m": 149,
+    "businessStartTime": "00:00",
+    "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 93,
+    "menu_total": 98,
     "tagged_new": 4,
-    "non_food_dropped": 1,
+    "non_food_dropped": 0,
     "food_new": 2,
     "after_fold": 2
   },
-  "dropped_non_food": [
-    "麦当劳限定丝巾"
-  ],
+  "dropped_non_food": [],
   "pool": [
     {
       "code": "522081",
       "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
+      "price_fen": 1600,
+      "price_yuan": 16.0,
       "category": "小食甜品/其他",
       "tags": [
         "上新",

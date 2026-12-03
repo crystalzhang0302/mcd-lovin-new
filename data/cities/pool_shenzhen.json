@@ -1,28 +1,27 @@
 {
-  "generated_at": "2026-12-03 01:00:55",
+  "generated_at": "2026-12-03 21:55:29",
   "date": "2026-12-03",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
   },
   "store": {
-    "storeCode": "1421180",
-    "storeName": "麦当劳深圳华强北茂业餐厅",
-    "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-    "distance_m": 127,
-    "businessStartTime": "08:00",
-    "businessEndTime": "22:00"
+    "storeCode": "1420077",
+    "storeName": "麦当劳深圳华强北餐厅",
+    "address": "华强北上步工业区102栋部分一层、部分二层",
+    "distance_m": 430,
+    "businessStartTime": "00:00",
+    "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 91,
-    "tagged_new": 6,
-    "non_food_dropped": 3,
+    "menu_total": 84,
+    "tagged_new": 5,
+    "non_food_dropped": 2,
     "food_new": 3,
     "after_fold": 3
   },
   "dropped_non_food": [
     "旋旋水手帽",
-    "旋旋星愿贴",
     "麦当劳限定丝巾"
   ],
   "pool": [

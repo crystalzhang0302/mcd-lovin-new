@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-03 01:02:42",
+  "generated_at": "2026-12-03 21:56:01",
   "date": "2026-12-03",
   "anchor": {
     "city": "南京市",
     "keyword": "新街口"
   },
   "store": {
-    "storeCode": "1990346",
-    "storeName": "麦当劳南京新百餐厅",
-    "address": "中山南路1号A座负一层G-A-025号商铺",
-    "distance_m": 182,
-    "businessStartTime": "07:00",
-    "businessEndTime": "22:00"
+    "storeCode": "1990043",
+    "storeName": "麦当劳南京洪武餐厅",
+    "address": "洪武路119号",
+    "distance_m": 519,
+    "businessStartTime": "00:00",
+    "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 95,
+    "menu_total": 94,
     "tagged_new": 2,
     "non_food_dropped": 0,
-    "food_new": 1,
-    "after_fold": 1
+    "food_new": 2,
+    "after_fold": 2
   },
   "dropped_non_food": [],
   "pool": [
@@ -31,6 +31,17 @@
       "tags": [
         "上新",
         "第二份半价"
+      ]
+    },
+    {
+      "code": "521817",
+      "name": "【美汁源】“多汁柠柠”",
+      "price_fen": 1200,
+      "price_yuan": 12.0,
+      "category": "饮品",
+      "tags": [
+        "上新",
+        "清爽上新"
       ]
     }
   ]
