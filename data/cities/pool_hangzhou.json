@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01 11:30:34",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-03 01:02:11",
+  "date": "2026-12-03",
   "anchor": {
     "city": "杭州市",
     "keyword": "武林广场"
@@ -14,115 +14,14 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 116,
-    "tagged_new": 12,
+    "menu_total": 93,
+    "tagged_new": 3,
     "non_food_dropped": 0,
-    "food_new": 12,
-    "after_fold": 12
+    "food_new": 3,
+    "after_fold": 3
   },
   "dropped_non_food": [],
   "pool": [
-    {
-      "code": "9900016936",
-      "name": "蘸酱炸鸡三选一",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "人气热卖",
-      "tags": [
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016939",
-      "name": "蘸酱麦辣大四角",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016941",
-      "name": "蘸酱麦辣鸡翅",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016940",
-      "name": "蘸酱麦麦脆汁鸡",
-      "price_fen": 1800,
-      "price_yuan": 18.0,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900015729",
-      "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 4330,
-      "price_yuan": 43.3,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡新吃法"
-      ]
-    },
-    {
-      "code": "515295",
-      "name": "双层脆鸡堡",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "上新",
-        "特惠"
-      ]
-    },
-    {
-      "code": "9900005462",
-      "name": "板烧鸡腿堡三件套",
-      "price_fen": 3450,
-      "price_yuan": 34.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "新升级",
-        "更多汁"
-      ]
-    },
-    {
-      "code": "9900015008",
-      "name": "酥酥多笋卷三件套",
-      "price_fen": 3200,
-      "price_yuan": 32.0,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
-      "code": "522032",
-      "name": "酥酥多笋卷",
-      "price_fen": 2100,
-      "price_yuan": 21.0,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "单品",
-        "全新升级",
-        "川香风味"
-      ]
-    },
     {
       "code": "522081",
       "name": "经典布朗尼风味麦旋风",
@@ -146,14 +45,14 @@
       ]
     },
     {
-      "code": "522074",
-      "name": "苹果橙子热饮",
-      "price_fen": 990,
-      "price_yuan": 9.9,
+      "code": "521817",
+      "name": "【美汁源】“多汁柠柠”",
+      "price_fen": 1200,
+      "price_yuan": 12.0,
       "category": "饮品",
       "tags": [
         "上新",
-        "双重果香"
+        "清爽上新"
       ]
     }
   ]

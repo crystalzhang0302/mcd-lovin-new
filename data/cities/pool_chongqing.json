@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01 11:35:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-03 01:03:42",
+  "date": "2026-12-03",
   "anchor": {
     "city": "重庆市",
     "keyword": "解放碑"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 93,
-    "tagged_new": 9,
+    "menu_total": 63,
+    "tagged_new": 3,
     "non_food_dropped": 2,
-    "food_new": 7,
-    "after_fold": 5
+    "food_new": 1,
+    "after_fold": 1
   },
   "dropped_non_food": [
     "旋旋水手帽",
@@ -26,65 +26,14 @@
   ],
   "pool": [
     {
-      "code": "9900016937",
-      "name": "蘸酱麦辣鸡翅",
-      "price_fen": 1850,
-      "price_yuan": 18.5,
-      "category": "人气热卖",
-      "tags": [
-        "蘸酱炸鸡上新"
-      ],
-      "variants": [
-        "蘸酱麦辣鸡翅",
-        "蘸酱麦辣鸡翅"
-      ]
-    },
-    {
-      "code": "9900016953",
-      "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 6350,
-      "price_yuan": 63.5,
-      "category": "人气热卖",
-      "tags": [
-        "蘸酱炸鸡新吃法"
-      ],
-      "variants": [
-        "蘸酱BFF四宫格小食盘",
-        "蘸酱BFF四宫格小食盘"
-      ]
-    },
-    {
-      "code": "9900005462",
-      "name": "板烧鸡腿堡三件套",
-      "price_fen": 5250,
-      "price_yuan": 52.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "新升级",
-        "更多汁"
-      ]
-    },
-    {
-      "code": "522081",
-      "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1750,
-      "price_yuan": 17.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "冬日限定"
-      ]
-    },
-    {
-      "code": "522074",
-      "name": "苹果橙子热饮",
-      "price_fen": 1450,
-      "price_yuan": 14.5,
+      "code": "521817",
+      "name": "【美汁源】“多汁柠柠”",
+      "price_fen": 1350,
+      "price_yuan": 13.5,
       "category": "饮品",
       "tags": [
         "上新",
-        "双重果香"
+        "清爽上新"
       ]
     }
   ]

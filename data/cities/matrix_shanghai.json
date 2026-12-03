@@ -1,34 +1,58 @@
 {
   "meta": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "city": "上海市",
     "anchor": "人民广场",
-    "generatedAt": "2026-12-02 17:56:57",
+    "generatedAt": "2026-12-03 00:59:39",
     "stores": [
       {
         "code": "1450713",
         "name": "麦当劳上海黄浦华旭国际大厦餐厅",
         "distance": 144,
         "address": "南京东路街道西藏中路336号"
+      },
+      {
+        "code": "1450441",
+        "name": "麦当劳上海福州路餐厅",
+        "distance": 235,
+        "address": "福州路666号"
+      },
+      {
+        "code": "1450056",
+        "name": "麦当劳上海食品一店餐厅",
+        "distance": 355,
+        "address": "南京东路720号"
+      },
+      {
+        "code": "1450195",
+        "name": "麦当劳上海雅居乐餐厅",
+        "distance": 382,
+        "address": "西藏中路525号"
+      },
+      {
+        "code": "1450124",
+        "name": "麦当劳上海南京西路NX258餐厅",
+        "distance": 412,
+        "address": "南京西路258号1幢一层"
       }
     ]
   },
   "stats": {
-    "raw_new": 9,
+    "raw_new": 4,
     "dropped_nonfood": [
       "旋旋水手帽"
     ],
-    "items": 7
+    "items": 3
   },
   "items": [
     {
-      "name": "鲜萃冰咖",
-      "price": 11.5,
+      "name": "【美汁源】“多汁柠柠”",
+      "price": 12.0,
       "priceRange": null,
       "category": "饮品",
       "tags": [
-        "冷饮",
-        "冰爽上新"
+        "上新",
+        "清爽上新"
       ],
       "variants": null,
       "stores": [
@@ -37,141 +61,52 @@
           "name": "麦当劳上海黄浦华旭国际大厦餐厅",
           "distance": 144,
           "address": "南京东路街道西藏中路336号",
-          "productCode": "521337",
-          "price": 11.5
-        }
-      ],
-      "storeCount": 1
-    },
-    {
-      "name": "双层脆鸡堡",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "上新",
-        "特惠"
-      ],
-      "variants": [
-        {
-          "name": "双层脆鸡堡",
-          "code": "515295",
-          "price": 11.9
+          "productCode": "521817",
+          "price": 12.0
         },
         {
-          "name": "双层脆鸡堡",
-          "code": "522096",
-          "price": 11.9
-        }
-      ],
-      "stores": [
+          "code": "1450441",
+          "name": "麦当劳上海福州路餐厅",
+          "distance": 235,
+          "address": "福州路666号",
+          "productCode": "521817",
+          "price": 12.0
+        },
         {
-          "code": "1450713",
-          "name": "麦当劳上海黄浦华旭国际大厦餐厅",
-          "distance": 144,
-          "address": "南京东路街道西藏中路336号",
-          "productCode": "515295",
-          "price": 11.9
+          "code": "1450056",
+          "name": "麦当劳上海食品一店餐厅",
+          "distance": 355,
+          "address": "南京东路720号",
+          "productCode": "521817",
+          "price": 12.0
+        },
+        {
+          "code": "1450195",
+          "name": "麦当劳上海雅居乐餐厅",
+          "distance": 382,
+          "address": "西藏中路525号",
+          "productCode": "521817",
+          "price": 12.0
+        },
+        {
+          "code": "1450124",
+          "name": "麦当劳上海南京西路NX258餐厅",
+          "distance": 412,
+          "address": "南京西路258号1幢一层",
+          "productCode": "521817",
+          "price": 12.0
         }
       ],
-      "storeCount": 1
+      "storeCount": 5
     },
     {
-      "name": "苹果橙子热饮",
-      "price": 13.0,
-      "priceRange": null,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "双重果香"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1450713",
-          "name": "麦当劳上海黄浦华旭国际大厦餐厅",
-          "distance": 144,
-          "address": "南京东路街道西藏中路336号",
-          "productCode": "522074",
-          "price": 13.0
-        }
-      ],
-      "storeCount": 1
-    },
-    {
-      "name": "蘸酱麦麦脆汁鸡",
-      "price": 18.0,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1450713",
-          "name": "麦当劳上海黄浦华旭国际大厦餐厅",
-          "distance": 144,
-          "address": "南京东路街道西藏中路336号",
-          "productCode": "9900016940",
-          "price": 18.0
-        }
-      ],
-      "storeCount": 1
-    },
-    {
-      "name": "板烧鸡腿堡三件套",
-      "price": 34.5,
-      "priceRange": null,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "新升级",
-        "更多汁"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1450713",
-          "name": "麦当劳上海黄浦华旭国际大厦餐厅",
-          "distance": 144,
-          "address": "南京东路街道西藏中路336号",
-          "productCode": "9900005462",
-          "price": 34.5
-        }
-      ],
-      "storeCount": 1
-    },
-    {
-      "name": "蘸酱BFF四宫格小食盘",
-      "price": 43.8,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡新吃法"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1450713",
-          "name": "麦当劳上海黄浦华旭国际大厦餐厅",
-          "distance": 144,
-          "address": "南京东路街道西藏中路336号",
-          "productCode": "9900015729",
-          "price": 43.8
-        }
-      ],
-      "storeCount": 1
-    },
-    {
-      "name": "初号机款炸鸡桶",
-      "price": 66.0,
+      "name": "经典布朗尼风味麦旋风",
+      "price": 16.5,
       "priceRange": null,
       "category": "小食甜品/其他",
       "tags": [
-        "上新"
+        "上新",
+        "第二份半价"
       ],
       "variants": null,
       "stores": [
@@ -180,8 +115,38 @@
           "name": "麦当劳上海黄浦华旭国际大厦餐厅",
           "distance": 144,
           "address": "南京东路街道西藏中路336号",
-          "productCode": "522084",
-          "price": 66.0
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1450441",
+          "name": "麦当劳上海福州路餐厅",
+          "distance": 235,
+          "address": "福州路666号",
+          "productCode": "522081",
+          "price": 16.5
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "麦当劳奶昔",
+      "price": 15.0,
+      "priceRange": null,
+      "category": "饮品",
+      "tags": [
+        "上新",
+        "奶昔回归"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1450713",
+          "name": "麦当劳上海黄浦华旭国际大厦餐厅",
+          "distance": 144,
+          "address": "南京东路街道西藏中路336号",
+          "productCode": "9900014092",
+          "price": 15.0
         }
       ],
       "storeCount": 1

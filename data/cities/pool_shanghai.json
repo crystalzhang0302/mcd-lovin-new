@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02 17:56:42",
-  "date": "2026-12-02",
+  "generated_at": "2026-12-03 00:59:22",
+  "date": "2026-12-03",
   "anchor": {
     "city": "上海市",
     "keyword": "人民广场"
@@ -14,94 +14,47 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 70,
-    "tagged_new": 9,
+    "menu_total": 97,
+    "tagged_new": 4,
     "non_food_dropped": 1,
-    "food_new": 8,
-    "after_fold": 7
+    "food_new": 3,
+    "after_fold": 3
   },
   "dropped_non_food": [
     "旋旋水手帽"
   ],
   "pool": [
     {
-      "code": "522096",
-      "name": "双层脆鸡堡",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "人气热卖",
-      "tags": [
-        "蘸酱炸鸡上新"
-      ],
-      "variants": [
-        "双层脆鸡堡",
-        "双层脆鸡堡"
-      ]
-    },
-    {
-      "code": "9900016940",
-      "name": "蘸酱麦麦脆汁鸡",
-      "price_fen": 1800,
-      "price_yuan": 18.0,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900015729",
-      "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 4380,
-      "price_yuan": 43.8,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡新吃法"
-      ]
-    },
-    {
-      "code": "9900005462",
-      "name": "板烧鸡腿堡三件套",
-      "price_fen": 3450,
-      "price_yuan": 34.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "新升级",
-        "更多汁"
-      ]
-    },
-    {
-      "code": "522084",
-      "name": "初号机款炸鸡桶",
-      "price_fen": 6600,
-      "price_yuan": 66.0,
+      "code": "522081",
+      "name": "经典布朗尼风味麦旋风",
+      "price_fen": 1650,
+      "price_yuan": 16.5,
       "category": "小食甜品/其他",
       "tags": [
-        "上新"
+        "上新",
+        "第二份半价"
       ]
     },
     {
-      "code": "522074",
-      "name": "苹果橙子热饮",
-      "price_fen": 1300,
-      "price_yuan": 13.0,
+      "code": "521817",
+      "name": "【美汁源】“多汁柠柠”",
+      "price_fen": 1200,
+      "price_yuan": 12.0,
       "category": "饮品",
       "tags": [
         "上新",
-        "双重果香"
+        "清爽上新"
       ]
     },
     {
-      "code": "521337",
-      "name": "鲜萃冰咖",
-      "price_fen": 1150,
-      "price_yuan": 11.5,
+      "code": "9900014092",
+      "name": "麦当劳奶昔",
+      "price_fen": 1500,
+      "price_yuan": 15.0,
       "category": "饮品",
       "tags": [
-        "冷饮",
-        "冰爽上新"
+        "上新",
+        "奶昔回归"
       ]
     }
   ]
