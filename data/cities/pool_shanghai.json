@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03 21:54:53",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04 03:32:01",
+  "date": "2026-12-04",
   "anchor": {
     "city": "上海市",
     "keyword": "人民广场"
@@ -14,25 +14,150 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 88,
-    "tagged_new": 2,
+    "menu_total": 109,
+    "tagged_new": 14,
     "non_food_dropped": 1,
-    "food_new": 1,
-    "after_fold": 1
+    "food_new": 13,
+    "after_fold": 12
   },
   "dropped_non_food": [
     "旋旋水手帽"
   ],
   "pool": [
     {
-      "code": "521817",
-      "name": "【美汁源】“多汁柠柠”",
-      "price_fen": 1200,
-      "price_yuan": 12.0,
+      "code": "522096",
+      "name": "双层脆鸡堡",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "人气热卖",
+      "tags": [
+        "蘸酱炸鸡上新"
+      ],
+      "variants": [
+        "双层脆鸡堡",
+        "双层脆鸡堡"
+      ]
+    },
+    {
+      "code": "9900016940",
+      "name": "蘸酱麦麦脆汁鸡",
+      "price_fen": 1800,
+      "price_yuan": 18.0,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900015729",
+      "name": "蘸酱BFF四宫格小食盘",
+      "price_fen": 4180,
+      "price_yuan": 41.8,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡新吃法"
+      ]
+    },
+    {
+      "code": "517047",
+      "name": "好好吃饭一人食",
+      "price_fen": 3990,
+      "price_yuan": 39.9,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "整整五件套"
+      ]
+    },
+    {
+      "code": "517043",
+      "name": "EVA联动套餐",
+      "price_fen": 5990,
+      "price_yuan": 59.9,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新"
+      ]
+    },
+    {
+      "code": "9900005462",
+      "name": "板烧鸡腿堡三件套",
+      "price_fen": 3450,
+      "price_yuan": 34.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "新升级",
+        "更多汁"
+      ]
+    },
+    {
+      "code": "9900015008",
+      "name": "酥酥多笋卷三件套",
+      "price_fen": 3150,
+      "price_yuan": 31.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "全新升级",
+        "川香风味"
+      ]
+    },
+    {
+      "code": "522032",
+      "name": "酥酥多笋卷",
+      "price_fen": 2050,
+      "price_yuan": 20.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "单品",
+        "全新升级",
+        "川香风味"
+      ]
+    },
+    {
+      "code": "522084",
+      "name": "初号机款炸鸡桶",
+      "price_fen": 6600,
+      "price_yuan": 66.0,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
+      ]
+    },
+    {
+      "code": "522081",
+      "name": "经典布朗尼风味麦旋风",
+      "price_fen": 1650,
+      "price_yuan": 16.5,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ]
+    },
+    {
+      "code": "522074",
+      "name": "苹果橙子热饮",
+      "price_fen": 990,
+      "price_yuan": 9.9,
       "category": "饮品",
       "tags": [
         "上新",
-        "清爽上新"
+        "双重果香"
+      ]
+    },
+    {
+      "code": "9900014092",
+      "name": "麦当劳奶昔",
+      "price_fen": 1500,
+      "price_yuan": 15.0,
+      "category": "饮品",
+      "tags": [
+        "上新",
+        "奶昔回归"
       ]
     }
   ]
