@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 03:44:12",
+  "generated_at": "2026-12-04 11:39:33",
   "date": "2026-12-04",
   "anchor": {
     "city": "嘉兴市",
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 107,
+    "menu_total": 103,
     "tagged_new": 15,
     "non_food_dropped": 1,
     "food_new": 14,
