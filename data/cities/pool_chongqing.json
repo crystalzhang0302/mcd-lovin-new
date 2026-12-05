@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 11:36:33",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05 04:10:50",
+  "date": "2026-12-05",
   "anchor": {
     "city": "重庆市",
     "keyword": "解放碑"
@@ -14,17 +14,31 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 91,
-    "tagged_new": 9,
+    "menu_total": 108,
+    "tagged_new": 10,
     "non_food_dropped": 2,
-    "food_new": 7,
-    "after_fold": 6
+    "food_new": 8,
+    "after_fold": 7
   },
   "dropped_non_food": [
     "旋旋水手帽",
     "旋旋星愿贴"
   ],
   "pool": [
+    {
+      "code": "9900016953",
+      "name": "蘸酱BFF四宫格小食盘",
+      "price_fen": 6400,
+      "price_yuan": 64.0,
+      "category": "人气热卖",
+      "tags": [
+        "蘸酱炸鸡新吃法"
+      ],
+      "variants": [
+        "蘸酱BFF四宫格小食盘",
+        "蘸酱BFF四宫格小食盘"
+      ]
+    },
     {
       "code": "9900016937",
       "name": "蘸酱炸鸡",
@@ -36,24 +50,21 @@
       ]
     },
     {
-      "code": "9900016953",
-      "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 6350,
-      "price_yuan": 63.5,
-      "category": "人气热卖",
-      "tags": [
-        "蘸酱炸鸡新吃法"
-      ],
-      "variants": [
-        "蘸酱BFF四宫格小食盘",
-        "蘸酱BFF四宫格小食盘"
-      ]
-    },
-    {
       "code": "9900016941",
       "name": "蘸酱麦辣鸡翅",
       "price_fen": 1850,
       "price_yuan": 18.5,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016940",
+      "name": "蘸酱麦麦脆汁鸡",
+      "price_fen": 1900,
+      "price_yuan": 19.0,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",

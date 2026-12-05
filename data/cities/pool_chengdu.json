@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 11:29:23",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05 04:04:45",
+  "date": "2026-12-05",
   "anchor": {
     "city": "成都市",
     "keyword": "春熙路"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 121,
-    "tagged_new": 13,
+    "menu_total": 130,
+    "tagged_new": 14,
     "non_food_dropped": 0,
-    "food_new": 13,
-    "after_fold": 13
+    "food_new": 14,
+    "after_fold": 14
   },
   "dropped_non_food": [],
   "pool": [
@@ -35,6 +35,17 @@
     {
       "code": "9900016938",
       "name": "蘸蘸脆鸡柳3重奏",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016939",
+      "name": "蘸酱麦辣大四角",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",

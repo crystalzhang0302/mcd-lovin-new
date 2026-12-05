@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 11:27:46",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05 04:02:56",
+  "date": "2026-12-05",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 127,
+    "menu_total": 135,
     "tagged_new": 21,
     "non_food_dropped": 5,
     "food_new": 16,

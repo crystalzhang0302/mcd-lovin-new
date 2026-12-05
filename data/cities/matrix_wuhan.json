@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "city": "武汉市",
     "anchor": "江汉路",
-    "generatedAt": "2026-12-04 11:36:07",
+    "generatedAt": "2026-12-05 04:10:23",
     "stores": [
       {
         "code": "1960008",
@@ -205,6 +205,60 @@
           "distance": 610,
           "address": "中山大道704号",
           "productCode": "9900016936",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "蘸蘸脆鸡柳3重奏",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "1960138",
+          "name": "麦当劳武汉江汉路大汉口餐厅",
+          "distance": 149,
+          "address": "水塔街中山大道539号",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "1960073",
+          "name": "麦当劳武汉宝利金餐厅",
+          "distance": 169,
+          "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "1960327",
+          "name": "麦当劳武汉江汉路X118餐厅",
+          "distance": 348,
+          "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "9900016938",
           "price": 11.9
         }
       ],
@@ -696,52 +750,6 @@
         }
       ],
       "storeCount": 5
-    },
-    {
-      "name": "蘸蘸脆鸡柳3重奏",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1960008",
-          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
-          "distance": 144,
-          "address": "中山大道888号新佳丽广场负一楼happy站台",
-          "productCode": "9900016938",
-          "price": 11.9
-        },
-        {
-          "code": "1960073",
-          "name": "麦当劳武汉宝利金餐厅",
-          "distance": 169,
-          "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺",
-          "productCode": "9900016938",
-          "price": 11.9
-        },
-        {
-          "code": "1960327",
-          "name": "麦当劳武汉江汉路X118餐厅",
-          "distance": 348,
-          "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
-          "productCode": "9900016938",
-          "price": 11.9
-        },
-        {
-          "code": "1960258",
-          "name": "麦当劳武汉民众乐园餐厅",
-          "distance": 610,
-          "address": "中山大道704号",
-          "productCode": "9900016938",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 4
     },
     {
       "name": "柠檬脆脆麦旋风",
