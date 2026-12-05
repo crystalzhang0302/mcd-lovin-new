@@ -4,8 +4,8 @@ window.NEW_DATA = {
   "city": "西安市",
   "anchor": "钟楼",
   "poolAt": "xian",
-  "matrixAt": "2026-12-05 04:13:03",
-  "generatedAt": "2026-12-05 04:14:28",
+  "matrixAt": "2026-12-05 11:20:44",
+  "generatedAt": "2026-12-05 11:22:00",
   "stores": [
    {
     "code": "1960622",

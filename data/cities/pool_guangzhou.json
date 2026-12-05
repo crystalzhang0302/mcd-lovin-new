@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 04:01:17",
+  "generated_at": "2026-12-05 11:09:14",
   "date": "2026-12-05",
   "anchor": {
     "city": "广州市",
@@ -14,15 +14,14 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 123,
-    "tagged_new": 20,
-    "non_food_dropped": 5,
-    "food_new": 14,
-    "after_fold": 14
+    "menu_total": 111,
+    "tagged_new": 16,
+    "non_food_dropped": 4,
+    "food_new": 11,
+    "after_fold": 11
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
-    "麦当劳联名徽章",
     "麦当劳联名复古棒球帽",
     "旋旋水手帽",
     "“葱不求人”按摩捶痒痒挠"
@@ -35,17 +34,6 @@
       "price_yuan": 11.9,
       "category": "人气热卖",
       "tags": [
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016938",
-      "name": "蘸蘸脆鸡柳3重奏",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
         "蘸酱炸鸡上新"
       ]
     },
@@ -85,23 +73,12 @@
     {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 4280,
-      "price_yuan": 42.8,
+      "price_fen": 4330,
+      "price_yuan": 43.3,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
         "蘸酱炸鸡新吃法"
-      ]
-    },
-    {
-      "code": "517047",
-      "name": "好好吃饭一人食",
-      "price_fen": 3990,
-      "price_yuan": 39.9,
-      "category": "精选单人餐",
-      "tags": [
-        "上新",
-        "整整五件套"
       ]
     },
     {
@@ -113,18 +90,6 @@
       "tags": [
         "上新",
         "特惠"
-      ]
-    },
-    {
-      "code": "9900005462",
-      "name": "板烧鸡腿堡三件套",
-      "price_fen": 3450,
-      "price_yuan": 34.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "新升级",
-        "更多汁"
       ]
     },
     {
