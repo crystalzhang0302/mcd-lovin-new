@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 03:46:45",
+  "generated_at": "2026-12-06 11:00:22",
   "date": "2026-12-06",
   "anchor": {
     "city": "西安市",
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 125,
+    "menu_total": 119,
     "tagged_new": 14,
     "non_food_dropped": 0,
     "food_new": 14,

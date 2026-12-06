@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 03:39:20",
+  "generated_at": "2026-12-06 10:50:28",
   "date": "2026-12-06",
   "anchor": {
     "city": "广州市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 98,
-    "tagged_new": 17,
+    "menu_total": 123,
+    "tagged_new": 18,
     "non_food_dropped": 4,
-    "food_new": 12,
-    "after_fold": 12
+    "food_new": 13,
+    "after_fold": 13
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -34,6 +34,17 @@
       "price_yuan": 11.9,
       "category": "人气热卖",
       "tags": [
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016938",
+      "name": "蘸蘸脆鸡柳3重奏",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
         "蘸酱炸鸡上新"
       ]
     },
@@ -73,8 +84,8 @@
     {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 4330,
-      "price_yuan": 43.3,
+      "price_fen": 4280,
+      "price_yuan": 42.8,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
