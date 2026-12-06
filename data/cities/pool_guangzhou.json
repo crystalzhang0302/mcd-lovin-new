@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05 11:09:14",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-06 03:39:20",
+  "date": "2026-12-06",
   "anchor": {
     "city": "广州市",
     "keyword": "体育西路"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 111,
-    "tagged_new": 16,
+    "menu_total": 98,
+    "tagged_new": 17,
     "non_food_dropped": 4,
-    "food_new": 11,
-    "after_fold": 11
+    "food_new": 12,
+    "after_fold": 12
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -90,6 +90,18 @@
       "tags": [
         "上新",
         "特惠"
+      ]
+    },
+    {
+      "code": "9900005462",
+      "name": "板烧鸡腿堡三件套",
+      "price_fen": 3450,
+      "price_yuan": 34.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "新升级",
+        "更多汁"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05 11:18:42",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-06 03:45:44",
+  "date": "2026-12-06",
   "anchor": {
     "city": "重庆市",
     "keyword": "解放碑"
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 88,
+    "menu_total": 111,
     "tagged_new": 10,
     "non_food_dropped": 2,
     "food_new": 8,
