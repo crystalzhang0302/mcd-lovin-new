@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 03:56:52",
+  "generated_at": "2026-12-07 12:03:14",
   "date": "2026-12-07",
   "anchor": {
     "city": "广州市",
@@ -14,14 +14,15 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 120,
-    "tagged_new": 19,
-    "non_food_dropped": 4,
+    "menu_total": 122,
+    "tagged_new": 20,
+    "non_food_dropped": 5,
     "food_new": 14,
     "after_fold": 14
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
+    "麦当劳联名徽章",
     "麦当劳联名复古棒球帽",
     "旋旋水手帽",
     "“葱不求人”按摩捶痒痒挠"

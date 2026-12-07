@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 04:05:52",
+  "generated_at": "2026-12-07 12:13:10",
   "date": "2026-12-07",
   "anchor": {
     "city": "重庆市",
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 101,
+    "menu_total": 91,
     "tagged_new": 10,
     "non_food_dropped": 2,
     "food_new": 8,

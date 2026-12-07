@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 03:54:55",
+  "generated_at": "2026-12-07 12:01:22",
   "date": "2026-12-07",
   "anchor": {
     "city": "北京市",
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 108,
+    "menu_total": 110,
     "tagged_new": 9,
     "non_food_dropped": 0,
     "food_new": 7,

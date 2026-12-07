@@ -4,8 +4,8 @@ window.NEW_DATA = {
   "city": "武汉市",
   "anchor": "江汉路",
   "poolAt": "wuhan",
-  "matrixAt": "2026-12-07 04:05:32",
-  "generatedAt": "2026-12-07 04:09:02",
+  "matrixAt": "2026-12-07 12:12:50",
+  "generatedAt": "2026-12-07 12:16:55",
   "stores": [
    {
     "code": "1960008",

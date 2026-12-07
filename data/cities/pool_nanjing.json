@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 04:03:09",
+  "generated_at": "2026-12-07 12:09:49",
   "date": "2026-12-07",
   "anchor": {
     "city": "南京市",
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 135,
-    "tagged_new": 14,
+    "menu_total": 128,
+    "tagged_new": 15,
     "non_food_dropped": 0,
-    "food_new": 12,
-    "after_fold": 11
+    "food_new": 13,
+    "after_fold": 12
   },
   "dropped_non_food": [],
   "pool": [
@@ -62,6 +62,17 @@
       "name": "蘸酱麦麦脆汁鸡",
       "price_fen": 1800,
       "price_yuan": 18.0,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016099",
+      "name": "蘸酱脆皮鸡块",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",

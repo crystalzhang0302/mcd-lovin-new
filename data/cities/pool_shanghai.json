@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 03:53:39",
+  "generated_at": "2026-12-07 12:00:15",
   "date": "2026-12-07",
   "anchor": {
     "city": "上海市",
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 123,
+    "menu_total": 124,
     "tagged_new": 16,
     "non_food_dropped": 1,
     "food_new": 15,

@@ -4,8 +4,8 @@ window.NEW_DATA = {
   "city": "重庆市",
   "anchor": "解放碑",
   "poolAt": "chongqing",
-  "matrixAt": "2026-12-07 04:06:45",
-  "generatedAt": "2026-12-07 04:09:02",
+  "matrixAt": "2026-12-07 12:14:30",
+  "generatedAt": "2026-12-07 12:16:55",
   "stores": [
    {
     "code": "3450149",

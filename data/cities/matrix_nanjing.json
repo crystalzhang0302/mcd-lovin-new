@@ -3,7 +3,7 @@
     "date": "2026-12-07",
     "city": "南京市",
     "anchor": "新街口",
-    "generatedAt": "2026-12-07 04:04:10",
+    "generatedAt": "2026-12-07 12:11:10",
     "stores": [
       {
         "code": "1990346",
@@ -38,11 +38,11 @@
     ]
   },
   "stats": {
-    "raw_new": 13,
+    "raw_new": 14,
     "dropped_nonfood": [
       "薯条脆卜卜绒绒耳机包"
     ],
-    "items": 12
+    "items": 13
   },
   "items": [
     {
@@ -532,6 +532,36 @@
         }
       ],
       "storeCount": 5
+    },
+    {
+      "name": "蘸酱脆皮鸡块4块",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990346",
+          "name": "麦当劳南京新百餐厅",
+          "distance": 182,
+          "address": "中山南路1号A座负一层G-A-025号商铺",
+          "productCode": "9900016099",
+          "price": 11.9
+        },
+        {
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "9900016099",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 2
     },
     {
       "name": "蘸酱炸鸡",

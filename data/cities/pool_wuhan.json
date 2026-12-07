@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 04:04:38",
+  "generated_at": "2026-12-07 12:11:37",
   "date": "2026-12-07",
   "anchor": {
     "city": "武汉市",
@@ -14,7 +14,7 @@
     "businessEndTime": "00:15"
   },
   "stats": {
-    "menu_total": 126,
+    "menu_total": 128,
     "tagged_new": 17,
     "non_food_dropped": 3,
     "food_new": 13,
