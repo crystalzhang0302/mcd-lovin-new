@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06 10:50:28",
-  "date": "2026-12-06",
+  "generated_at": "2026-12-07 03:56:52",
+  "date": "2026-12-07",
   "anchor": {
     "city": "广州市",
     "keyword": "体育西路"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 123,
-    "tagged_new": 18,
+    "menu_total": 120,
+    "tagged_new": 19,
     "non_food_dropped": 4,
-    "food_new": 13,
-    "after_fold": 13
+    "food_new": 14,
+    "after_fold": 14
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -90,6 +90,17 @@
       "tags": [
         "蘸酱炸鸡",
         "蘸酱炸鸡新吃法"
+      ]
+    },
+    {
+      "code": "517047",
+      "name": "好好吃饭一人食",
+      "price_fen": 3990,
+      "price_yuan": 39.9,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "整整五件套"
       ]
     },
     {

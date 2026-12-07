@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "city": "西安市",
     "anchor": "钟楼",
-    "generatedAt": "2026-12-06 11:01:05",
+    "generatedAt": "2026-12-07 04:07:49",
     "stores": [
       {
         "code": "1960622",
@@ -38,9 +38,9 @@
     ]
   },
   "stats": {
-    "raw_new": 14,
+    "raw_new": 15,
     "dropped_nonfood": [],
-    "items": 14
+    "items": 15
   },
   "items": [
     {
@@ -791,6 +791,36 @@
         }
       ],
       "storeCount": 4
+    },
+    {
+      "name": "蘸酱脆皮鸡块4块",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1960622",
+          "name": "麦当劳西安开元餐厅",
+          "distance": 152,
+          "address": "东大街解放市场6号首层",
+          "productCode": "9900016099",
+          "price": 11.9
+        },
+        {
+          "code": "1960737",
+          "name": "麦当劳西安合生汇餐厅",
+          "distance": 1177,
+          "address": "南大街合生汇",
+          "productCode": "9900016099",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 2
     }
   ]
 }

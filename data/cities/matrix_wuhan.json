@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "city": "武汉市",
     "anchor": "江汉路",
-    "generatedAt": "2026-12-06 10:58:46",
+    "generatedAt": "2026-12-07 04:05:32",
     "stores": [
       {
         "code": "1960008",
@@ -38,7 +38,7 @@
     ]
   },
   "stats": {
-    "raw_new": 19,
+    "raw_new": 18,
     "dropped_nonfood": [
       "薯条脆卜卜绒绒耳机包",
       "薯条脆卜卜嘭嘭单肩包",
@@ -46,7 +46,7 @@
       "麦当劳联名徽章",
       "麦当劳限定丝巾"
     ],
-    "items": 14
+    "items": 13
   },
   "items": [
     {
@@ -750,28 +750,6 @@
         }
       ],
       "storeCount": 5
-    },
-    {
-      "name": "柠檬脆脆麦旋风",
-      "price": 16.5,
-      "priceRange": null,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1960008",
-          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
-          "distance": 144,
-          "address": "中山大道888号新佳丽广场负一楼happy站台",
-          "productCode": "521836",
-          "price": 16.5
-        }
-      ],
-      "storeCount": 1
     }
   ]
 }

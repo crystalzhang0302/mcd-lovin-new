@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "city": "广州市",
     "anchor": "体育西路",
-    "generatedAt": "2026-12-06 10:51:25",
+    "generatedAt": "2026-12-07 03:57:56",
     "stores": [
       {
         "code": "1400011",
@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "raw_new": 19,
+    "raw_new": 21,
     "dropped_nonfood": [
       "薯条脆卜卜嘭嘭单肩包",
       "“葱不求人”按摩捶痒痒挠",
@@ -41,7 +41,7 @@
       "麦当劳联名徽章",
       "麦当劳限定丝巾"
     ],
-    "items": 13
+    "items": 15
   },
   "items": [
     {
@@ -274,6 +274,52 @@
       "storeCount": 4
     },
     {
+      "name": "蘸酱麦麦脆汁鸡",
+      "price": 18.0,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400011",
+          "name": "麦当劳广州今日广场餐厅",
+          "distance": 82,
+          "address": "体育西路77号首层及二层",
+          "productCode": "9900016940",
+          "price": 18.0
+        },
+        {
+          "code": "1400401",
+          "name": "麦当劳广州维多利广场餐厅",
+          "distance": 418,
+          "address": "体育西路101号维多利广场首层及二层部分",
+          "productCode": "9900016940",
+          "price": 18.0
+        },
+        {
+          "code": "1400194",
+          "name": "麦当劳广州正佳五楼餐厅",
+          "distance": 547,
+          "address": "天河路228号正佳广场五楼561铺",
+          "productCode": "9900016940",
+          "price": 18.0
+        },
+        {
+          "code": "1400489",
+          "name": "麦当劳广州富力盈通餐厅",
+          "distance": 563,
+          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
+          "productCode": "9900016940",
+          "price": 18.0
+        }
+      ],
+      "storeCount": 4
+    },
+    {
       "name": "酥酥多笋卷",
       "price": 21.0,
       "priceRange": null,
@@ -415,6 +461,52 @@
       "storeCount": 4
     },
     {
+      "name": "好好吃饭一人食",
+      "price": 39.9,
+      "priceRange": null,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "整整五件套"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400011",
+          "name": "麦当劳广州今日广场餐厅",
+          "distance": 82,
+          "address": "体育西路77号首层及二层",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "1400401",
+          "name": "麦当劳广州维多利广场餐厅",
+          "distance": 418,
+          "address": "体育西路101号维多利广场首层及二层部分",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "1400194",
+          "name": "麦当劳广州正佳五楼餐厅",
+          "distance": 547,
+          "address": "天河路228号正佳广场五楼561铺",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "1400489",
+          "name": "麦当劳广州富力盈通餐厅",
+          "distance": 563,
+          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
+          "productCode": "517047",
+          "price": 39.9
+        }
+      ],
+      "storeCount": 4
+    },
+    {
       "name": "蘸酱BFF四宫格小食盘",
       "price": 42.8,
       "priceRange": null,
@@ -461,51 +553,6 @@
       "storeCount": 4
     },
     {
-      "name": "初号机款炸鸡桶",
-      "price": 66.0,
-      "priceRange": null,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1400011",
-          "name": "麦当劳广州今日广场餐厅",
-          "distance": 82,
-          "address": "体育西路77号首层及二层",
-          "productCode": "522084",
-          "price": 66.0
-        },
-        {
-          "code": "1400401",
-          "name": "麦当劳广州维多利广场餐厅",
-          "distance": 418,
-          "address": "体育西路101号维多利广场首层及二层部分",
-          "productCode": "522084",
-          "price": 66.0
-        },
-        {
-          "code": "1400194",
-          "name": "麦当劳广州正佳五楼餐厅",
-          "distance": 547,
-          "address": "天河路228号正佳广场五楼561铺",
-          "productCode": "522084",
-          "price": 66.0
-        },
-        {
-          "code": "1400489",
-          "name": "麦当劳广州富力盈通餐厅",
-          "distance": 563,
-          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
-          "productCode": "522084",
-          "price": 66.0
-        }
-      ],
-      "storeCount": 4
-    },
-    {
       "name": "经典布朗尼风味麦旋风",
       "price": 16.5,
       "priceRange": null,
@@ -544,13 +591,12 @@
       "storeCount": 3
     },
     {
-      "name": "蘸酱麦麦脆汁鸡",
-      "price": 18.0,
+      "name": "初号机款炸鸡桶",
+      "price": 66.0,
       "priceRange": null,
-      "category": "蘸酱炸鸡",
+      "category": "小食甜品/其他",
       "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
+        "上新"
       ],
       "variants": null,
       "stores": [
@@ -559,24 +605,24 @@
           "name": "麦当劳广州今日广场餐厅",
           "distance": 82,
           "address": "体育西路77号首层及二层",
-          "productCode": "9900016940",
-          "price": 18.0
+          "productCode": "522084",
+          "price": 66.0
         },
         {
           "code": "1400401",
           "name": "麦当劳广州维多利广场餐厅",
           "distance": 418,
           "address": "体育西路101号维多利广场首层及二层部分",
-          "productCode": "9900016940",
-          "price": 18.0
+          "productCode": "522084",
+          "price": 66.0
         },
         {
-          "code": "1400489",
-          "name": "麦当劳广州富力盈通餐厅",
-          "distance": 563,
-          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
-          "productCode": "9900016940",
-          "price": 18.0
+          "code": "1400194",
+          "name": "麦当劳广州正佳五楼餐厅",
+          "distance": 547,
+          "address": "天河路228号正佳广场五楼561铺",
+          "productCode": "522084",
+          "price": 66.0
         }
       ],
       "storeCount": 3
@@ -610,6 +656,27 @@
         }
       ],
       "storeCount": 2
+    },
+    {
+      "name": "2号机款薯条盒",
+      "price": 66.0,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400489",
+          "name": "麦当劳广州富力盈通餐厅",
+          "distance": 563,
+          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
+          "productCode": "522071",
+          "price": 66.0
+        }
+      ],
+      "storeCount": 1
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06 10:57:49",
-  "date": "2026-12-06",
+  "generated_at": "2026-12-07 04:04:38",
+  "date": "2026-12-07",
   "anchor": {
     "city": "武汉市",
     "keyword": "江汉路"
@@ -14,11 +14,11 @@
     "businessEndTime": "00:15"
   },
   "stats": {
-    "menu_total": 135,
-    "tagged_new": 18,
+    "menu_total": 126,
+    "tagged_new": 17,
     "non_food_dropped": 3,
-    "food_new": 14,
-    "after_fold": 14
+    "food_new": 13,
+    "after_fold": 13
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -150,17 +150,6 @@
     {
       "code": "522081",
       "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ]
-    },
-    {
-      "code": "521836",
-      "name": "柠檬脆脆麦旋风",
       "price_fen": 1650,
       "price_yuan": 16.5,
       "category": "小食甜品/其他",

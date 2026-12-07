@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06 10:56:07",
-  "date": "2026-12-06",
+  "generated_at": "2026-12-07 04:03:09",
+  "date": "2026-12-07",
   "anchor": {
     "city": "南京市",
     "keyword": "新街口"
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 140,
+    "menu_total": 135,
     "tagged_new": 14,
     "non_food_dropped": 0,
     "food_new": 12,
@@ -22,6 +22,16 @@
   },
   "dropped_non_food": [],
   "pool": [
+    {
+      "code": "9900016937",
+      "name": "蘸酱炸鸡",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "人气热卖",
+      "tags": [
+        "蘸酱炸鸡上新"
+      ]
+    },
     {
       "code": "9900016953",
       "name": "蘸酱BFF四宫格小食盘",
@@ -34,16 +44,6 @@
       "variants": [
         "蘸酱BFF四宫格小食盘",
         "蘸酱BFF四宫格小食盘"
-      ]
-    },
-    {
-      "code": "9900016937",
-      "name": "蘸酱炸鸡",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "人气热卖",
-      "tags": [
-        "蘸酱炸鸡上新"
       ]
     },
     {
