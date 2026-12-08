@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 12:11:37",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-08 08:11:15",
+  "date": "2026-12-08",
   "anchor": {
     "city": "武汉市",
     "keyword": "江汉路"
@@ -11,7 +11,7 @@
     "address": "中山大道888号新佳丽广场负一楼happy站台",
     "distance_m": 144,
     "businessStartTime": "07:00",
-    "businessEndTime": "00:15"
+    "businessEndTime": "23:59"
   },
   "stats": {
     "menu_total": 128,

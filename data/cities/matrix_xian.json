@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "city": "西安市",
     "anchor": "钟楼",
-    "generatedAt": "2026-12-07 12:15:40",
+    "generatedAt": "2026-12-08 08:15:21",
     "stores": [
       {
         "code": "1960622",
@@ -38,9 +38,9 @@
     ]
   },
   "stats": {
-    "raw_new": 15,
+    "raw_new": 14,
     "dropped_nonfood": [],
-    "items": 15
+    "items": 14
   },
   "items": [
     {
@@ -361,60 +361,6 @@
           "distance": 1177,
           "address": "南大街合生汇",
           "productCode": "9900016939",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "蘸酱麦辣鸡翅",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1960622",
-          "name": "麦当劳西安开元餐厅",
-          "distance": 152,
-          "address": "东大街解放市场6号首层",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "1960668",
-          "name": "麦当劳西安北大街餐厅",
-          "distance": 255,
-          "address": "北大街28号",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "1960602",
-          "name": "麦当劳西安钟鼓楼餐厅",
-          "distance": 296,
-          "address": "西大街1号钟鼓楼广场",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "1960701",
-          "name": "麦当劳西安北大街地铁站下沉广场餐厅",
-          "distance": 1114,
-          "address": "北大街地铁站下沉广场",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "1960737",
-          "name": "麦当劳西安合生汇餐厅",
-          "distance": 1177,
-          "address": "南大街合生汇",
-          "productCode": "9900016941",
           "price": 11.9
         }
       ],

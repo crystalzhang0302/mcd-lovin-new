@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 12:04:47",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-08 08:04:01",
+  "date": "2026-12-08",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 127,
+    "menu_total": 122,
     "tagged_new": 18,
     "non_food_dropped": 4,
     "food_new": 14,
@@ -40,6 +40,17 @@
     {
       "code": "9900016938",
       "name": "蘸蘸脆鸡柳3重奏",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016939",
+      "name": "蘸酱麦辣大四角",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",
@@ -158,17 +169,6 @@
       "category": "小食甜品/其他",
       "tags": [
         "上新"
-      ]
-    },
-    {
-      "code": "522081",
-      "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
       ]
     },
     {

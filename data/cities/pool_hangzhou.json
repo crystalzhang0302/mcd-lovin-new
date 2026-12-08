@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 12:07:58",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-08 08:07:24",
+  "date": "2026-12-08",
   "anchor": {
     "city": "杭州市",
     "keyword": "武林广场"
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 131,
+    "menu_total": 127,
     "tagged_new": 16,
     "non_food_dropped": 0,
     "food_new": 15,

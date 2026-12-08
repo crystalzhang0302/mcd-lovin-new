@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 12:06:10",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-08 08:05:39",
+  "date": "2026-12-08",
   "anchor": {
     "city": "成都市",
     "keyword": "春熙路"
@@ -9,16 +9,16 @@
     "storeCode": "3450410",
     "storeName": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
     "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-    "distance_m": 173,
+    "distance_m": 152,
     "businessStartTime": "07:00",
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 119,
-    "tagged_new": 13,
+    "menu_total": 123,
+    "tagged_new": 16,
     "non_food_dropped": 0,
-    "food_new": 13,
-    "after_fold": 13
+    "food_new": 16,
+    "after_fold": 16
   },
   "dropped_non_food": [],
   "pool": [
@@ -35,6 +35,17 @@
     {
       "code": "9900016938",
       "name": "蘸蘸脆鸡柳3重奏",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016939",
+      "name": "蘸酱麦辣大四角",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",
@@ -119,6 +130,30 @@
         "套餐",
         "新升级",
         "更多汁"
+      ]
+    },
+    {
+      "code": "9900015008",
+      "name": "酥酥多笋卷三件套",
+      "price_fen": 3200,
+      "price_yuan": 32.0,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "全新升级",
+        "川香风味"
+      ]
+    },
+    {
+      "code": "522032",
+      "name": "酥酥多笋卷",
+      "price_fen": 2100,
+      "price_yuan": 21.0,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "单品",
+        "全新升级",
+        "川香风味"
       ]
     },
     {

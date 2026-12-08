@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 12:03:14",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-08 08:02:00",
+  "date": "2026-12-08",
   "anchor": {
     "city": "广州市",
     "keyword": "体育西路"
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 122,
+    "menu_total": 120,
     "tagged_new": 20,
     "non_food_dropped": 5,
     "food_new": 14,
@@ -76,6 +76,17 @@
       "name": "蘸酱麦麦脆汁鸡",
       "price_fen": 1800,
       "price_yuan": 18.0,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016099",
+      "name": "蘸酱脆皮鸡块",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
@@ -170,17 +181,6 @@
       "tags": [
         "上新",
         "第二份半价"
-      ]
-    },
-    {
-      "code": "522074",
-      "name": "苹果橙子热饮",
-      "price_fen": 990,
-      "price_yuan": 9.9,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "双重果香"
       ]
     }
   ]
