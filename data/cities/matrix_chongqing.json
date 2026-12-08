@@ -3,7 +3,7 @@
     "date": "2026-12-08",
     "city": "重庆市",
     "anchor": "解放碑",
-    "generatedAt": "2026-12-08 08:14:02",
+    "generatedAt": "2026-12-08 13:53:06",
     "stores": [
       {
         "code": "3450149",
@@ -38,7 +38,7 @@
     ]
   },
   "stats": {
-    "raw_new": 12,
+    "raw_new": 13,
     "dropped_nonfood": [
       "旋旋水手帽",
       "旋旋星愿贴"
@@ -96,114 +96,6 @@
           "address": "南滨路80号附2号麦当劳餐厅",
           "productCode": "522074",
           "price": 14.5
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "蘸酱麦辣鸡翅",
-      "price": 18.5,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3450149",
-          "name": "麦当劳重庆金鹰财富中心餐厅",
-          "distance": 73,
-          "address": "解放碑邹容路82号负一层",
-          "productCode": "9900016941",
-          "price": 18.5
-        },
-        {
-          "code": "3450146",
-          "name": "麦当劳重庆1089艺术美丽中心餐厅",
-          "distance": 236,
-          "address": "八一路53号负一层B01号、第一层103号",
-          "productCode": "9900016941",
-          "price": 18.5
-        },
-        {
-          "code": "3450379",
-          "name": "麦当劳重庆解放碑赛博城市餐厅",
-          "distance": 346,
-          "address": "解放碑街道民族路168号1层L1-2-1号",
-          "productCode": "9900016941",
-          "price": 18.5
-        },
-        {
-          "code": "3450136",
-          "name": "麦当劳重庆中信银行餐厅",
-          "distance": 1705,
-          "address": "江北城西大街5号负5楼",
-          "productCode": "9900016941",
-          "price": 18.5
-        },
-        {
-          "code": "3450303",
-          "name": "麦当劳重庆东原1891餐厅",
-          "distance": 1717,
-          "address": "南滨路80号附2号麦当劳餐厅",
-          "productCode": "9900016941",
-          "price": 18.5
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "蘸酱麦麦脆汁鸡",
-      "price": 19.0,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3450149",
-          "name": "麦当劳重庆金鹰财富中心餐厅",
-          "distance": 73,
-          "address": "解放碑邹容路82号负一层",
-          "productCode": "9900016940",
-          "price": 19.0
-        },
-        {
-          "code": "3450146",
-          "name": "麦当劳重庆1089艺术美丽中心餐厅",
-          "distance": 236,
-          "address": "八一路53号负一层B01号、第一层103号",
-          "productCode": "9900016940",
-          "price": 19.0
-        },
-        {
-          "code": "3450379",
-          "name": "麦当劳重庆解放碑赛博城市餐厅",
-          "distance": 346,
-          "address": "解放碑街道民族路168号1层L1-2-1号",
-          "productCode": "9900016940",
-          "price": 19.0
-        },
-        {
-          "code": "3450136",
-          "name": "麦当劳重庆中信银行餐厅",
-          "distance": 1705,
-          "address": "江北城西大街5号负5楼",
-          "productCode": "9900016940",
-          "price": 19.0
-        },
-        {
-          "code": "3450303",
-          "name": "麦当劳重庆东原1891餐厅",
-          "distance": 1717,
-          "address": "南滨路80号附2号麦当劳餐厅",
-          "productCode": "9900016940",
-          "price": 19.0
         }
       ],
       "storeCount": 5
@@ -355,6 +247,98 @@
       "storeCount": 4
     },
     {
+      "name": "蘸酱麦辣鸡翅",
+      "price": 18.5,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3450149",
+          "name": "麦当劳重庆金鹰财富中心餐厅",
+          "distance": 73,
+          "address": "解放碑邹容路82号负一层",
+          "productCode": "9900016941",
+          "price": 18.5
+        },
+        {
+          "code": "3450146",
+          "name": "麦当劳重庆1089艺术美丽中心餐厅",
+          "distance": 236,
+          "address": "八一路53号负一层B01号、第一层103号",
+          "productCode": "9900016941",
+          "price": 18.5
+        },
+        {
+          "code": "3450136",
+          "name": "麦当劳重庆中信银行餐厅",
+          "distance": 1705,
+          "address": "江北城西大街5号负5楼",
+          "productCode": "9900016941",
+          "price": 18.5
+        },
+        {
+          "code": "3450303",
+          "name": "麦当劳重庆东原1891餐厅",
+          "distance": 1717,
+          "address": "南滨路80号附2号麦当劳餐厅",
+          "productCode": "9900016941",
+          "price": 18.5
+        }
+      ],
+      "storeCount": 4
+    },
+    {
+      "name": "蘸酱麦麦脆汁鸡",
+      "price": 19.0,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3450149",
+          "name": "麦当劳重庆金鹰财富中心餐厅",
+          "distance": 73,
+          "address": "解放碑邹容路82号负一层",
+          "productCode": "9900016940",
+          "price": 19.0
+        },
+        {
+          "code": "3450146",
+          "name": "麦当劳重庆1089艺术美丽中心餐厅",
+          "distance": 236,
+          "address": "八一路53号负一层B01号、第一层103号",
+          "productCode": "9900016940",
+          "price": 19.0
+        },
+        {
+          "code": "3450136",
+          "name": "麦当劳重庆中信银行餐厅",
+          "distance": 1705,
+          "address": "江北城西大街5号负5楼",
+          "productCode": "9900016940",
+          "price": 19.0
+        },
+        {
+          "code": "3450303",
+          "name": "麦当劳重庆东原1891餐厅",
+          "distance": 1717,
+          "address": "南滨路80号附2号麦当劳餐厅",
+          "productCode": "9900016940",
+          "price": 19.0
+        }
+      ],
+      "storeCount": 4
+    },
+    {
       "name": "双层脆鸡堡",
       "price": 27.0,
       "priceRange": null,
@@ -363,7 +347,18 @@
         "上新",
         "特惠"
       ],
-      "variants": null,
+      "variants": [
+        {
+          "name": "双层脆鸡堡",
+          "code": "515295",
+          "price": 27.0
+        },
+        {
+          "name": "双层脆鸡堡",
+          "code": "522096",
+          "price": 27.0
+        }
+      ],
       "stores": [
         {
           "code": "3450146",

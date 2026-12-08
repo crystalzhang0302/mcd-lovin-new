@@ -4,8 +4,8 @@ window.NEW_DATA = {
   "city": "北京市",
   "anchor": "国贸",
   "poolAt": "beijing",
-  "matrixAt": "2026-12-08 08:01:09",
-  "generatedAt": "2026-12-08 08:16:33",
+  "matrixAt": "2026-12-08 13:41:26",
+  "generatedAt": "2026-12-08 13:55:34",
   "stores": [
    {
     "code": "1950564",
