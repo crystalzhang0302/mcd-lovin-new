@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 07:20:13",
+  "generated_at": "2026-12-09 15:24:46",
   "date": "2026-12-09",
   "anchor": {
     "city": "上海市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 128,
-    "tagged_new": 17,
+    "menu_total": 121,
+    "tagged_new": 14,
     "non_food_dropped": 1,
-    "food_new": 16,
-    "after_fold": 16
+    "food_new": 13,
+    "after_fold": 13
   },
   "dropped_non_food": [
     "旋旋水手帽"
@@ -31,17 +31,6 @@
       "price_yuan": 11.9,
       "category": "人气热卖",
       "tags": [
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016938",
-      "name": "蘸蘸脆鸡柳3重奏",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
         "蘸酱炸鸡上新"
       ]
     },
@@ -90,17 +79,6 @@
       ]
     },
     {
-      "code": "517047",
-      "name": "好好吃饭一人食",
-      "price_fen": 3990,
-      "price_yuan": 39.9,
-      "category": "精选单人餐",
-      "tags": [
-        "上新",
-        "整整五件套"
-      ]
-    },
-    {
       "code": "515295",
       "name": "双层脆鸡堡",
       "price_fen": 1190,
@@ -109,16 +87,6 @@
       "tags": [
         "上新",
         "特惠"
-      ]
-    },
-    {
-      "code": "517044",
-      "name": "EVA联动套餐",
-      "price_fen": 5990,
-      "price_yuan": 59.9,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "上新"
       ]
     },
     {
