@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "city": "上海市",
     "anchor": "人民广场",
-    "generatedAt": "2026-12-08 13:39:43",
+    "generatedAt": "2026-12-09 07:21:17",
     "stores": [
       {
         "code": "1450713",
@@ -38,11 +38,11 @@
     ]
   },
   "stats": {
-    "raw_new": 16,
+    "raw_new": 17,
     "dropped_nonfood": [
       "旋旋水手帽"
     ],
-    "items": 15
+    "items": 16
   },
   "items": [
     {
@@ -480,6 +480,60 @@
       "storeCount": 5
     },
     {
+      "name": "好好吃饭一人食",
+      "price": 39.9,
+      "priceRange": null,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "整整五件套"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1450713",
+          "name": "麦当劳上海黄浦华旭国际大厦餐厅",
+          "distance": 144,
+          "address": "南京东路街道西藏中路336号",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "1450441",
+          "name": "麦当劳上海福州路餐厅",
+          "distance": 235,
+          "address": "福州路666号",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "1450056",
+          "name": "麦当劳上海食品一店餐厅",
+          "distance": 355,
+          "address": "南京东路720号",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "1450195",
+          "name": "麦当劳上海雅居乐餐厅",
+          "distance": 382,
+          "address": "西藏中路525号",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "1450124",
+          "name": "麦当劳上海南京西路NX258餐厅",
+          "distance": 412,
+          "address": "南京西路258号1幢一层",
+          "productCode": "517047",
+          "price": 39.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
       "name": "蘸酱BFF四宫格小食盘",
       "price": 42.8,
       "priceRange": null,
@@ -660,18 +714,18 @@
           "price": 11.9
         },
         {
-          "code": "1450056",
-          "name": "麦当劳上海食品一店餐厅",
-          "distance": 355,
-          "address": "南京东路720号",
-          "productCode": "9900016939",
-          "price": 11.9
-        },
-        {
           "code": "1450195",
           "name": "麦当劳上海雅居乐餐厅",
           "distance": 382,
           "address": "西藏中路525号",
+          "productCode": "9900016939",
+          "price": 11.9
+        },
+        {
+          "code": "1450124",
+          "name": "麦当劳上海南京西路NX258餐厅",
+          "distance": 412,
+          "address": "南京西路258号1幢一层",
           "productCode": "9900016939",
           "price": 11.9
         }
@@ -725,13 +779,12 @@
       "storeCount": 4
     },
     {
-      "name": "好好吃饭一人食",
-      "price": 39.9,
+      "name": "EVA联动套餐",
+      "price": 59.9,
       "priceRange": null,
-      "category": "精选单人餐",
+      "category": "鸡肉汉堡/卷",
       "tags": [
-        "上新",
-        "整整五件套"
+        "上新"
       ],
       "variants": null,
       "stores": [
@@ -740,32 +793,32 @@
           "name": "麦当劳上海黄浦华旭国际大厦餐厅",
           "distance": 144,
           "address": "南京东路街道西藏中路336号",
-          "productCode": "517047",
-          "price": 39.9
-        },
-        {
-          "code": "1450441",
-          "name": "麦当劳上海福州路餐厅",
-          "distance": 235,
-          "address": "福州路666号",
-          "productCode": "517047",
-          "price": 39.9
+          "productCode": "517044",
+          "price": 59.9
         },
         {
           "code": "1450056",
           "name": "麦当劳上海食品一店餐厅",
           "distance": 355,
           "address": "南京东路720号",
-          "productCode": "517047",
-          "price": 39.9
+          "productCode": "517044",
+          "price": 59.9
         },
         {
           "code": "1450195",
           "name": "麦当劳上海雅居乐餐厅",
           "distance": 382,
           "address": "西藏中路525号",
-          "productCode": "517047",
-          "price": 39.9
+          "productCode": "517044",
+          "price": 59.9
+        },
+        {
+          "code": "1450124",
+          "name": "麦当劳上海南京西路NX258餐厅",
+          "distance": 412,
+          "address": "南京西路258号1幢一层",
+          "productCode": "517044",
+          "price": 59.9
         }
       ],
       "storeCount": 4

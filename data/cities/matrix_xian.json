@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "city": "西安市",
     "anchor": "钟楼",
-    "generatedAt": "2026-12-08 13:54:23",
+    "generatedAt": "2026-12-09 07:37:57",
     "stores": [
       {
         "code": "1960622",
@@ -38,9 +38,9 @@
     ]
   },
   "stats": {
-    "raw_new": 14,
+    "raw_new": 15,
     "dropped_nonfood": [],
-    "items": 14
+    "items": 15
   },
   "items": [
     {
@@ -791,6 +791,35 @@
         }
       ],
       "storeCount": 4
+    },
+    {
+      "name": "EVA联动套餐",
+      "price": null,
+      "priceRange": null,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1960668",
+          "name": "麦当劳西安北大街餐厅",
+          "distance": 255,
+          "address": "北大街28号",
+          "productCode": "517044",
+          "price": null
+        },
+        {
+          "code": "1960602",
+          "name": "麦当劳西安钟鼓楼餐厅",
+          "distance": 296,
+          "address": "西大街1号钟鼓楼广场",
+          "productCode": "517044",
+          "price": null
+        }
+      ],
+      "storeCount": 2
     }
   ]
 }

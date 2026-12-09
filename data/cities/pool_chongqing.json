@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08 13:52:24",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09 07:35:19",
+  "date": "2026-12-09",
   "anchor": {
     "city": "重庆市",
     "keyword": "解放碑"
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 106,
+    "menu_total": 107,
     "tagged_new": 11,
     "non_food_dropped": 2,
     "food_new": 9,
@@ -85,8 +85,8 @@
     {
       "code": "9900005462",
       "name": "板烧鸡腿堡三件套",
-      "price_fen": 5250,
-      "price_yuan": 52.5,
+      "price_fen": 5450,
+      "price_yuan": 54.5,
       "category": "鸡肉汉堡/卷",
       "tags": [
         "套餐",

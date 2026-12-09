@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08 13:50:47",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09 07:33:43",
+  "date": "2026-12-09",
   "anchor": {
     "city": "武汉市",
     "keyword": "江汉路"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 128,
-    "tagged_new": 17,
+    "menu_total": 129,
+    "tagged_new": 18,
     "non_food_dropped": 3,
-    "food_new": 13,
-    "after_fold": 13
+    "food_new": 14,
+    "after_fold": 14
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -111,6 +111,16 @@
       "tags": [
         "上新",
         "特惠"
+      ]
+    },
+    {
+      "code": "517044",
+      "name": "EVA联动套餐",
+      "price_fen": 5990,
+      "price_yuan": 59.9,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新"
       ]
     },
     {

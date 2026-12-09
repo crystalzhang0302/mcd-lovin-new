@@ -1,36 +1,36 @@
 window.CITY_MANIFEST = {
- "generatedAt": "2026-12-08 13:55:35",
+ "generatedAt": "2026-12-09 07:39:26",
  "default": "shanghai",
  "cities": [
   {
    "slug": "shanghai",
    "name": "上海",
-   "size_kb": 18
+   "size_kb": 19
   },
   {
    "slug": "beijing",
    "name": "北京",
-   "size_kb": 16
+   "size_kb": 17
   },
   {
    "slug": "guangzhou",
    "name": "广州",
-   "size_kb": 17
+   "size_kb": 18
   },
   {
    "slug": "shenzhen",
    "name": "深圳",
-   "size_kb": 19
+   "size_kb": 20
   },
   {
    "slug": "chengdu",
    "name": "成都",
-   "size_kb": 20
+   "size_kb": 23
   },
   {
    "slug": "hangzhou",
    "name": "杭州",
-   "size_kb": 20
+   "size_kb": 21
   },
   {
    "slug": "nanjing",
@@ -40,7 +40,7 @@ window.CITY_MANIFEST = {
   {
    "slug": "wuhan",
    "name": "武汉",
-   "size_kb": 20
+   "size_kb": 21
   },
   {
    "slug": "chongqing",

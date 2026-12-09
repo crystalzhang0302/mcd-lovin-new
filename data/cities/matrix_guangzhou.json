@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "city": "广州市",
     "anchor": "体育西路",
-    "generatedAt": "2026-12-08 13:43:21",
+    "generatedAt": "2026-12-09 07:24:59",
     "stores": [
       {
         "code": "1400011",
@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "raw_new": 21,
+    "raw_new": 22,
     "dropped_nonfood": [
       "薯条脆卜卜嘭嘭单肩包",
       "“葱不求人”按摩捶痒痒挠",
@@ -41,7 +41,7 @@
       "麦当劳联名徽章",
       "麦当劳限定丝巾"
     ],
-    "items": 15
+    "items": 16
   },
   "items": [
     {
@@ -599,13 +599,12 @@
       "storeCount": 4
     },
     {
-      "name": "经典布朗尼风味麦旋风",
-      "price": 16.5,
+      "name": "EVA联动套餐",
+      "price": 59.9,
       "priceRange": null,
-      "category": "小食甜品/其他",
+      "category": "鸡肉汉堡/卷",
       "tags": [
-        "上新",
-        "第二份半价"
+        "上新"
       ],
       "variants": null,
       "stores": [
@@ -614,27 +613,35 @@
           "name": "麦当劳广州今日广场餐厅",
           "distance": 82,
           "address": "体育西路77号首层及二层",
-          "productCode": "522081",
-          "price": 16.5
+          "productCode": "517044",
+          "price": 59.9
+        },
+        {
+          "code": "1400401",
+          "name": "麦当劳广州维多利广场餐厅",
+          "distance": 418,
+          "address": "体育西路101号维多利广场首层及二层部分",
+          "productCode": "517044",
+          "price": 59.9
         },
         {
           "code": "1400194",
           "name": "麦当劳广州正佳五楼餐厅",
           "distance": 547,
           "address": "天河路228号正佳广场五楼561铺",
-          "productCode": "522081",
-          "price": 16.5
+          "productCode": "517044",
+          "price": 59.9
         },
         {
           "code": "1400489",
           "name": "麦当劳广州富力盈通餐厅",
           "distance": 563,
           "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
-          "productCode": "522081",
-          "price": 16.5
+          "productCode": "517044",
+          "price": 59.9
         }
       ],
-      "storeCount": 3
+      "storeCount": 4
     },
     {
       "name": "初号机款炸鸡桶",
@@ -672,6 +679,36 @@
         }
       ],
       "storeCount": 3
+    },
+    {
+      "name": "经典布朗尼风味麦旋风",
+      "price": 16.5,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400011",
+          "name": "麦当劳广州今日广场餐厅",
+          "distance": 82,
+          "address": "体育西路77号首层及二层",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1400194",
+          "name": "麦当劳广州正佳五楼餐厅",
+          "distance": 547,
+          "address": "天河路228号正佳广场五楼561铺",
+          "productCode": "522081",
+          "price": 16.5
+        }
+      ],
+      "storeCount": 2
     },
     {
       "name": "2号机款薯条盒",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08 13:44:04",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09 07:25:43",
+  "date": "2026-12-09",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 122,
-    "tagged_new": 18,
+    "menu_total": 123,
+    "tagged_new": 19,
     "non_food_dropped": 4,
-    "food_new": 14,
-    "after_fold": 14
+    "food_new": 15,
+    "after_fold": 15
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -123,6 +123,16 @@
       "tags": [
         "上新",
         "特惠"
+      ]
+    },
+    {
+      "code": "517044",
+      "name": "EVA联动套餐",
+      "price_fen": 5990,
+      "price_yuan": 59.9,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新"
       ]
     },
     {
