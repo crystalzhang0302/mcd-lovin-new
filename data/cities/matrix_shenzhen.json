@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "city": "深圳市",
     "anchor": "华强北",
-    "generatedAt": "2026-12-09 07:27:02",
+    "generatedAt": "2026-12-10 11:03:20",
     "stores": [
       {
         "code": "1421180",
@@ -38,9 +38,8 @@
     ]
   },
   "stats": {
-    "raw_new": 20,
+    "raw_new": 19,
     "dropped_nonfood": [
-      "薯条脆卜卜嘭嘭单肩包",
       "旋旋水手帽",
       "旋旋星愿贴",
       "麦当劳联名徽章",
@@ -552,6 +551,44 @@
       "storeCount": 3
     },
     {
+      "name": "蘸酱麦辣大四角",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1421180",
+          "name": "麦当劳深圳华强北茂业餐厅",
+          "distance": 127,
+          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
+          "productCode": "9900016939",
+          "price": 11.9
+        },
+        {
+          "code": "1420245",
+          "name": "麦当劳深圳振中路餐厅",
+          "distance": 169,
+          "address": "华强北路华强广场1栋101建筑物的一部分",
+          "productCode": "9900016939",
+          "price": 11.9
+        },
+        {
+          "code": "1420077",
+          "name": "麦当劳深圳华强北餐厅",
+          "distance": 430,
+          "address": "华强北上步工业区102栋部分一层、部分二层",
+          "productCode": "9900016939",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 3
+    },
+    {
       "name": "好好吃饭一人食",
       "price": 39.9,
       "priceRange": null,
@@ -628,43 +665,6 @@
       "storeCount": 3
     },
     {
-      "name": "EVA联动套餐",
-      "price": 59.9,
-      "priceRange": null,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1421180",
-          "name": "麦当劳深圳华强北茂业餐厅",
-          "distance": 127,
-          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-          "productCode": "517044",
-          "price": 59.9
-        },
-        {
-          "code": "1420245",
-          "name": "麦当劳深圳振中路餐厅",
-          "distance": 169,
-          "address": "华强北路华强广场1栋101建筑物的一部分",
-          "productCode": "517044",
-          "price": 59.9
-        },
-        {
-          "code": "1420077",
-          "name": "麦当劳深圳华强北餐厅",
-          "distance": 430,
-          "address": "华强北上步工业区102栋部分一层、部分二层",
-          "productCode": "517044",
-          "price": 59.9
-        }
-      ],
-      "storeCount": 3
-    },
-    {
       "name": "初号机款炸鸡桶",
       "price": 66.0,
       "priceRange": null,
@@ -702,13 +702,12 @@
       "storeCount": 3
     },
     {
-      "name": "蘸酱麦辣大四角",
-      "price": 11.9,
+      "name": "EVA联动套餐",
+      "price": 59.9,
       "priceRange": null,
-      "category": "蘸酱炸鸡",
+      "category": "鸡肉汉堡/卷",
       "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
+        "上新"
       ],
       "variants": null,
       "stores": [
@@ -717,19 +716,11 @@
           "name": "麦当劳深圳华强北茂业餐厅",
           "distance": 127,
           "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-          "productCode": "9900016939",
-          "price": 11.9
-        },
-        {
-          "code": "1420077",
-          "name": "麦当劳深圳华强北餐厅",
-          "distance": 430,
-          "address": "华强北上步工业区102栋部分一层、部分二层",
-          "productCode": "9900016939",
-          "price": 11.9
+          "productCode": "517044",
+          "price": 59.9
         }
       ],
-      "storeCount": 2
+      "storeCount": 1
     }
   ]
 }

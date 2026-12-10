@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09 15:26:22",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10 11:00:53",
+  "date": "2026-12-10",
   "anchor": {
     "city": "广州市",
     "keyword": "体育西路"
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 118,
+    "menu_total": 117,
     "tagged_new": 19,
     "non_food_dropped": 4,
     "food_new": 15,
