@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 11:57:01",
+  "generated_at": "2026-12-11 18:37:38",
   "date": "2026-12-11",
   "anchor": {
     "city": "广州市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 118,
-    "tagged_new": 18,
+    "menu_total": 92,
+    "tagged_new": 17,
     "non_food_dropped": 4,
-    "food_new": 14,
-    "after_fold": 14
+    "food_new": 13,
+    "after_fold": 13
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -137,30 +137,6 @@
       ]
     },
     {
-      "code": "9900015008",
-      "name": "酥酥多笋卷三件套",
-      "price_fen": 3200,
-      "price_yuan": 32.0,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
-      "code": "522032",
-      "name": "酥酥多笋卷",
-      "price_fen": 2100,
-      "price_yuan": 21.0,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "单品",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
       "code": "522084",
       "name": "初号机款炸鸡桶",
       "price_fen": 6600,
@@ -179,6 +155,17 @@
       "tags": [
         "上新",
         "第二份半价"
+      ]
+    },
+    {
+      "code": "521337",
+      "name": "鲜萃冰咖",
+      "price_fen": 1150,
+      "price_yuan": 11.5,
+      "category": "饮品",
+      "tags": [
+        "冷饮",
+        "冰爽上新"
       ]
     }
   ]

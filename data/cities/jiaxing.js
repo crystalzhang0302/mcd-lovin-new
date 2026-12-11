@@ -5,7 +5,7 @@ window.NEW_DATA = {
   "anchor": "月河历史街区",
   "poolAt": "jiaxing",
   "matrixAt": "2026-12-11 12:13:39",
-  "generatedAt": "2026-12-11 12:13:39",
+  "generatedAt": "2026-12-11 18:41:58",
   "stores": [
    {
     "code": "3330756",
