@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10 11:02:29",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-11 11:59:24",
+  "date": "2026-12-11",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 122,
-    "tagged_new": 19,
+    "menu_total": 109,
+    "tagged_new": 17,
     "non_food_dropped": 4,
-    "food_new": 15,
-    "after_fold": 15
+    "food_new": 13,
+    "after_fold": 13
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -60,28 +60,6 @@
       ]
     },
     {
-      "code": "9900016941",
-      "name": "蘸酱麦辣鸡翅",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016940",
-      "name": "蘸酱麦麦脆汁鸡",
-      "price_fen": 1800,
-      "price_yuan": 18.0,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
       "code": "9900016099",
       "name": "蘸酱脆皮鸡块",
       "price_fen": 1190,
@@ -95,8 +73,8 @@
     {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 4280,
-      "price_yuan": 42.8,
+      "price_fen": 4180,
+      "price_yuan": 41.8,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",

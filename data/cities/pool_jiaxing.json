@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10 11:12:49",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-11 12:12:45",
+  "date": "2026-12-11",
   "anchor": {
     "city": "嘉兴市",
     "keyword": "月河历史街区"
@@ -15,10 +15,10 @@
   },
   "stats": {
     "menu_total": 114,
-    "tagged_new": 15,
+    "tagged_new": 14,
     "non_food_dropped": 1,
-    "food_new": 14,
-    "after_fold": 14
+    "food_new": 13,
+    "after_fold": 13
   },
   "dropped_non_food": [
     "旋旋水手帽"
@@ -46,17 +46,6 @@
       ]
     },
     {
-      "code": "9900016939",
-      "name": "蘸酱麦辣大四角",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
       "code": "9900016941",
       "name": "蘸酱麦辣鸡翅",
       "price_fen": 1190,
@@ -70,8 +59,8 @@
     {
       "code": "9900016940",
       "name": "蘸酱麦麦脆汁鸡",
-      "price_fen": 1800,
-      "price_yuan": 18.0,
+      "price_fen": 1190,
+      "price_yuan": 11.9,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",

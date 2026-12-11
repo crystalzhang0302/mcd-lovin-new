@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "city": "杭州市",
     "anchor": "武林广场",
-    "generatedAt": "2026-12-10 11:06:17",
+    "generatedAt": "2026-12-11 12:04:50",
     "stores": [
       {
         "code": "3330387",
@@ -38,11 +38,65 @@
     ]
   },
   "stats": {
-    "raw_new": 16,
+    "raw_new": 14,
     "dropped_nonfood": [],
-    "items": 16
+    "items": 14
   },
   "items": [
+    {
+      "name": "苹果橙子热饮",
+      "price": 9.9,
+      "priceRange": null,
+      "category": "饮品",
+      "tags": [
+        "上新",
+        "双重果香"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330387",
+          "name": "麦当劳杭州国大城市广场餐厅",
+          "distance": 162,
+          "address": "延安路609号B2层B234麦当劳铺位",
+          "productCode": "522074",
+          "price": 9.9
+        },
+        {
+          "code": "3330388",
+          "name": "麦当劳杭州西湖文化广场餐厅",
+          "distance": 699,
+          "address": "西湖文化广场9-4号",
+          "productCode": "522074",
+          "price": 9.9
+        },
+        {
+          "code": "3330605",
+          "name": "麦当劳杭州深蓝广场餐厅",
+          "distance": 877,
+          "address": "朝晖路203号绿城深蓝广场1楼",
+          "productCode": "522074",
+          "price": 9.9
+        },
+        {
+          "code": "3330629",
+          "name": "麦当劳杭州拱墅区集合大厦餐厅",
+          "distance": 1273,
+          "address": "文晖路与莫干山路交叉口集合大厦",
+          "productCode": "522074",
+          "price": 9.9
+        },
+        {
+          "code": "3330489",
+          "name": "麦当劳杭州拱墅区茶叶大厦餐厅",
+          "distance": 1368,
+          "address": "延安路310号茶叶大厦",
+          "productCode": "522074",
+          "price": 9.9
+        }
+      ],
+      "storeCount": 5
+    },
     {
       "name": "双层脆鸡堡",
       "price": 11.9,
@@ -151,6 +205,60 @@
       "storeCount": 5
     },
     {
+      "name": "蘸蘸脆鸡柳3重奏",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330387",
+          "name": "麦当劳杭州国大城市广场餐厅",
+          "distance": 162,
+          "address": "延安路609号B2层B234麦当劳铺位",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "3330388",
+          "name": "麦当劳杭州西湖文化广场餐厅",
+          "distance": 699,
+          "address": "西湖文化广场9-4号",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "3330605",
+          "name": "麦当劳杭州深蓝广场餐厅",
+          "distance": 877,
+          "address": "朝晖路203号绿城深蓝广场1楼",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "3330629",
+          "name": "麦当劳杭州拱墅区集合大厦餐厅",
+          "distance": 1273,
+          "address": "文晖路与莫干山路交叉口集合大厦",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
+          "code": "3330489",
+          "name": "麦当劳杭州拱墅区茶叶大厦餐厅",
+          "distance": 1368,
+          "address": "延安路310号茶叶大厦",
+          "productCode": "9900016938",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
       "name": "蘸酱麦辣鸡翅",
       "price": 11.9,
       "priceRange": null,
@@ -200,60 +308,6 @@
           "address": "延安路310号茶叶大厦",
           "productCode": "9900016941",
           "price": 11.9
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "蘸酱麦麦脆汁鸡",
-      "price": 18.0,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3330387",
-          "name": "麦当劳杭州国大城市广场餐厅",
-          "distance": 162,
-          "address": "延安路609号B2层B234麦当劳铺位",
-          "productCode": "9900016940",
-          "price": 18.0
-        },
-        {
-          "code": "3330388",
-          "name": "麦当劳杭州西湖文化广场餐厅",
-          "distance": 699,
-          "address": "西湖文化广场9-4号",
-          "productCode": "9900016940",
-          "price": 18.0
-        },
-        {
-          "code": "3330605",
-          "name": "麦当劳杭州深蓝广场餐厅",
-          "distance": 877,
-          "address": "朝晖路203号绿城深蓝广场1楼",
-          "productCode": "9900016940",
-          "price": 18.0
-        },
-        {
-          "code": "3330629",
-          "name": "麦当劳杭州拱墅区集合大厦餐厅",
-          "distance": 1273,
-          "address": "文晖路与莫干山路交叉口集合大厦",
-          "productCode": "9900016940",
-          "price": 18.0
-        },
-        {
-          "code": "3330489",
-          "name": "麦当劳杭州拱墅区茶叶大厦餐厅",
-          "distance": 1368,
-          "address": "延安路310号茶叶大厦",
-          "productCode": "9900016940",
-          "price": 18.0
         }
       ],
       "storeCount": 5
@@ -424,6 +478,60 @@
       "storeCount": 5
     },
     {
+      "name": "好好吃饭一人食",
+      "price": 39.9,
+      "priceRange": null,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "整整五件套"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3330387",
+          "name": "麦当劳杭州国大城市广场餐厅",
+          "distance": 162,
+          "address": "延安路609号B2层B234麦当劳铺位",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "3330388",
+          "name": "麦当劳杭州西湖文化广场餐厅",
+          "distance": 699,
+          "address": "西湖文化广场9-4号",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "3330605",
+          "name": "麦当劳杭州深蓝广场餐厅",
+          "distance": 877,
+          "address": "朝晖路203号绿城深蓝广场1楼",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "3330629",
+          "name": "麦当劳杭州拱墅区集合大厦餐厅",
+          "distance": 1273,
+          "address": "文晖路与莫干山路交叉口集合大厦",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "3330489",
+          "name": "麦当劳杭州拱墅区茶叶大厦餐厅",
+          "distance": 1368,
+          "address": "延安路310号茶叶大厦",
+          "productCode": "517047",
+          "price": 39.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
       "name": "蘸酱BFF四宫格小食盘",
       "price": 42.8,
       "priceRange": null,
@@ -531,98 +639,6 @@
       "storeCount": 5
     },
     {
-      "name": "苹果橙子热饮",
-      "price": 9.9,
-      "priceRange": null,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "双重果香"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3330387",
-          "name": "麦当劳杭州国大城市广场餐厅",
-          "distance": 162,
-          "address": "延安路609号B2层B234麦当劳铺位",
-          "productCode": "522074",
-          "price": 9.9
-        },
-        {
-          "code": "3330388",
-          "name": "麦当劳杭州西湖文化广场餐厅",
-          "distance": 699,
-          "address": "西湖文化广场9-4号",
-          "productCode": "522074",
-          "price": 9.9
-        },
-        {
-          "code": "3330629",
-          "name": "麦当劳杭州拱墅区集合大厦餐厅",
-          "distance": 1273,
-          "address": "文晖路与莫干山路交叉口集合大厦",
-          "productCode": "522074",
-          "price": 9.9
-        },
-        {
-          "code": "3330489",
-          "name": "麦当劳杭州拱墅区茶叶大厦餐厅",
-          "distance": 1368,
-          "address": "延安路310号茶叶大厦",
-          "productCode": "522074",
-          "price": 9.9
-        }
-      ],
-      "storeCount": 4
-    },
-    {
-      "name": "蘸蘸脆鸡柳3重奏",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3330387",
-          "name": "麦当劳杭州国大城市广场餐厅",
-          "distance": 162,
-          "address": "延安路609号B2层B234麦当劳铺位",
-          "productCode": "9900016938",
-          "price": 11.9
-        },
-        {
-          "code": "3330605",
-          "name": "麦当劳杭州深蓝广场餐厅",
-          "distance": 877,
-          "address": "朝晖路203号绿城深蓝广场1楼",
-          "productCode": "9900016938",
-          "price": 11.9
-        },
-        {
-          "code": "3330629",
-          "name": "麦当劳杭州拱墅区集合大厦餐厅",
-          "distance": 1273,
-          "address": "文晖路与莫干山路交叉口集合大厦",
-          "productCode": "9900016938",
-          "price": 11.9
-        },
-        {
-          "code": "3330489",
-          "name": "麦当劳杭州拱墅区茶叶大厦餐厅",
-          "distance": 1368,
-          "address": "延安路310号茶叶大厦",
-          "productCode": "9900016938",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 4
-    },
-    {
       "name": "蘸酱麦辣大四角",
       "price": 11.9,
       "priceRange": null,
@@ -710,97 +726,6 @@
           "address": "延安路310号茶叶大厦",
           "productCode": "522081",
           "price": 16.5
-        }
-      ],
-      "storeCount": 4
-    },
-    {
-      "name": "好好吃饭一人食",
-      "price": 39.9,
-      "priceRange": null,
-      "category": "精选单人餐",
-      "tags": [
-        "上新",
-        "整整五件套"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3330387",
-          "name": "麦当劳杭州国大城市广场餐厅",
-          "distance": 162,
-          "address": "延安路609号B2层B234麦当劳铺位",
-          "productCode": "517047",
-          "price": 39.9
-        },
-        {
-          "code": "3330605",
-          "name": "麦当劳杭州深蓝广场餐厅",
-          "distance": 877,
-          "address": "朝晖路203号绿城深蓝广场1楼",
-          "productCode": "517047",
-          "price": 39.9
-        },
-        {
-          "code": "3330629",
-          "name": "麦当劳杭州拱墅区集合大厦餐厅",
-          "distance": 1273,
-          "address": "文晖路与莫干山路交叉口集合大厦",
-          "productCode": "517047",
-          "price": 39.9
-        },
-        {
-          "code": "3330489",
-          "name": "麦当劳杭州拱墅区茶叶大厦餐厅",
-          "distance": 1368,
-          "address": "延安路310号茶叶大厦",
-          "productCode": "517047",
-          "price": 39.9
-        }
-      ],
-      "storeCount": 4
-    },
-    {
-      "name": "EVA联动套餐",
-      "price": 59.9,
-      "priceRange": null,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3330387",
-          "name": "麦当劳杭州国大城市广场餐厅",
-          "distance": 162,
-          "address": "延安路609号B2层B234麦当劳铺位",
-          "productCode": "517044",
-          "price": 59.9
-        },
-        {
-          "code": "3330388",
-          "name": "麦当劳杭州西湖文化广场餐厅",
-          "distance": 699,
-          "address": "西湖文化广场9-4号",
-          "productCode": "517044",
-          "price": 59.9
-        },
-        {
-          "code": "3330605",
-          "name": "麦当劳杭州深蓝广场餐厅",
-          "distance": 877,
-          "address": "朝晖路203号绿城深蓝广场1楼",
-          "productCode": "517044",
-          "price": 59.9
-        },
-        {
-          "code": "3330629",
-          "name": "麦当劳杭州拱墅区集合大厦餐厅",
-          "distance": 1273,
-          "address": "文晖路与莫干山路交叉口集合大厦",
-          "productCode": "517044",
-          "price": 59.9
         }
       ],
       "storeCount": 4

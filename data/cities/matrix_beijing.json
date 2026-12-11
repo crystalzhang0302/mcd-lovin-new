@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "city": "北京市",
     "anchor": "国贸",
-    "generatedAt": "2026-12-10 11:00:14",
+    "generatedAt": "2026-12-11 11:56:15",
     "stores": [
       {
         "code": "1950564",
@@ -428,7 +428,7 @@
     },
     {
       "name": "蘸酱麦麦脆汁鸡",
-      "price": 18.0,
+      "price": 11.9,
       "priceRange": null,
       "category": "蘸酱炸鸡",
       "tags": [
@@ -443,7 +443,7 @@
           "distance": 269,
           "address": "东三环中路39号院建外SOHO-A座",
           "productCode": "9900016940",
-          "price": 18.0
+          "price": 11.9
         },
         {
           "code": "1950581",
@@ -451,7 +451,7 @@
           "distance": 394,
           "address": "光华东里8号院1号楼B1层B1-03商铺 ",
           "productCode": "9900016940",
-          "price": 18.0
+          "price": 11.9
         },
         {
           "code": "1950754",
@@ -459,7 +459,7 @@
           "distance": 538,
           "address": "阳光保险金融中心地下一层麦当劳",
           "productCode": "9900016940",
-          "price": 18.0
+          "price": 11.9
         },
         {
           "code": "1950553",
@@ -467,7 +467,7 @@
           "distance": 729,
           "address": "东三环中路25号住总大厦",
           "productCode": "9900016940",
-          "price": 18.0
+          "price": 11.9
         }
       ],
       "storeCount": 4
@@ -586,44 +586,6 @@
       "storeCount": 3
     },
     {
-      "name": "好好吃饭一人食",
-      "price": 39.9,
-      "priceRange": null,
-      "category": "精选单人餐",
-      "tags": [
-        "上新",
-        "整整五件套"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1950564",
-          "name": "麦当劳北京建外SOHO(A座)餐厅",
-          "distance": 269,
-          "address": "东三环中路39号院建外SOHO-A座",
-          "productCode": "517047",
-          "price": 39.9
-        },
-        {
-          "code": "1950581",
-          "name": "麦当劳北京光华东里餐厅",
-          "distance": 394,
-          "address": "光华东里8号院1号楼B1层B1-03商铺 ",
-          "productCode": "517047",
-          "price": 39.9
-        },
-        {
-          "code": "1950925",
-          "name": "麦当劳北京光华路世纪财富中心餐厅",
-          "distance": 649,
-          "address": "光华路5号院世纪财富中心B1-107",
-          "productCode": "517047",
-          "price": 39.9
-        }
-      ],
-      "storeCount": 3
-    },
-    {
       "name": "蘸酱BFF四宫格小食盘",
       "price": 42.8,
       "priceRange": null,
@@ -697,6 +659,36 @@
         }
       ],
       "storeCount": 3
+    },
+    {
+      "name": "好好吃饭一人食",
+      "price": 39.9,
+      "priceRange": null,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "整整五件套"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1950564",
+          "name": "麦当劳北京建外SOHO(A座)餐厅",
+          "distance": 269,
+          "address": "东三环中路39号院建外SOHO-A座",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
+          "code": "1950581",
+          "name": "麦当劳北京光华东里餐厅",
+          "distance": 394,
+          "address": "光华东里8号院1号楼B1层B1-03商铺 ",
+          "productCode": "517047",
+          "price": 39.9
+        }
+      ],
+      "storeCount": 2
     }
   ]
 }

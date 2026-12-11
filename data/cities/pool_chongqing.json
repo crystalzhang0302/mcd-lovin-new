@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10 11:09:59",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-11 12:09:24",
+  "date": "2026-12-11",
   "anchor": {
     "city": "重庆市",
     "keyword": "解放碑"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 95,
-    "tagged_new": 11,
+    "menu_total": 101,
+    "tagged_new": 10,
     "non_food_dropped": 2,
-    "food_new": 9,
-    "after_fold": 8
+    "food_new": 8,
+    "after_fold": 7
   },
   "dropped_non_food": [
     "旋旋水手帽",
@@ -28,8 +28,8 @@
     {
       "code": "9900016937",
       "name": "蘸酱炸鸡",
-      "price_fen": 1850,
-      "price_yuan": 18.5,
+      "price_fen": 1900,
+      "price_yuan": 19.0,
       "category": "人气热卖",
       "tags": [
         "蘸酱炸鸡上新"
@@ -103,17 +103,6 @@
       "tags": [
         "上新",
         "冬日限定"
-      ]
-    },
-    {
-      "code": "522074",
-      "name": "苹果橙子热饮",
-      "price_fen": 1450,
-      "price_yuan": 14.5,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "双重果香"
       ]
     }
   ]

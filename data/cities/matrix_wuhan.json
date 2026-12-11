@@ -1,10 +1,16 @@
 {
   "meta": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "city": "武汉市",
     "anchor": "江汉路",
-    "generatedAt": "2026-12-10 17:17:40",
+    "generatedAt": "2026-12-11 12:08:50",
     "stores": [
+      {
+        "code": "1960008",
+        "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+        "distance": 144,
+        "address": "中山大道888号新佳丽广场负一楼happy站台"
+      },
       {
         "code": "1960138",
         "name": "麦当劳武汉江汉路大汉口餐厅",
@@ -22,18 +28,25 @@
         "name": "麦当劳武汉江汉路X118餐厅",
         "distance": 348,
         "address": "江汉路118号港澳中心一层L104、二层L203号商铺"
+      },
+      {
+        "code": "1960258",
+        "name": "麦当劳武汉民众乐园餐厅",
+        "distance": 610,
+        "address": "中山大道704号"
       }
     ]
   },
   "stats": {
-    "raw_new": 22,
+    "raw_new": 19,
     "dropped_nonfood": [
       "薯条脆卜卜绒绒耳机包",
       "薯条脆卜卜嘭嘭单肩包",
       "麦当劳联名复古棒球帽",
-      "麦当劳联名徽章"
+      "麦当劳联名徽章",
+      "麦当劳限定丝巾"
     ],
-    "items": 18
+    "items": 14
   },
   "items": [
     {
@@ -48,6 +61,14 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "515295",
+          "price": 11.9
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
@@ -70,9 +91,17 @@
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "515295",
           "price": 11.9
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "515295",
+          "price": 11.9
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
       "name": "蘸酱炸鸡三选一",
@@ -85,6 +114,14 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "9900016936",
+          "price": 11.9
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
@@ -107,9 +144,17 @@
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "9900016936",
           "price": 11.9
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "9900016936",
+          "price": 11.9
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
       "name": "蘸蘸脆鸡柳3重奏",
@@ -123,6 +168,14 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "9900016938",
+          "price": 11.9
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
@@ -145,9 +198,17 @@
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "9900016938",
           "price": 11.9
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "9900016938",
+          "price": 11.9
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
       "name": "蘸酱麦辣大四角",
@@ -161,6 +222,14 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "9900016939",
+          "price": 11.9
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
@@ -183,9 +252,17 @@
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "9900016939",
           "price": 11.9
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "9900016939",
+          "price": 11.9
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
       "name": "蘸酱麦麦脆汁鸡",
@@ -199,6 +276,14 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "9900016940",
+          "price": 11.9
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
@@ -221,9 +306,17 @@
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "9900016940",
           "price": 11.9
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "9900016940",
+          "price": 11.9
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
       "name": "蘸酱麦辣鸡翅",
@@ -237,6 +330,14 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "9900016941",
+          "price": 11.9
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
@@ -259,89 +360,21 @@
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "9900016941",
           "price": 11.9
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "9900016941",
+          "price": 11.9
         }
       ],
-      "storeCount": 3
-    },
-    {
-      "name": "鲜萃冰咖",
-      "price": 12.0,
-      "priceRange": null,
-      "category": "饮品",
-      "tags": [
-        "冷饮",
-        "冰爽上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1960138",
-          "name": "麦当劳武汉江汉路大汉口餐厅",
-          "distance": 149,
-          "address": "水塔街中山大道539号",
-          "productCode": "521337",
-          "price": 12.0
-        },
-        {
-          "code": "1960073",
-          "name": "麦当劳武汉宝利金餐厅",
-          "distance": 169,
-          "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺",
-          "productCode": "521337",
-          "price": 12.0
-        },
-        {
-          "code": "1960327",
-          "name": "麦当劳武汉江汉路X118餐厅",
-          "distance": 348,
-          "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
-          "productCode": "521337",
-          "price": 12.0
-        }
-      ],
-      "storeCount": 3
-    },
-    {
-      "name": "苹果橙子热饮",
-      "price": 13.0,
-      "priceRange": null,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "双重果香"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1960138",
-          "name": "麦当劳武汉江汉路大汉口餐厅",
-          "distance": 149,
-          "address": "水塔街中山大道539号",
-          "productCode": "522074",
-          "price": 13.0
-        },
-        {
-          "code": "1960073",
-          "name": "麦当劳武汉宝利金餐厅",
-          "distance": 169,
-          "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺",
-          "productCode": "522074",
-          "price": 13.0
-        },
-        {
-          "code": "1960327",
-          "name": "麦当劳武汉江汉路X118餐厅",
-          "distance": 348,
-          "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
-          "productCode": "522074",
-          "price": 13.0
-        }
-      ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
       "name": "经典布朗尼风味麦旋风",
-      "price": 16.0,
+      "price": 16.5,
       "priceRange": null,
       "category": "小食甜品/其他",
       "tags": [
@@ -351,12 +384,20 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
           "address": "水塔街中山大道539号",
           "productCode": "522081",
-          "price": 16.0
+          "price": 16.5
         },
         {
           "code": "1960073",
@@ -364,7 +405,7 @@
           "distance": 169,
           "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺",
           "productCode": "522081",
-          "price": 16.0
+          "price": 16.5
         },
         {
           "code": "1960327",
@@ -372,53 +413,77 @@
           "distance": 348,
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "522081",
-          "price": 16.0
+          "price": 16.5
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "522081",
+          "price": 16.5
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
-      "name": "麦辣大四角",
-      "price": 16.0,
+      "name": "酥酥多笋卷",
+      "price": 21.0,
       "priceRange": null,
-      "category": "炸鸡",
+      "category": "鸡肉汉堡/卷",
       "tags": [
         "单品",
-        "惊喜回归",
-        "黄金酥脆"
+        "全新升级",
+        "川香风味"
       ],
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "522032",
+          "price": 21.0
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
           "address": "水塔街中山大道539号",
-          "productCode": "522083",
-          "price": 16.0
+          "productCode": "522032",
+          "price": 21.0
         },
         {
           "code": "1960073",
           "name": "麦当劳武汉宝利金餐厅",
           "distance": 169,
           "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺",
-          "productCode": "522083",
-          "price": 16.0
+          "productCode": "522032",
+          "price": 21.0
         },
         {
           "code": "1960327",
           "name": "麦当劳武汉江汉路X118餐厅",
           "distance": 348,
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
-          "productCode": "522083",
-          "price": 16.0
+          "productCode": "522032",
+          "price": 21.0
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "522032",
+          "price": 21.0
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
       "name": "板烧鸡腿堡三件套",
-      "price": 35.0,
+      "price": 34.5,
       "priceRange": null,
       "category": "鸡肉汉堡/卷",
       "tags": [
@@ -429,12 +494,20 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "9900005462",
+          "price": 34.5
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
           "address": "水塔街中山大道539号",
           "productCode": "9900005462",
-          "price": 35.0
+          "price": 34.5
         },
         {
           "code": "1960073",
@@ -442,7 +515,7 @@
           "distance": 169,
           "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺",
           "productCode": "9900005462",
-          "price": 35.0
+          "price": 34.5
         },
         {
           "code": "1960327",
@@ -450,10 +523,18 @@
           "distance": 348,
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "9900005462",
-          "price": 35.0
+          "price": 34.5
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "9900005462",
+          "price": 34.5
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
       "name": "好好吃饭一人食",
@@ -467,6 +548,14 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "517047",
+          "price": 39.9
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
@@ -489,9 +578,17 @@
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "517047",
           "price": 39.9
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "517047",
+          "price": 39.9
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
       "name": "蘸酱BFF四宫格小食盘",
@@ -505,6 +602,14 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "9900015729",
+          "price": 42.8
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
@@ -527,9 +632,17 @@
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "9900015729",
           "price": 42.8
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "9900015729",
+          "price": 42.8
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
       "name": "初号机款炸鸡桶",
@@ -542,6 +655,14 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "522084",
+          "price": 66.0
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
@@ -564,82 +685,67 @@
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "522084",
           "price": 66.0
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "522084",
+          "price": 66.0
         }
       ],
-      "storeCount": 3
+      "storeCount": 5
     },
     {
-      "name": "月下相思扭扭薯",
-      "price": 15.5,
+      "name": "苹果橙子热饮",
+      "price": 9.9,
       "priceRange": null,
-      "category": "小食甜品/其他",
+      "category": "饮品",
       "tags": [
         "上新",
-        "口口酥脆",
-        "薯香十足"
+        "双重果香"
       ],
       "variants": null,
       "stores": [
+        {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "522074",
+          "price": 9.9
+        },
         {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
           "address": "水塔街中山大道539号",
-          "productCode": "521901",
-          "price": 15.5
-        }
-      ],
-      "storeCount": 1
-    },
-    {
-      "name": "三文鱼双虾至尊月堡",
-      "price": 31.0,
-      "priceRange": null,
-      "category": "巨无霸牛鱼肉堡",
-      "tags": [
-        "上新",
-        "精选三文鱼",
-        "整颗虾仁"
-      ],
-      "variants": null,
-      "stores": [
+          "productCode": "522074",
+          "price": 9.9
+        },
         {
-          "code": "1960138",
-          "name": "麦当劳武汉江汉路大汉口餐厅",
-          "distance": 149,
-          "address": "水塔街中山大道539号",
-          "productCode": "521903",
-          "price": 31.0
-        }
-      ],
-      "storeCount": 1
-    },
-    {
-      "name": "三文鱼双虾至尊月堡三件套",
-      "price": 36.9,
-      "priceRange": null,
-      "category": "巨无霸牛鱼肉堡",
-      "tags": [
-        "上新",
-        "精选三文鱼",
-        "整颗虾仁"
-      ],
-      "variants": null,
-      "stores": [
+          "code": "1960327",
+          "name": "麦当劳武汉江汉路X118餐厅",
+          "distance": 348,
+          "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
+          "productCode": "522074",
+          "price": 9.9
+        },
         {
-          "code": "1960138",
-          "name": "麦当劳武汉江汉路大汉口餐厅",
-          "distance": 149,
-          "address": "水塔街中山大道539号",
-          "productCode": "9900015851",
-          "price": 36.9
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "522074",
+          "price": 9.9
         }
       ],
-      "storeCount": 1
+      "storeCount": 4
     },
     {
       "name": "EVA联动套餐",
-      "price": null,
+      "price": 59.9,
       "priceRange": null,
       "category": "鸡肉汉堡/卷",
       "tags": [
@@ -648,15 +754,31 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "517044",
+          "price": 59.9
+        },
+        {
           "code": "1960073",
           "name": "麦当劳武汉宝利金餐厅",
           "distance": 169,
           "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺",
           "productCode": "517044",
-          "price": null
+          "price": 59.9
+        },
+        {
+          "code": "1960258",
+          "name": "麦当劳武汉民众乐园餐厅",
+          "distance": 610,
+          "address": "中山大道704号",
+          "productCode": "517044",
+          "price": 59.9
         }
       ],
-      "storeCount": 1
+      "storeCount": 3
     }
   ]
 }
