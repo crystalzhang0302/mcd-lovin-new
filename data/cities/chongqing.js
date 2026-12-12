@@ -5,7 +5,7 @@ window.NEW_DATA = {
   "anchor": "解放碑",
   "poolAt": "chongqing",
   "matrixAt": "2026-12-12 12:19:12",
-  "generatedAt": "2026-12-12 12:21:59",
+  "generatedAt": "2026-12-12 17:22:46",
   "stores": [
    {
     "code": "3450149",
