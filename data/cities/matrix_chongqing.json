@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "city": "重庆市",
     "anchor": "解放碑",
-    "generatedAt": "2026-12-11 12:10:42",
+    "generatedAt": "2026-12-12 12:19:12",
     "stores": [
       {
         "code": "3450149",
@@ -38,12 +38,12 @@
     ]
   },
   "stats": {
-    "raw_new": 11,
+    "raw_new": 10,
     "dropped_nonfood": [
       "旋旋水手帽",
       "旋旋星愿贴"
     ],
-    "items": 9
+    "items": 8
   },
   "items": [
     {
@@ -102,7 +102,7 @@
     },
     {
       "name": "板烧鸡腿堡三件套",
-      "price": 52.5,
+      "price": 54.5,
       "priceRange": null,
       "category": "鸡肉汉堡/卷",
       "tags": [
@@ -118,7 +118,7 @@
           "distance": 73,
           "address": "解放碑邹容路82号负一层",
           "productCode": "9900005462",
-          "price": 52.5
+          "price": 54.5
         },
         {
           "code": "3450146",
@@ -126,7 +126,7 @@
           "distance": 236,
           "address": "八一路53号负一层B01号、第一层103号",
           "productCode": "9900005462",
-          "price": 52.5
+          "price": 54.5
         },
         {
           "code": "3450379",
@@ -134,7 +134,7 @@
           "distance": 346,
           "address": "解放碑街道民族路168号1层L1-2-1号",
           "productCode": "9900005462",
-          "price": 52.5
+          "price": 54.5
         },
         {
           "code": "3450136",
@@ -142,7 +142,7 @@
           "distance": 1705,
           "address": "江北城西大街5号负5楼",
           "productCode": "9900005462",
-          "price": 52.5
+          "price": 54.5
         },
         {
           "code": "3450303",
@@ -150,7 +150,7 @@
           "distance": 1717,
           "address": "南滨路80号附2号麦当劳餐厅",
           "productCode": "9900005462",
-          "price": 52.5
+          "price": 54.5
         }
       ],
       "storeCount": 5
@@ -311,50 +311,12 @@
           "price": 19.0
         },
         {
-          "code": "3450146",
-          "name": "麦当劳重庆1089艺术美丽中心餐厅",
-          "distance": 236,
-          "address": "八一路53号负一层B01号、第一层103号",
-          "productCode": "9900016940",
-          "price": 19.0
-        },
-        {
           "code": "3450303",
           "name": "麦当劳重庆东原1891餐厅",
           "distance": 1717,
           "address": "南滨路80号附2号麦当劳餐厅",
           "productCode": "9900016940",
           "price": 19.0
-        }
-      ],
-      "storeCount": 3
-    },
-    {
-      "name": "经典布朗尼风味麦旋风",
-      "price": 17.5,
-      "priceRange": null,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "冬日限定"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3450149",
-          "name": "麦当劳重庆金鹰财富中心餐厅",
-          "distance": 73,
-          "address": "解放碑邹容路82号负一层",
-          "productCode": "522081",
-          "price": 17.5
-        },
-        {
-          "code": "3450136",
-          "name": "麦当劳重庆中信银行餐厅",
-          "distance": 1705,
-          "address": "江北城西大街5号负5楼",
-          "productCode": "522081",
-          "price": 17.5
         }
       ],
       "storeCount": 2
