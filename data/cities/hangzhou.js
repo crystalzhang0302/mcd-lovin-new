@@ -5,7 +5,7 @@ window.NEW_DATA = {
   "anchor": "武林广场",
   "poolAt": "hangzhou",
   "matrixAt": "2026-12-13 10:02:29",
-  "generatedAt": "2026-12-13 10:09:56",
+  "generatedAt": "2026-12-13 16:42:17",
   "stores": [
    {
     "code": "3330387",
