@@ -3,26 +3,8 @@
     "date": "2026-12-14",
     "city": "成都市",
     "anchor": "春熙路",
-    "generatedAt": "2026-12-14 10:30:19",
+    "generatedAt": "2026-12-14 17:58:29",
     "stores": [
-      {
-        "code": "3450410",
-        "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-        "distance": 152,
-        "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）"
-      },
-      {
-        "code": "3450069",
-        "name": "麦当劳成都第一城餐厅",
-        "distance": 246,
-        "address": "小科甲巷１号二层30、31号商铺（IFS）对面"
-      },
-      {
-        "code": "3450069003",
-        "name": "成都锦江区春熙路地铁站快捷小站",
-        "distance": 253,
-        "address": "春熙路地铁站D1号商铺"
-      },
       {
         "code": "3450339",
         "name": "麦当劳成都锦江总府路茂业百货餐厅",
@@ -38,15 +20,45 @@
     ]
   },
   "stats": {
-    "raw_new": 20,
+    "raw_new": 16,
     "dropped_nonfood": [
       "薯条脆卜卜嘭嘭单肩包",
       "旋旋水手帽",
       "旋旋星愿贴"
     ],
-    "items": 17
+    "items": 13
   },
   "items": [
+    {
+      "name": "鲜萃冰咖",
+      "price": 11.5,
+      "priceRange": null,
+      "category": "饮品",
+      "tags": [
+        "冷饮",
+        "冰爽上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3450339",
+          "name": "麦当劳成都锦江总府路茂业百货餐厅",
+          "distance": 260,
+          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
+          "productCode": "521337",
+          "price": 11.5
+        },
+        {
+          "code": "3450043",
+          "name": "麦当劳成都壹购广场餐厅",
+          "distance": 396,
+          "address": "东大街上东大街段１３３号壹购潮流广场",
+          "productCode": "521337",
+          "price": 11.5
+        }
+      ],
+      "storeCount": 2
+    },
     {
       "name": "双层脆鸡堡",
       "price": 11.9,
@@ -59,30 +71,6 @@
       "variants": null,
       "stores": [
         {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "515295",
-          "price": 11.9
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "515295",
-          "price": 11.9
-        },
-        {
-          "code": "3450069003",
-          "name": "成都锦江区春熙路地铁站快捷小站",
-          "distance": 253,
-          "address": "春熙路地铁站D1号商铺",
-          "productCode": "515295",
-          "price": 11.9
-        },
-        {
           "code": "3450339",
           "name": "麦当劳成都锦江总府路茂业百货餐厅",
           "distance": 260,
@@ -99,275 +87,7 @@
           "price": 11.9
         }
       ],
-      "storeCount": 5
-    },
-    {
-      "name": "蘸酱炸鸡三选一",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "人气热卖",
-      "tags": [
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "9900016936",
-          "price": 11.9
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "9900016936",
-          "price": 11.9
-        },
-        {
-          "code": "3450069003",
-          "name": "成都锦江区春熙路地铁站快捷小站",
-          "distance": 253,
-          "address": "春熙路地铁站D1号商铺",
-          "productCode": "9900016936",
-          "price": 11.9
-        },
-        {
-          "code": "3450339",
-          "name": "麦当劳成都锦江总府路茂业百货餐厅",
-          "distance": 260,
-          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
-          "productCode": "9900016936",
-          "price": 11.9
-        },
-        {
-          "code": "3450043",
-          "name": "麦当劳成都壹购广场餐厅",
-          "distance": 396,
-          "address": "东大街上东大街段１３３号壹购潮流广场",
-          "productCode": "9900016936",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "蘸蘸脆鸡柳3重奏",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "9900016938",
-          "price": 11.9
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "9900016938",
-          "price": 11.9
-        },
-        {
-          "code": "3450069003",
-          "name": "成都锦江区春熙路地铁站快捷小站",
-          "distance": 253,
-          "address": "春熙路地铁站D1号商铺",
-          "productCode": "9900016938",
-          "price": 11.9
-        },
-        {
-          "code": "3450339",
-          "name": "麦当劳成都锦江总府路茂业百货餐厅",
-          "distance": 260,
-          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
-          "productCode": "9900016938",
-          "price": 11.9
-        },
-        {
-          "code": "3450043",
-          "name": "麦当劳成都壹购广场餐厅",
-          "distance": 396,
-          "address": "东大街上东大街段１３３号壹购潮流广场",
-          "productCode": "9900016938",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "蘸酱麦辣鸡翅",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "3450069003",
-          "name": "成都锦江区春熙路地铁站快捷小站",
-          "distance": 253,
-          "address": "春熙路地铁站D1号商铺",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "3450339",
-          "name": "麦当劳成都锦江总府路茂业百货餐厅",
-          "distance": 260,
-          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "3450043",
-          "name": "麦当劳成都壹购广场餐厅",
-          "distance": 396,
-          "address": "东大街上东大街段１３３号壹购潮流广场",
-          "productCode": "9900016941",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "经典布朗尼风味麦旋风",
-      "price": 16.5,
-      "priceRange": null,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "3450069003",
-          "name": "成都锦江区春熙路地铁站快捷小站",
-          "distance": 253,
-          "address": "春熙路地铁站D1号商铺",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "3450339",
-          "name": "麦当劳成都锦江总府路茂业百货餐厅",
-          "distance": 260,
-          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "3450043",
-          "name": "麦当劳成都壹购广场餐厅",
-          "distance": 396,
-          "address": "东大街上东大街段１３３号壹购潮流广场",
-          "productCode": "522081",
-          "price": 16.5
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "初号机款炸鸡桶",
-      "price": 66.0,
-      "priceRange": null,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "522084",
-          "price": 66.0
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "522084",
-          "price": 66.0
-        },
-        {
-          "code": "3450069003",
-          "name": "成都锦江区春熙路地铁站快捷小站",
-          "distance": 253,
-          "address": "春熙路地铁站D1号商铺",
-          "productCode": "522084",
-          "price": 66.0
-        },
-        {
-          "code": "3450339",
-          "name": "麦当劳成都锦江总府路茂业百货餐厅",
-          "distance": 260,
-          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
-          "productCode": "522084",
-          "price": 66.0
-        },
-        {
-          "code": "3450043",
-          "name": "麦当劳成都壹购广场餐厅",
-          "distance": 396,
-          "address": "东大街上东大街段１３３号壹购潮流广场",
-          "productCode": "522084",
-          "price": 66.0
-        }
-      ],
-      "storeCount": 5
+      "storeCount": 2
     },
     {
       "name": "蘸酱脆皮鸡块4块",
@@ -381,22 +101,6 @@
       "variants": null,
       "stores": [
         {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "9900016099",
-          "price": 11.9
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "9900016099",
-          "price": 11.9
-        },
-        {
           "code": "3450339",
           "name": "麦当劳成都锦江总府路茂业百货餐厅",
           "distance": 260,
@@ -413,10 +117,39 @@
           "price": 11.9
         }
       ],
-      "storeCount": 4
+      "storeCount": 2
     },
     {
-      "name": "蘸酱麦辣大四角",
+      "name": "蘸酱炸鸡三选一",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "人气热卖",
+      "tags": [
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3450339",
+          "name": "麦当劳成都锦江总府路茂业百货餐厅",
+          "distance": 260,
+          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
+          "productCode": "9900016936",
+          "price": 11.9
+        },
+        {
+          "code": "3450043",
+          "name": "麦当劳成都壹购广场餐厅",
+          "distance": 396,
+          "address": "东大街上东大街段１３３号壹购潮流广场",
+          "productCode": "9900016936",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "蘸蘸脆鸡柳3重奏",
       "price": 11.9,
       "priceRange": null,
       "category": "蘸酱炸鸡",
@@ -427,27 +160,11 @@
       "variants": null,
       "stores": [
         {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "9900016939",
-          "price": 11.9
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "9900016939",
-          "price": 11.9
-        },
-        {
-          "code": "3450069003",
-          "name": "成都锦江区春熙路地铁站快捷小站",
-          "distance": 253,
-          "address": "春熙路地铁站D1号商铺",
-          "productCode": "9900016939",
+          "code": "3450339",
+          "name": "麦当劳成都锦江总府路茂业百货餐厅",
+          "distance": 260,
+          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
+          "productCode": "9900016938",
           "price": 11.9
         },
         {
@@ -455,105 +172,71 @@
           "name": "麦当劳成都壹购广场餐厅",
           "distance": 396,
           "address": "东大街上东大街段１３３号壹购潮流广场",
-          "productCode": "9900016939",
+          "productCode": "9900016938",
           "price": 11.9
         }
       ],
-      "storeCount": 4
+      "storeCount": 2
     },
     {
-      "name": "酥酥多笋卷",
-      "price": 21.0,
+      "name": "蘸酱麦麦脆汁鸡",
+      "price": 11.9,
       "priceRange": null,
-      "category": "鸡肉汉堡/卷",
+      "category": "蘸酱炸鸡",
       "tags": [
-        "单品",
-        "全新升级",
-        "川香风味"
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
       ],
       "variants": null,
       "stores": [
-        {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "522032",
-          "price": 21.0
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "522032",
-          "price": 21.0
-        },
         {
           "code": "3450339",
           "name": "麦当劳成都锦江总府路茂业百货餐厅",
           "distance": 260,
           "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
-          "productCode": "522032",
-          "price": 21.0
+          "productCode": "9900016940",
+          "price": 11.9
         },
         {
           "code": "3450043",
           "name": "麦当劳成都壹购广场餐厅",
           "distance": 396,
           "address": "东大街上东大街段１３３号壹购潮流广场",
-          "productCode": "522032",
-          "price": 21.0
+          "productCode": "9900016940",
+          "price": 11.9
         }
       ],
-      "storeCount": 4
+      "storeCount": 2
     },
     {
-      "name": "酥酥多笋卷三件套",
-      "price": 32.0,
+      "name": "蘸酱麦辣鸡翅",
+      "price": 11.9,
       "priceRange": null,
-      "category": "鸡肉汉堡/卷",
+      "category": "蘸酱炸鸡",
       "tags": [
-        "套餐",
-        "全新升级",
-        "川香风味"
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
       ],
       "variants": null,
       "stores": [
-        {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "9900015008",
-          "price": 32.0
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "9900015008",
-          "price": 32.0
-        },
         {
           "code": "3450339",
           "name": "麦当劳成都锦江总府路茂业百货餐厅",
           "distance": 260,
           "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
-          "productCode": "9900015008",
-          "price": 32.0
+          "productCode": "9900016941",
+          "price": 11.9
         },
         {
           "code": "3450043",
           "name": "麦当劳成都壹购广场餐厅",
           "distance": 396,
           "address": "东大街上东大街段１３３号壹购潮流广场",
-          "productCode": "9900015008",
-          "price": 32.0
+          "productCode": "9900016941",
+          "price": 11.9
         }
       ],
-      "storeCount": 4
+      "storeCount": 2
     },
     {
       "name": "板烧鸡腿堡三件套",
@@ -568,22 +251,6 @@
       "variants": null,
       "stores": [
         {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "9900005462",
-          "price": 34.5
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "9900005462",
-          "price": 34.5
-        },
-        {
           "code": "3450339",
           "name": "麦当劳成都锦江总府路茂业百货餐厅",
           "distance": 260,
@@ -600,7 +267,7 @@
           "price": 34.5
         }
       ],
-      "storeCount": 4
+      "storeCount": 2
     },
     {
       "name": "好好吃饭一人食",
@@ -614,22 +281,6 @@
       "variants": null,
       "stores": [
         {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "517047",
-          "price": 39.9
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "517047",
-          "price": 39.9
-        },
-        {
           "code": "3450339",
           "name": "麦当劳成都锦江总府路茂业百货餐厅",
           "distance": 260,
@@ -646,7 +297,7 @@
           "price": 39.9
         }
       ],
-      "storeCount": 4
+      "storeCount": 2
     },
     {
       "name": "蘸酱BFF四宫格小食盘",
@@ -660,22 +311,6 @@
       "variants": null,
       "stores": [
         {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "9900015729",
-          "price": 42.8
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "9900015729",
-          "price": 42.8
-        },
-        {
           "code": "3450339",
           "name": "麦当劳成都锦江总府路茂业百货餐厅",
           "distance": 260,
@@ -692,45 +327,7 @@
           "price": 42.8
         }
       ],
-      "storeCount": 4
-    },
-    {
-      "name": "苹果橙子热饮",
-      "price": 9.9,
-      "priceRange": null,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "双重果香"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "522074",
-          "price": 9.9
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "522074",
-          "price": 9.9
-        },
-        {
-          "code": "3450339",
-          "name": "麦当劳成都锦江总府路茂业百货餐厅",
-          "distance": 260,
-          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
-          "productCode": "522074",
-          "price": 9.9
-        }
-      ],
-      "storeCount": 3
+      "storeCount": 2
     },
     {
       "name": "EVA联动套餐",
@@ -743,14 +340,6 @@
       "variants": null,
       "stores": [
         {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "517044",
-          "price": 59.9
-        },
-        {
           "code": "3450339",
           "name": "麦当劳成都锦江总府路茂业百货餐厅",
           "distance": 260,
@@ -767,67 +356,58 @@
           "price": 59.9
         }
       ],
-      "storeCount": 3
+      "storeCount": 2
     },
     {
-      "name": "麦麦蛋挞",
-      "price": 8.0,
+      "name": "初号机款炸鸡桶",
+      "price": 66.0,
       "priceRange": null,
       "category": "小食甜品/其他",
       "tags": [
-        "上新",
-        "奶香酥脆"
+        "上新"
       ],
       "variants": null,
       "stores": [
         {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "522105",
-          "price": 8.0
+          "code": "3450339",
+          "name": "麦当劳成都锦江总府路茂业百货餐厅",
+          "distance": 260,
+          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
+          "productCode": "522084",
+          "price": 66.0
         },
         {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "522105",
-          "price": 8.0
+          "code": "3450043",
+          "name": "麦当劳成都壹购广场餐厅",
+          "distance": 396,
+          "address": "东大街上东大街段１３３号壹购潮流广场",
+          "productCode": "522084",
+          "price": 66.0
         }
       ],
       "storeCount": 2
     },
     {
-      "name": "蛋挞饮品两件套",
-      "price": 11.8,
+      "name": "苹果橙子热饮",
+      "price": 13.0,
       "priceRange": null,
-      "category": "小食甜品/其他",
+      "category": "饮品",
       "tags": [
         "上新",
-        "奶香酥脆"
+        "双重果香"
       ],
       "variants": null,
       "stores": [
         {
-          "code": "3450410",
-          "name": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
-          "distance": 152,
-          "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-          "productCode": "9900017160",
-          "price": 11.8
-        },
-        {
-          "code": "3450069",
-          "name": "麦当劳成都第一城餐厅",
-          "distance": 246,
-          "address": "小科甲巷１号二层30、31号商铺（IFS）对面",
-          "productCode": "9900017160",
-          "price": 11.8
+          "code": "3450339",
+          "name": "麦当劳成都锦江总府路茂业百货餐厅",
+          "distance": 260,
+          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
+          "productCode": "522074",
+          "price": 13.0
         }
       ],
-      "storeCount": 2
+      "storeCount": 1
     }
   ]
 }

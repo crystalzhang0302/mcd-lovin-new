@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 10:24:43",
+  "generated_at": "2026-12-14 17:56:48",
   "date": "2026-12-14",
   "anchor": {
     "city": "广州市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 121,
-    "tagged_new": 20,
+    "menu_total": 89,
+    "tagged_new": 18,
     "non_food_dropped": 5,
-    "food_new": 15,
-    "after_fold": 15
+    "food_new": 13,
+    "after_fold": 13
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -61,17 +61,6 @@
       ]
     },
     {
-      "code": "9900016941",
-      "name": "蘸酱麦辣鸡翅",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
       "code": "9900016940",
       "name": "蘸酱麦麦脆汁鸡",
       "price_fen": 1190,
@@ -96,8 +85,8 @@
     {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 4280,
-      "price_yuan": 42.8,
+      "price_fen": 4330,
+      "price_yuan": 43.3,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
@@ -149,30 +138,6 @@
       ]
     },
     {
-      "code": "9900015008",
-      "name": "酥酥多笋卷三件套",
-      "price_fen": 3200,
-      "price_yuan": 32.0,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
-      "code": "522032",
-      "name": "酥酥多笋卷",
-      "price_fen": 2100,
-      "price_yuan": 21.0,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "单品",
-        "全新升级",
-        "川香风味"
-      ]
-    },
-    {
       "code": "522084",
       "name": "初号机款炸鸡桶",
       "price_fen": 6600,
@@ -191,6 +156,17 @@
       "tags": [
         "上新",
         "第二份半价"
+      ]
+    },
+    {
+      "code": "521337",
+      "name": "鲜萃冰咖",
+      "price_fen": 1150,
+      "price_yuan": 11.5,
+      "category": "饮品",
+      "tags": [
+        "冷饮",
+        "冰爽上新"
       ]
     }
   ]

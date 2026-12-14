@@ -5,7 +5,7 @@ window.NEW_DATA = {
   "anchor": "华强北",
   "poolAt": "shenzhen",
   "matrixAt": "2026-12-14 10:28:20",
-  "generatedAt": "2026-12-14 10:39:23",
+  "generatedAt": "2026-12-14 18:01:26",
   "stores": [
    {
     "code": "1421180",
