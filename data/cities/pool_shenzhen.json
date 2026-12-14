@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13 09:57:49",
-  "date": "2026-12-13",
+  "generated_at": "2026-12-14 10:26:42",
+  "date": "2026-12-14",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 127,
-    "tagged_new": 17,
+    "menu_total": 120,
+    "tagged_new": 19,
     "non_food_dropped": 3,
-    "food_new": 14,
-    "after_fold": 14
+    "food_new": 16,
+    "after_fold": 16
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -168,6 +168,28 @@
       "category": "小食甜品/其他",
       "tags": [
         "上新"
+      ]
+    },
+    {
+      "code": "522105",
+      "name": "麦麦蛋挞",
+      "price_fen": 800,
+      "price_yuan": 8.0,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "奶香酥脆"
+      ]
+    },
+    {
+      "code": "9900017160",
+      "name": "蛋挞饮品两件套",
+      "price_fen": 1180,
+      "price_yuan": 11.8,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "奶香酥脆"
       ]
     },
     {
