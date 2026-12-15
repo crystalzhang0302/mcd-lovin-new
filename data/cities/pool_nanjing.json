@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14 17:58:56",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-15 16:24:19",
+  "date": "2026-12-15",
   "anchor": {
     "city": "南京市",
     "keyword": "新街口"
@@ -15,10 +15,10 @@
   },
   "stats": {
     "menu_total": 93,
-    "tagged_new": 12,
+    "tagged_new": 14,
     "non_food_dropped": 0,
-    "food_new": 12,
-    "after_fold": 12
+    "food_new": 14,
+    "after_fold": 14
   },
   "dropped_non_food": [],
   "pool": [
@@ -110,6 +110,18 @@
       ]
     },
     {
+      "code": "1406",
+      "name": "板烧鸡腿堡（可去酱）",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ]
+    },
+    {
       "code": "515295",
       "name": "双层脆鸡堡",
       "price_fen": 1190,
@@ -130,6 +142,17 @@
         "套餐",
         "新升级",
         "更多汁"
+      ]
+    },
+    {
+      "code": "9900017176",
+      "name": "汉堡开心乐园餐",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "开心乐园",
+      "tags": [
+        "童年童款",
+        "玩具上新啦"
       ]
     },
     {

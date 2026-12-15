@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14 17:57:57",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-15 16:22:32",
+  "date": "2026-12-15",
   "anchor": {
     "city": "成都市",
     "keyword": "春熙路"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 75,
-    "tagged_new": 16,
+    "menu_total": 87,
+    "tagged_new": 18,
     "non_food_dropped": 3,
-    "food_new": 13,
-    "after_fold": 13
+    "food_new": 15,
+    "after_fold": 15
   },
   "dropped_non_food": [
     "旋旋水手帽",
@@ -103,6 +103,18 @@
       ]
     },
     {
+      "code": "1406",
+      "name": "板烧鸡腿堡（可去酱）",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ]
+    },
+    {
       "code": "515295",
       "name": "双层脆鸡堡",
       "price_fen": 1190,
@@ -133,6 +145,17 @@
         "套餐",
         "新升级",
         "更多汁"
+      ]
+    },
+    {
+      "code": "9900017176",
+      "name": "汉堡开心乐园餐",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "开心乐园",
+      "tags": [
+        "童年童款",
+        "玩具上新啦"
       ]
     },
     {

@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "city": "成都市",
     "anchor": "春熙路",
-    "generatedAt": "2026-12-14 17:58:29",
+    "generatedAt": "2026-12-15 16:23:35",
     "stores": [
       {
         "code": "3450339",
@@ -20,13 +20,13 @@
     ]
   },
   "stats": {
-    "raw_new": 16,
+    "raw_new": 18,
     "dropped_nonfood": [
       "薯条脆卜卜嘭嘭单肩包",
       "旋旋水手帽",
       "旋旋星愿贴"
     ],
-    "items": 13
+    "items": 15
   },
   "items": [
     {
@@ -234,6 +234,67 @@
           "address": "东大街上东大街段１３３号壹购潮流广场",
           "productCode": "9900016941",
           "price": 11.9
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "板烧鸡腿堡（可去酱）",
+      "price": 23.5,
+      "priceRange": null,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3450339",
+          "name": "麦当劳成都锦江总府路茂业百货餐厅",
+          "distance": 260,
+          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
+          "productCode": "1406",
+          "price": 23.5
+        },
+        {
+          "code": "3450043",
+          "name": "麦当劳成都壹购广场餐厅",
+          "distance": 396,
+          "address": "东大街上东大街段１３３号壹购潮流广场",
+          "productCode": "1406",
+          "price": 23.5
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "汉堡开心乐园餐",
+      "price": 23.5,
+      "priceRange": null,
+      "category": "开心乐园",
+      "tags": [
+        "童年童款",
+        "玩具上新啦"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "3450339",
+          "name": "麦当劳成都锦江总府路茂业百货餐厅",
+          "distance": 260,
+          "address": "总府路1号茂业百货二层1号内部铺位号9F02001X商铺",
+          "productCode": "9900017176",
+          "price": 23.5
+        },
+        {
+          "code": "3450043",
+          "name": "麦当劳成都壹购广场餐厅",
+          "distance": 396,
+          "address": "东大街上东大街段１３３号壹购潮流广场",
+          "productCode": "9900017176",
+          "price": 23.5
         }
       ],
       "storeCount": 2
