@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14 10:38:35",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-16 10:21:15",
+  "date": "2026-12-16",
   "anchor": {
     "city": "嘉兴市",
     "keyword": "月河历史街区"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 100,
-    "tagged_new": 13,
+    "menu_total": 104,
+    "tagged_new": 16,
     "non_food_dropped": 1,
-    "food_new": 12,
-    "after_fold": 12
+    "food_new": 15,
+    "after_fold": 15
   },
   "dropped_non_food": [
     "旋旋水手帽"
@@ -90,6 +90,18 @@
       ]
     },
     {
+      "code": "1406",
+      "name": "板烧鸡腿堡",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ]
+    },
+    {
       "code": "515295",
       "name": "双层脆鸡堡",
       "price_fen": 1190,
@@ -134,6 +146,30 @@
         "单品",
         "全新升级",
         "川香风味"
+      ]
+    },
+    {
+      "code": "9900017172",
+      "name": "汉堡开心乐园餐",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017170",
+      "name": "鱼排堡开心乐园餐",
+      "price_fen": 2400,
+      "price_yuan": 24.0,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
       ]
     },
     {

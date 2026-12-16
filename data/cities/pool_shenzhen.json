@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14 10:26:42",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-16 10:07:16",
+  "date": "2026-12-16",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 120,
-    "tagged_new": 19,
+    "menu_total": 122,
+    "tagged_new": 24,
     "non_food_dropped": 3,
-    "food_new": 16,
-    "after_fold": 16
+    "food_new": 21,
+    "after_fold": 21
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -114,6 +114,18 @@
       ]
     },
     {
+      "code": "1406",
+      "name": "板烧鸡腿堡",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ]
+    },
+    {
       "code": "515295",
       "name": "双层脆鸡堡",
       "price_fen": 1190,
@@ -158,6 +170,54 @@
         "单品",
         "全新升级",
         "川香风味"
+      ]
+    },
+    {
+      "code": "9900017172",
+      "name": "汉堡开心乐园餐",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017170",
+      "name": "鱼排堡开心乐园餐",
+      "price_fen": 2400,
+      "price_yuan": 24.0,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017174",
+      "name": "麦乐鸡开心乐园餐",
+      "price_fen": 2500,
+      "price_yuan": 25.0,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017175",
+      "name": "开心亲子双人餐",
+      "price_fen": 5950,
+      "price_yuan": 59.5,
+      "category": "开心乐园",
+      "tags": [
+        "开心亲子餐",
+        "童年童款",
+        "玩具上新啦"
       ]
     },
     {

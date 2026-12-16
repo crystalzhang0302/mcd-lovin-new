@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14 10:35:49",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-16 10:17:34",
+  "date": "2026-12-16",
   "anchor": {
     "city": "重庆市",
     "keyword": "解放碑"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 106,
-    "tagged_new": 9,
+    "menu_total": 107,
+    "tagged_new": 13,
     "non_food_dropped": 2,
-    "food_new": 7,
-    "after_fold": 6
+    "food_new": 11,
+    "after_fold": 11
   },
   "dropped_non_food": [
     "旋旋水手帽",
@@ -33,20 +33,6 @@
       "category": "人气热卖",
       "tags": [
         "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016953",
-      "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 6400,
-      "price_yuan": 64.0,
-      "category": "人气热卖",
-      "tags": [
-        "蘸酱炸鸡新吃法"
-      ],
-      "variants": [
-        "蘸酱BFF四宫格小食盘",
-        "蘸酱BFF四宫格小食盘"
       ]
     },
     {
@@ -83,6 +69,29 @@
       ]
     },
     {
+      "code": "9900016953",
+      "name": "蘸酱BFF四宫格小食盘",
+      "price_fen": 6400,
+      "price_yuan": 64.0,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡新吃法"
+      ]
+    },
+    {
+      "code": "1406",
+      "name": "板烧鸡腿堡",
+      "price_fen": 2700,
+      "price_yuan": 27.0,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ]
+    },
+    {
       "code": "9900005462",
       "name": "板烧鸡腿堡三件套",
       "price_fen": 5250,
@@ -92,6 +101,54 @@
         "套餐",
         "新升级",
         "更多汁"
+      ]
+    },
+    {
+      "code": "9900017172",
+      "name": "汉堡开心乐园餐",
+      "price_fen": 2550,
+      "price_yuan": 25.5,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017170",
+      "name": "鱼排堡开心乐园餐",
+      "price_fen": 2900,
+      "price_yuan": 29.0,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017174",
+      "name": "麦乐鸡开心乐园餐",
+      "price_fen": 2700,
+      "price_yuan": 27.0,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017175",
+      "name": "开心亲子双人餐",
+      "price_fen": 7850,
+      "price_yuan": 78.5,
+      "category": "开心乐园",
+      "tags": [
+        "开心亲子餐",
+        "童年童款",
+        "玩具上新啦"
       ]
     }
   ]
