@@ -3,7 +3,7 @@
     "date": "2026-12-16",
     "city": "广州市",
     "anchor": "体育西路",
-    "generatedAt": "2026-12-16 10:06:19",
+    "generatedAt": "2026-12-16 13:47:59",
     "stores": [
       {
         "code": "1400011",
@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "raw_new": 27,
+    "raw_new": 26,
     "dropped_nonfood": [
       "薯条脆卜卜嘭嘭单肩包",
       "“葱不求人”按摩捶痒痒挠",
@@ -41,7 +41,7 @@
       "麦当劳联名徽章",
       "麦当劳限定丝巾"
     ],
-    "items": 21
+    "items": 20
   },
   "items": [
     {
@@ -222,52 +222,6 @@
           "distance": 563,
           "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
           "productCode": "9900016938",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 4
-    },
-    {
-      "name": "蘸酱麦辣大四角",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1400011",
-          "name": "麦当劳广州今日广场餐厅",
-          "distance": 82,
-          "address": "体育西路77号首层及二层",
-          "productCode": "9900016939",
-          "price": 11.9
-        },
-        {
-          "code": "1400401",
-          "name": "麦当劳广州维多利广场餐厅",
-          "distance": 418,
-          "address": "体育西路101号维多利广场首层及二层部分",
-          "productCode": "9900016939",
-          "price": 11.9
-        },
-        {
-          "code": "1400194",
-          "name": "麦当劳广州正佳五楼餐厅",
-          "distance": 547,
-          "address": "天河路228号正佳广场五楼561铺",
-          "productCode": "9900016939",
-          "price": 11.9
-        },
-        {
-          "code": "1400489",
-          "name": "麦当劳广州富力盈通餐厅",
-          "distance": 563,
-          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
-          "productCode": "9900016939",
           "price": 11.9
         }
       ],
@@ -600,7 +554,7 @@
       "storeCount": 4
     },
     {
-      "name": "蘸酱麦麦脆汁鸡",
+      "name": "蘸酱麦辣大四角",
       "price": 11.9,
       "priceRange": null,
       "category": "蘸酱炸鸡",
@@ -615,7 +569,7 @@
           "name": "麦当劳广州今日广场餐厅",
           "distance": 82,
           "address": "体育西路77号首层及二层",
-          "productCode": "9900016940",
+          "productCode": "9900016939",
           "price": 11.9
         },
         {
@@ -623,15 +577,15 @@
           "name": "麦当劳广州维多利广场餐厅",
           "distance": 418,
           "address": "体育西路101号维多利广场首层及二层部分",
-          "productCode": "9900016940",
+          "productCode": "9900016939",
           "price": 11.9
         },
         {
-          "code": "1400194",
-          "name": "麦当劳广州正佳五楼餐厅",
-          "distance": 547,
-          "address": "天河路228号正佳广场五楼561铺",
-          "productCode": "9900016940",
+          "code": "1400489",
+          "name": "麦当劳广州富力盈通餐厅",
+          "distance": 563,
+          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
+          "productCode": "9900016939",
           "price": 11.9
         }
       ],

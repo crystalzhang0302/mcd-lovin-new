@@ -1,28 +1,26 @@
 {
-  "generated_at": "2026-12-16 10:21:15",
+  "generated_at": "2026-12-16 14:02:21",
   "date": "2026-12-16",
   "anchor": {
     "city": "嘉兴市",
     "keyword": "月河历史街区"
   },
   "store": {
-    "storeCode": "3330756",
-    "storeName": "麦当劳嘉兴南湖区华庭街餐厅",
-    "address": "华庭街购物中心N区营业用房N118、N233号商铺",
-    "distance_m": 251,
+    "storeCode": "3330325",
+    "storeName": "麦当劳嘉兴戴梦得餐厅",
+    "address": "禾兴南路520号",
+    "distance_m": 1316,
     "businessStartTime": "07:00",
-    "businessEndTime": "22:00"
+    "businessEndTime": "23:00"
   },
   "stats": {
-    "menu_total": 104,
-    "tagged_new": 16,
-    "non_food_dropped": 1,
-    "food_new": 15,
-    "after_fold": 15
+    "menu_total": 109,
+    "tagged_new": 14,
+    "non_food_dropped": 0,
+    "food_new": 13,
+    "after_fold": 13
   },
-  "dropped_non_food": [
-    "旋旋水手帽"
-  ],
+  "dropped_non_food": [],
   "pool": [
     {
       "code": "9900016936",
@@ -37,17 +35,6 @@
     {
       "code": "9900016938",
       "name": "蘸蘸脆鸡柳3重奏",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016939",
-      "name": "蘸酱麦辣大四角",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",
@@ -92,8 +79,8 @@
     {
       "code": "1406",
       "name": "板烧鸡腿堡",
-      "price_fen": 2350,
-      "price_yuan": 23.5,
+      "price_fen": 2400,
+      "price_yuan": 24.0,
       "category": "鸡肉汉堡/卷",
       "tags": [
         "上新",
@@ -115,8 +102,8 @@
     {
       "code": "9900005462",
       "name": "板烧鸡腿堡三件套",
-      "price_fen": 3450,
-      "price_yuan": 34.5,
+      "price_fen": 3500,
+      "price_yuan": 35.0,
       "category": "鸡肉汉堡/卷",
       "tags": [
         "套餐",
@@ -127,8 +114,8 @@
     {
       "code": "9900015008",
       "name": "酥酥多笋卷三件套",
-      "price_fen": 3150,
-      "price_yuan": 31.5,
+      "price_fen": 3200,
+      "price_yuan": 32.0,
       "category": "鸡肉汉堡/卷",
       "tags": [
         "套餐",
@@ -139,8 +126,8 @@
     {
       "code": "522032",
       "name": "酥酥多笋卷",
-      "price_fen": 2050,
-      "price_yuan": 20.5,
+      "price_fen": 2100,
+      "price_yuan": 21.0,
       "category": "鸡肉汉堡/卷",
       "tags": [
         "单品",
@@ -170,16 +157,6 @@
         "开心乐园餐",
         "童年童款",
         "玩具上新啦"
-      ]
-    },
-    {
-      "code": "522084",
-      "name": "初号机款炸鸡桶",
-      "price_fen": 6600,
-      "price_yuan": 66.0,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新"
       ]
     },
     {

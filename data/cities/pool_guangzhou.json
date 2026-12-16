@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 10:05:05",
+  "generated_at": "2026-12-16 13:46:48",
   "date": "2026-12-16",
   "anchor": {
     "city": "广州市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 120,
-    "tagged_new": 24,
+    "menu_total": 119,
+    "tagged_new": 23,
     "non_food_dropped": 4,
-    "food_new": 20,
-    "after_fold": 20
+    "food_new": 19,
+    "after_fold": 19
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -62,17 +62,6 @@
     {
       "code": "9900016941",
       "name": "蘸酱麦辣鸡翅",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016940",
-      "name": "蘸酱麦麦脆汁鸡",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",

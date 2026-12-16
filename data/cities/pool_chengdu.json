@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 10:09:27",
+  "generated_at": "2026-12-16 13:50:46",
   "date": "2026-12-16",
   "anchor": {
     "city": "成都市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 119,
-    "tagged_new": 21,
+    "menu_total": 112,
+    "tagged_new": 19,
     "non_food_dropped": 0,
-    "food_new": 21,
-    "after_fold": 21
+    "food_new": 19,
+    "after_fold": 19
   },
   "dropped_non_food": [],
   "pool": [
@@ -46,17 +46,6 @@
     {
       "code": "9900016939",
       "name": "蘸酱麦辣大四角",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016941",
-      "name": "蘸酱麦辣鸡翅",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",
@@ -243,17 +232,6 @@
       "tags": [
         "上新",
         "奶香酥脆"
-      ]
-    },
-    {
-      "code": "522074",
-      "name": "苹果橙子热饮",
-      "price_fen": 990,
-      "price_yuan": 9.9,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "双重果香"
       ]
     }
   ]
