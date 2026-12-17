@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 02:56:04",
+  "generated_at": "2026-12-17 08:47:56",
   "date": "2026-12-17",
   "anchor": {
     "city": "上海市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 111,
-    "tagged_new": 18,
+    "menu_total": 116,
+    "tagged_new": 19,
     "non_food_dropped": 1,
-    "food_new": 16,
-    "after_fold": 16
+    "food_new": 17,
+    "after_fold": 17
   },
   "dropped_non_food": [
     "旋旋水手帽"
@@ -59,6 +59,17 @@
     {
       "code": "9900016941",
       "name": "蘸酱麦辣鸡翅",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016940",
+      "name": "蘸酱麦麦脆汁鸡",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",

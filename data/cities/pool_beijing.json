@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 02:57:24",
+  "generated_at": "2026-12-17 08:49:53",
   "date": "2026-12-17",
   "anchor": {
     "city": "北京市",
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 119,
-    "tagged_new": 20,
+    "menu_total": 115,
+    "tagged_new": 19,
     "non_food_dropped": 0,
-    "food_new": 18,
-    "after_fold": 18
+    "food_new": 17,
+    "after_fold": 17
   },
   "dropped_non_food": [],
   "pool": [
@@ -203,17 +203,6 @@
         "开心亲子餐",
         "童年童款",
         "玩具上新啦"
-      ]
-    },
-    {
-      "code": "522081",
-      "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
       ]
     },
     {

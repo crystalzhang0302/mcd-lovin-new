@@ -3,7 +3,7 @@
     "date": "2026-12-17",
     "city": "杭州市",
     "anchor": "武林广场",
-    "generatedAt": "2026-12-17 03:05:02",
+    "generatedAt": "2026-12-17 09:00:55",
     "stores": [
       {
         "code": "3330387",
@@ -38,9 +38,9 @@
     ]
   },
   "stats": {
-    "raw_new": 21,
+    "raw_new": 20,
     "dropped_nonfood": [],
-    "items": 21
+    "items": 20
   },
   "items": [
     {
@@ -1026,36 +1026,6 @@
         }
       ],
       "storeCount": 3
-    },
-    {
-      "name": "苹果橙子热饮",
-      "price": 9.9,
-      "priceRange": null,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "双重果香"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3330387",
-          "name": "麦当劳杭州国大城市广场餐厅",
-          "distance": 162,
-          "address": "延安路609号B2层B234麦当劳铺位",
-          "productCode": "522074",
-          "price": 9.9
-        },
-        {
-          "code": "3330489",
-          "name": "麦当劳杭州拱墅区茶叶大厦餐厅",
-          "distance": 1368,
-          "address": "延安路310号茶叶大厦",
-          "productCode": "522074",
-          "price": 9.9
-        }
-      ],
-      "storeCount": 2
     },
     {
       "name": "柠檬脆脆麦旋风",

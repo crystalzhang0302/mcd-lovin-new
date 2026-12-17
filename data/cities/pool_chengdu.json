@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 03:02:32",
+  "generated_at": "2026-12-17 08:56:56",
   "date": "2026-12-17",
   "anchor": {
     "city": "成都市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 111,
-    "tagged_new": 19,
+    "menu_total": 119,
+    "tagged_new": 20,
     "non_food_dropped": 0,
-    "food_new": 19,
-    "after_fold": 19
+    "food_new": 20,
+    "after_fold": 20
   },
   "dropped_non_food": [],
   "pool": [
@@ -46,6 +46,17 @@
     {
       "code": "9900016939",
       "name": "蘸酱麦辣大四角",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016941",
+      "name": "蘸酱麦辣鸡翅",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",

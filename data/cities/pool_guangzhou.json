@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 02:58:59",
+  "generated_at": "2026-12-17 08:52:47",
   "date": "2026-12-17",
   "anchor": {
     "city": "广州市",
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 119,
+    "menu_total": 121,
     "tagged_new": 24,
     "non_food_dropped": 4,
     "food_new": 20,

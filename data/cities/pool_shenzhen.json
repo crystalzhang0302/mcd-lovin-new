@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 03:00:54",
+  "generated_at": "2026-12-17 08:54:52",
   "date": "2026-12-17",
   "anchor": {
     "city": "深圳市",
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 122,
+    "menu_total": 124,
     "tagged_new": 24,
     "non_food_dropped": 3,
     "food_new": 21,
