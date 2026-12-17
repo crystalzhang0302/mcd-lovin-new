@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "city": "南京市",
     "anchor": "新街口",
-    "generatedAt": "2026-12-16 13:55:59",
+    "generatedAt": "2026-12-17 03:06:31",
     "stores": [
       {
         "code": "1990346",
@@ -18,16 +18,16 @@
         "address": "洪武路119号"
       },
       {
-        "code": "1990675",
-        "name": "麦当劳南京新街口苏宁餐厅",
-        "distance": 645,
-        "address": "淮海路 88 号苏宁广场一层101B商铺"
-      },
-      {
         "code": "1990762",
         "name": "麦当劳南京青奥城市客厅餐厅",
         "distance": 645,
         "address": "中山东路145号1F-18、19商铺"
+      },
+      {
+        "code": "1990675",
+        "name": "麦当劳南京新街口苏宁餐厅",
+        "distance": 645,
+        "address": "淮海路 88 号苏宁广场一层101B商铺"
       },
       {
         "code": "1990100",
@@ -73,18 +73,18 @@
           "price": 11.9
         },
         {
-          "code": "1990675",
-          "name": "麦当劳南京新街口苏宁餐厅",
-          "distance": 645,
-          "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "515295",
-          "price": 11.9
-        },
-        {
           "code": "1990762",
           "name": "麦当劳南京青奥城市客厅餐厅",
           "distance": 645,
           "address": "中山东路145号1F-18、19商铺",
+          "productCode": "515295",
+          "price": 11.9
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
           "productCode": "515295",
           "price": 11.9
         },
@@ -94,6 +94,60 @@
           "distance": 740,
           "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
           "productCode": "515295",
+          "price": 11.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "蘸酱麦辣鸡翅",
+      "price": 11.9,
+      "priceRange": null,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990346",
+          "name": "麦当劳南京新百餐厅",
+          "distance": 182,
+          "address": "中山南路1号A座负一层G-A-025号商铺",
+          "productCode": "9900016941",
+          "price": 11.9
+        },
+        {
+          "code": "1990043",
+          "name": "麦当劳南京洪武餐厅",
+          "distance": 519,
+          "address": "洪武路119号",
+          "productCode": "9900016941",
+          "price": 11.9
+        },
+        {
+          "code": "1990762",
+          "name": "麦当劳南京青奥城市客厅餐厅",
+          "distance": 645,
+          "address": "中山东路145号1F-18、19商铺",
+          "productCode": "9900016941",
+          "price": 11.9
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
+          "productCode": "9900016941",
+          "price": 11.9
+        },
+        {
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "9900016941",
           "price": 11.9
         }
       ],
@@ -128,18 +182,18 @@
           "price": 21.0
         },
         {
-          "code": "1990675",
-          "name": "麦当劳南京新街口苏宁餐厅",
-          "distance": 645,
-          "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "522032",
-          "price": 21.0
-        },
-        {
           "code": "1990762",
           "name": "麦当劳南京青奥城市客厅餐厅",
           "distance": 645,
           "address": "中山东路145号1F-18、19商铺",
+          "productCode": "522032",
+          "price": 21.0
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
           "productCode": "522032",
           "price": 21.0
         },
@@ -150,6 +204,61 @@
           "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
           "productCode": "522032",
           "price": 21.0
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "板烧鸡腿堡",
+      "price": 23.5,
+      "priceRange": null,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990346",
+          "name": "麦当劳南京新百餐厅",
+          "distance": 182,
+          "address": "中山南路1号A座负一层G-A-025号商铺",
+          "productCode": "1406",
+          "price": 23.5
+        },
+        {
+          "code": "1990043",
+          "name": "麦当劳南京洪武餐厅",
+          "distance": 519,
+          "address": "洪武路119号",
+          "productCode": "1406",
+          "price": 23.5
+        },
+        {
+          "code": "1990762",
+          "name": "麦当劳南京青奥城市客厅餐厅",
+          "distance": 645,
+          "address": "中山东路145号1F-18、19商铺",
+          "productCode": "1406",
+          "price": 23.5
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
+          "productCode": "1406",
+          "price": 23.5
+        },
+        {
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "1406",
+          "price": 23.5
         }
       ],
       "storeCount": 5
@@ -183,18 +292,18 @@
           "price": 23.5
         },
         {
-          "code": "1990675",
-          "name": "麦当劳南京新街口苏宁餐厅",
-          "distance": 645,
-          "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "9900017172",
-          "price": 23.5
-        },
-        {
           "code": "1990762",
           "name": "麦当劳南京青奥城市客厅餐厅",
           "distance": 645,
           "address": "中山东路145号1F-18、19商铺",
+          "productCode": "9900017172",
+          "price": 23.5
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
           "productCode": "9900017172",
           "price": 23.5
         },
@@ -238,18 +347,18 @@
           "price": 24.0
         },
         {
-          "code": "1990675",
-          "name": "麦当劳南京新街口苏宁餐厅",
-          "distance": 645,
-          "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "9900017170",
-          "price": 24.0
-        },
-        {
           "code": "1990762",
           "name": "麦当劳南京青奥城市客厅餐厅",
           "distance": 645,
           "address": "中山东路145号1F-18、19商铺",
+          "productCode": "9900017170",
+          "price": 24.0
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
           "productCode": "9900017170",
           "price": 24.0
         },
@@ -293,18 +402,18 @@
           "price": 25.0
         },
         {
-          "code": "1990675",
-          "name": "麦当劳南京新街口苏宁餐厅",
-          "distance": 645,
-          "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "9900017174",
-          "price": 25.0
-        },
-        {
           "code": "1990762",
           "name": "麦当劳南京青奥城市客厅餐厅",
           "distance": 645,
           "address": "中山东路145号1F-18、19商铺",
+          "productCode": "9900017174",
+          "price": 25.0
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
           "productCode": "9900017174",
           "price": 25.0
         },
@@ -348,18 +457,18 @@
           "price": 32.0
         },
         {
-          "code": "1990675",
-          "name": "麦当劳南京新街口苏宁餐厅",
-          "distance": 645,
-          "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "9900015008",
-          "price": 32.0
-        },
-        {
           "code": "1990762",
           "name": "麦当劳南京青奥城市客厅餐厅",
           "distance": 645,
           "address": "中山东路145号1F-18、19商铺",
+          "productCode": "9900015008",
+          "price": 32.0
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
           "productCode": "9900015008",
           "price": 32.0
         },
@@ -370,6 +479,116 @@
           "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
           "productCode": "9900015008",
           "price": 32.0
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "板烧鸡腿堡三件套",
+      "price": 34.5,
+      "priceRange": null,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "新升级",
+        "更多汁"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990346",
+          "name": "麦当劳南京新百餐厅",
+          "distance": 182,
+          "address": "中山南路1号A座负一层G-A-025号商铺",
+          "productCode": "9900005462",
+          "price": 34.5
+        },
+        {
+          "code": "1990043",
+          "name": "麦当劳南京洪武餐厅",
+          "distance": 519,
+          "address": "洪武路119号",
+          "productCode": "9900005462",
+          "price": 34.5
+        },
+        {
+          "code": "1990762",
+          "name": "麦当劳南京青奥城市客厅餐厅",
+          "distance": 645,
+          "address": "中山东路145号1F-18、19商铺",
+          "productCode": "9900005462",
+          "price": 34.5
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
+          "productCode": "9900005462",
+          "price": 34.5
+        },
+        {
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "9900005462",
+          "price": 34.5
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "开心亲子双人餐",
+      "price": 59.5,
+      "priceRange": null,
+      "category": "开心乐园",
+      "tags": [
+        "开心亲子餐",
+        "童年童款",
+        "玩具上新啦"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990346",
+          "name": "麦当劳南京新百餐厅",
+          "distance": 182,
+          "address": "中山南路1号A座负一层G-A-025号商铺",
+          "productCode": "9900017175",
+          "price": 59.5
+        },
+        {
+          "code": "1990043",
+          "name": "麦当劳南京洪武餐厅",
+          "distance": 519,
+          "address": "洪武路119号",
+          "productCode": "9900017175",
+          "price": 59.5
+        },
+        {
+          "code": "1990762",
+          "name": "麦当劳南京青奥城市客厅餐厅",
+          "distance": 645,
+          "address": "中山东路145号1F-18、19商铺",
+          "productCode": "9900017175",
+          "price": 59.5
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
+          "productCode": "9900017175",
+          "price": 59.5
+        },
+        {
+          "code": "1990100",
+          "name": "麦当劳南京汉中路餐厅",
+          "distance": 740,
+          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
+          "productCode": "9900017175",
+          "price": 59.5
         }
       ],
       "storeCount": 5
@@ -401,18 +620,18 @@
           "price": null
         },
         {
-          "code": "1990675",
-          "name": "麦当劳南京新街口苏宁餐厅",
-          "distance": 645,
-          "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "522084",
-          "price": null
-        },
-        {
           "code": "1990762",
           "name": "麦当劳南京青奥城市客厅餐厅",
           "distance": 645,
           "address": "中山东路145号1F-18、19商铺",
+          "productCode": "522084",
+          "price": null
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
           "productCode": "522084",
           "price": null
         },
@@ -428,14 +647,13 @@
       "storeCount": 5
     },
     {
-      "name": "板烧鸡腿堡",
-      "price": 23.5,
+      "name": "蘸酱麦麦脆汁鸡",
+      "price": 11.9,
       "priceRange": null,
-      "category": "鸡肉汉堡/卷",
+      "category": "蘸酱炸鸡",
       "tags": [
-        "上新",
-        "板烧滋滋",
-        "多汁惹味"
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
       ],
       "variants": null,
       "stores": [
@@ -444,126 +662,32 @@
           "name": "麦当劳南京新百餐厅",
           "distance": 182,
           "address": "中山南路1号A座负一层G-A-025号商铺",
-          "productCode": "1406",
-          "price": 23.5
+          "productCode": "9900016940",
+          "price": 11.9
         },
         {
           "code": "1990043",
           "name": "麦当劳南京洪武餐厅",
           "distance": 519,
           "address": "洪武路119号",
-          "productCode": "1406",
-          "price": 23.5
+          "productCode": "9900016940",
+          "price": 11.9
         },
         {
           "code": "1990675",
           "name": "麦当劳南京新街口苏宁餐厅",
           "distance": 645,
           "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "1406",
-          "price": 23.5
+          "productCode": "9900016940",
+          "price": 11.9
         },
         {
           "code": "1990100",
           "name": "麦当劳南京汉中路餐厅",
           "distance": 740,
           "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
-          "productCode": "1406",
-          "price": 23.5
-        }
-      ],
-      "storeCount": 4
-    },
-    {
-      "name": "板烧鸡腿堡三件套",
-      "price": 34.5,
-      "priceRange": null,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "新升级",
-        "更多汁"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1990346",
-          "name": "麦当劳南京新百餐厅",
-          "distance": 182,
-          "address": "中山南路1号A座负一层G-A-025号商铺",
-          "productCode": "9900005462",
-          "price": 34.5
-        },
-        {
-          "code": "1990043",
-          "name": "麦当劳南京洪武餐厅",
-          "distance": 519,
-          "address": "洪武路119号",
-          "productCode": "9900005462",
-          "price": 34.5
-        },
-        {
-          "code": "1990675",
-          "name": "麦当劳南京新街口苏宁餐厅",
-          "distance": 645,
-          "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "9900005462",
-          "price": 34.5
-        },
-        {
-          "code": "1990100",
-          "name": "麦当劳南京汉中路餐厅",
-          "distance": 740,
-          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
-          "productCode": "9900005462",
-          "price": 34.5
-        }
-      ],
-      "storeCount": 4
-    },
-    {
-      "name": "开心亲子双人餐",
-      "price": 59.5,
-      "priceRange": null,
-      "category": "开心乐园",
-      "tags": [
-        "开心亲子餐",
-        "童年童款",
-        "玩具上新啦"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1990346",
-          "name": "麦当劳南京新百餐厅",
-          "distance": 182,
-          "address": "中山南路1号A座负一层G-A-025号商铺",
-          "productCode": "9900017175",
-          "price": 59.5
-        },
-        {
-          "code": "1990043",
-          "name": "麦当劳南京洪武餐厅",
-          "distance": 519,
-          "address": "洪武路119号",
-          "productCode": "9900017175",
-          "price": 59.5
-        },
-        {
-          "code": "1990675",
-          "name": "麦当劳南京新街口苏宁餐厅",
-          "distance": 645,
-          "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "9900017175",
-          "price": 59.5
-        },
-        {
-          "code": "1990100",
-          "name": "麦当劳南京汉中路餐厅",
-          "distance": 740,
-          "address": "白下区汉中路139-7号环亚广场一楼麦当劳",
-          "productCode": "9900017175",
-          "price": 59.5
+          "productCode": "9900016940",
+          "price": 11.9
         }
       ],
       "storeCount": 4
@@ -605,74 +729,6 @@
         }
       ],
       "storeCount": 3
-    },
-    {
-      "name": "蘸酱麦辣鸡翅",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1990346",
-          "name": "麦当劳南京新百餐厅",
-          "distance": 182,
-          "address": "中山南路1号A座负一层G-A-025号商铺",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "1990043",
-          "name": "麦当劳南京洪武餐厅",
-          "distance": 519,
-          "address": "洪武路119号",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "1990762",
-          "name": "麦当劳南京青奥城市客厅餐厅",
-          "distance": 645,
-          "address": "中山东路145号1F-18、19商铺",
-          "productCode": "9900016941",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 3
-    },
-    {
-      "name": "蘸酱麦麦脆汁鸡",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1990346",
-          "name": "麦当劳南京新百餐厅",
-          "distance": 182,
-          "address": "中山南路1号A座负一层G-A-025号商铺",
-          "productCode": "9900016940",
-          "price": 11.9
-        },
-        {
-          "code": "1990675",
-          "name": "麦当劳南京新街口苏宁餐厅",
-          "distance": 645,
-          "address": "淮海路 88 号苏宁广场一层101B商铺",
-          "productCode": "9900016940",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 2
     },
     {
       "name": "苹果橙子热饮",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16 13:54:35",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17 03:05:31",
+  "date": "2026-12-17",
   "anchor": {
     "city": "南京市",
     "keyword": "新街口"
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 124,
+    "menu_total": 130,
     "tagged_new": 18,
     "non_food_dropped": 0,
     "food_new": 16,

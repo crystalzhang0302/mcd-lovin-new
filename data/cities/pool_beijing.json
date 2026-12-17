@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16 13:44:49",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17 02:57:24",
+  "date": "2026-12-17",
   "anchor": {
     "city": "北京市",
     "keyword": "国贸"
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 121,
+    "menu_total": 119,
     "tagged_new": 20,
     "non_food_dropped": 0,
     "food_new": 18,

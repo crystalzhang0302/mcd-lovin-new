@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16 13:50:46",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17 03:02:32",
+  "date": "2026-12-17",
   "anchor": {
     "city": "成都市",
     "keyword": "春熙路"
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 112,
+    "menu_total": 111,
     "tagged_new": 19,
     "non_food_dropped": 0,
     "food_new": 19,
