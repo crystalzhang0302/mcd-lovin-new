@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 01:53:28",
+  "generated_at": "2026-12-18 08:48:11",
   "date": "2026-12-18",
   "anchor": {
     "city": "深圳市",
@@ -14,16 +14,254 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 94,
-    "tagged_new": 3,
+    "menu_total": 124,
+    "tagged_new": 24,
     "non_food_dropped": 3,
-    "food_new": 0,
-    "after_fold": 0
+    "food_new": 21,
+    "after_fold": 21
   },
   "dropped_non_food": [
+    "麦当劳限定丝巾",
     "旋旋水手帽",
-    "旋旋星愿贴",
-    "麦当劳限定丝巾"
+    "旋旋星愿贴"
   ],
-  "pool": []
+  "pool": [
+    {
+      "code": "9900016936",
+      "name": "蘸酱炸鸡三选一",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "人气热卖",
+      "tags": [
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016938",
+      "name": "蘸蘸脆鸡柳3重奏",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016939",
+      "name": "蘸酱麦辣大四角",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016941",
+      "name": "蘸酱麦辣鸡翅",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016940",
+      "name": "蘸酱麦麦脆汁鸡",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016099",
+      "name": "蘸酱脆皮鸡块",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900015729",
+      "name": "蘸酱BFF四宫格小食盘",
+      "price_fen": 4280,
+      "price_yuan": 42.8,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡新吃法"
+      ]
+    },
+    {
+      "code": "517047",
+      "name": "好好吃饭一人食",
+      "price_fen": 3990,
+      "price_yuan": 39.9,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "整整五件套"
+      ]
+    },
+    {
+      "code": "1406",
+      "name": "板烧鸡腿堡",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ]
+    },
+    {
+      "code": "515295",
+      "name": "双层脆鸡堡",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "特惠"
+      ]
+    },
+    {
+      "code": "9900005462",
+      "name": "板烧鸡腿堡三件套",
+      "price_fen": 3450,
+      "price_yuan": 34.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "新升级",
+        "更多汁"
+      ]
+    },
+    {
+      "code": "9900015008",
+      "name": "酥酥多笋卷三件套",
+      "price_fen": 3150,
+      "price_yuan": 31.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "全新升级",
+        "川香风味"
+      ]
+    },
+    {
+      "code": "522032",
+      "name": "酥酥多笋卷",
+      "price_fen": 2050,
+      "price_yuan": 20.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "单品",
+        "全新升级",
+        "川香风味"
+      ]
+    },
+    {
+      "code": "9900017172",
+      "name": "汉堡开心乐园餐",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017170",
+      "name": "鱼排堡开心乐园餐",
+      "price_fen": 2400,
+      "price_yuan": 24.0,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017174",
+      "name": "麦乐鸡开心乐园餐",
+      "price_fen": 2500,
+      "price_yuan": 25.0,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017175",
+      "name": "开心亲子双人餐",
+      "price_fen": 5950,
+      "price_yuan": 59.5,
+      "category": "开心乐园",
+      "tags": [
+        "开心亲子餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "522071",
+      "name": "2号机款薯条盒",
+      "price_fen": 6600,
+      "price_yuan": 66.0,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
+      ]
+    },
+    {
+      "code": "522105",
+      "name": "麦麦蛋挞",
+      "price_fen": 800,
+      "price_yuan": 8.0,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "奶香酥脆"
+      ]
+    },
+    {
+      "code": "9900017160",
+      "name": "蛋挞饮品两件套",
+      "price_fen": 1180,
+      "price_yuan": 11.8,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "奶香酥脆"
+      ]
+    },
+    {
+      "code": "522074",
+      "name": "苹果橙子热饮",
+      "price_fen": 990,
+      "price_yuan": 9.9,
+      "category": "饮品",
+      "tags": [
+        "上新",
+        "双重果香"
+      ]
+    }
+  ]
 }
