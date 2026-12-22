@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 03:40:53",
+  "generated_at": "2026-12-22 09:31:04",
   "date": "2026-12-22",
   "anchor": {
     "city": "广州市",
@@ -17,8 +17,8 @@
     "menu_total": 119,
     "tagged_new": 23,
     "non_food_dropped": 3,
-    "food_new": 19,
-    "after_fold": 19
+    "food_new": 20,
+    "after_fold": 20
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -228,6 +228,16 @@
         "开心亲子餐",
         "童年童款",
         "玩具上新啦"
+      ]
+    },
+    {
+      "code": "522084",
+      "name": "初号机款炸鸡桶",
+      "price_fen": 6600,
+      "price_yuan": 66.0,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
       ]
     },
     {

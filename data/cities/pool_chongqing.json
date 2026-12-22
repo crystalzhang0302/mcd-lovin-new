@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 03:51:11",
+  "generated_at": "2026-12-22 09:39:11",
   "date": "2026-12-22",
   "anchor": {
     "city": "重庆市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 93,
-    "tagged_new": 9,
+    "menu_total": 95,
+    "tagged_new": 13,
     "non_food_dropped": 2,
-    "food_new": 7,
-    "after_fold": 7
+    "food_new": 11,
+    "after_fold": 11
   },
   "dropped_non_food": [
     "旋旋水手帽",
@@ -101,6 +101,54 @@
         "套餐",
         "新升级",
         "更多汁"
+      ]
+    },
+    {
+      "code": "9900017172",
+      "name": "汉堡开心乐园餐",
+      "price_fen": 2550,
+      "price_yuan": 25.5,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017170",
+      "name": "鱼排堡开心乐园餐",
+      "price_fen": 2900,
+      "price_yuan": 29.0,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017174",
+      "name": "麦乐鸡开心乐园餐",
+      "price_fen": 2700,
+      "price_yuan": 27.0,
+      "category": "开心乐园",
+      "tags": [
+        "开心乐园餐",
+        "童年童款",
+        "玩具上新啦"
+      ]
+    },
+    {
+      "code": "9900017175",
+      "name": "开心亲子双人餐",
+      "price_fen": 7850,
+      "price_yuan": 78.5,
+      "category": "开心乐园",
+      "tags": [
+        "开心亲子餐",
+        "童年童款",
+        "玩具上新啦"
       ]
     }
   ]
