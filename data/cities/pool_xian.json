@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21 09:46:35",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-22 03:52:38",
+  "date": "2026-12-22",
   "anchor": {
     "city": "西安市",
     "keyword": "钟楼"
@@ -17,8 +17,8 @@
     "menu_total": 117,
     "tagged_new": 19,
     "non_food_dropped": 0,
-    "food_new": 19,
-    "after_fold": 19
+    "food_new": 18,
+    "after_fold": 18
   },
   "dropped_non_food": [],
   "pool": [
@@ -96,17 +96,6 @@
       "tags": [
         "蘸酱炸鸡",
         "蘸酱炸鸡新吃法"
-      ]
-    },
-    {
-      "code": "517042",
-      "name": "好好吃饭一人食",
-      "price_fen": 3990,
-      "price_yuan": 39.9,
-      "category": "精选单人餐",
-      "tags": [
-        "上新",
-        "整整五件套"
       ]
     },
     {
