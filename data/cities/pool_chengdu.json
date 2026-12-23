@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22 09:33:48",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-23 03:05:00",
+  "date": "2026-12-23",
   "anchor": {
     "city": "成都市",
     "keyword": "春熙路"
@@ -9,16 +9,16 @@
     "storeCode": "3450410",
     "storeName": "麦当劳成都锦江区联升巷(京都大厦)餐厅",
     "address": "大科甲巷43号1栋1楼1号（自编号L10号）及2楼1号（自编号L210号）",
-    "distance_m": 152,
+    "distance_m": 173,
     "businessStartTime": "07:00",
     "businessEndTime": "23:59"
   },
   "stats": {
     "menu_total": 114,
-    "tagged_new": 19,
+    "tagged_new": 17,
     "non_food_dropped": 0,
-    "food_new": 19,
-    "after_fold": 19
+    "food_new": 17,
+    "after_fold": 17
   },
   "dropped_non_food": [],
   "pool": [
@@ -165,30 +165,6 @@
         "单品",
         "全新升级",
         "川香风味"
-      ]
-    },
-    {
-      "code": "9900017172",
-      "name": "汉堡开心乐园餐",
-      "price_fen": 2350,
-      "price_yuan": 23.5,
-      "category": "开心乐园",
-      "tags": [
-        "开心乐园餐",
-        "童年童款",
-        "玩具上新啦"
-      ]
-    },
-    {
-      "code": "9900017170",
-      "name": "鱼排堡开心乐园餐",
-      "price_fen": 2400,
-      "price_yuan": 24.0,
-      "category": "开心乐园",
-      "tags": [
-        "开心乐园餐",
-        "童年童款",
-        "玩具上新啦"
       ]
     },
     {

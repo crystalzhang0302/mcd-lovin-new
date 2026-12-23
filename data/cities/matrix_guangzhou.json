@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "city": "广州市",
     "anchor": "体育西路",
-    "generatedAt": "2026-12-22 09:31:59",
+    "generatedAt": "2026-12-23 03:03:04",
     "stores": [
       {
         "code": "1400011",
@@ -38,7 +38,7 @@
     ]
   },
   "stats": {
-    "raw_new": 27,
+    "raw_new": 23,
     "dropped_nonfood": [
       "薯条脆卜卜嘭嘭单肩包",
       "“葱不求人”按摩捶痒痒挠",
@@ -47,7 +47,7 @@
       "麦当劳联名徽章",
       "麦当劳限定丝巾"
     ],
-    "items": 21
+    "items": 17
   },
   "items": [
     {
@@ -374,6 +374,60 @@
       "storeCount": 5
     },
     {
+      "name": "经典布朗尼风味麦旋风",
+      "price": 16.5,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400011",
+          "name": "麦当劳广州今日广场餐厅",
+          "distance": 82,
+          "address": "体育西路77号首层及二层",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1400401",
+          "name": "麦当劳广州维多利广场餐厅",
+          "distance": 418,
+          "address": "体育西路101号维多利广场首层及二层部分",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1400194",
+          "name": "麦当劳广州正佳五楼餐厅",
+          "distance": 547,
+          "address": "天河路228号正佳广场五楼561铺",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1400489",
+          "name": "麦当劳广州富力盈通餐厅",
+          "distance": 563,
+          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1400095",
+          "name": "麦当劳广州正佳三楼餐厅",
+          "distance": 632,
+          "address": "天河路228号正佳商业广场3楼",
+          "productCode": "522081",
+          "price": 16.5
+        }
+      ],
+      "storeCount": 5
+    },
+    {
       "name": "酥酥多笋卷",
       "price": 21.0,
       "priceRange": null,
@@ -479,171 +533,6 @@
           "address": "天河路228号正佳商业广场3楼",
           "productCode": "1406",
           "price": 23.5
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "汉堡开心乐园餐",
-      "price": 23.5,
-      "priceRange": null,
-      "category": "开心乐园",
-      "tags": [
-        "开心乐园餐",
-        "童年童款",
-        "玩具上新啦"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1400011",
-          "name": "麦当劳广州今日广场餐厅",
-          "distance": 82,
-          "address": "体育西路77号首层及二层",
-          "productCode": "9900017172",
-          "price": 23.5
-        },
-        {
-          "code": "1400401",
-          "name": "麦当劳广州维多利广场餐厅",
-          "distance": 418,
-          "address": "体育西路101号维多利广场首层及二层部分",
-          "productCode": "9900017172",
-          "price": 23.5
-        },
-        {
-          "code": "1400194",
-          "name": "麦当劳广州正佳五楼餐厅",
-          "distance": 547,
-          "address": "天河路228号正佳广场五楼561铺",
-          "productCode": "9900017172",
-          "price": 23.5
-        },
-        {
-          "code": "1400489",
-          "name": "麦当劳广州富力盈通餐厅",
-          "distance": 563,
-          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
-          "productCode": "9900017172",
-          "price": 23.5
-        },
-        {
-          "code": "1400095",
-          "name": "麦当劳广州正佳三楼餐厅",
-          "distance": 632,
-          "address": "天河路228号正佳商业广场3楼",
-          "productCode": "9900017172",
-          "price": 23.5
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "鱼排堡开心乐园餐",
-      "price": 24.0,
-      "priceRange": null,
-      "category": "开心乐园",
-      "tags": [
-        "开心乐园餐",
-        "童年童款",
-        "玩具上新啦"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1400011",
-          "name": "麦当劳广州今日广场餐厅",
-          "distance": 82,
-          "address": "体育西路77号首层及二层",
-          "productCode": "9900017170",
-          "price": 24.0
-        },
-        {
-          "code": "1400401",
-          "name": "麦当劳广州维多利广场餐厅",
-          "distance": 418,
-          "address": "体育西路101号维多利广场首层及二层部分",
-          "productCode": "9900017170",
-          "price": 24.0
-        },
-        {
-          "code": "1400194",
-          "name": "麦当劳广州正佳五楼餐厅",
-          "distance": 547,
-          "address": "天河路228号正佳广场五楼561铺",
-          "productCode": "9900017170",
-          "price": 24.0
-        },
-        {
-          "code": "1400489",
-          "name": "麦当劳广州富力盈通餐厅",
-          "distance": 563,
-          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
-          "productCode": "9900017170",
-          "price": 24.0
-        },
-        {
-          "code": "1400095",
-          "name": "麦当劳广州正佳三楼餐厅",
-          "distance": 632,
-          "address": "天河路228号正佳商业广场3楼",
-          "productCode": "9900017170",
-          "price": 24.0
-        }
-      ],
-      "storeCount": 5
-    },
-    {
-      "name": "麦乐鸡开心乐园餐",
-      "price": 25.0,
-      "priceRange": null,
-      "category": "开心乐园",
-      "tags": [
-        "开心乐园餐",
-        "童年童款",
-        "玩具上新啦"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1400011",
-          "name": "麦当劳广州今日广场餐厅",
-          "distance": 82,
-          "address": "体育西路77号首层及二层",
-          "productCode": "9900017174",
-          "price": 25.0
-        },
-        {
-          "code": "1400401",
-          "name": "麦当劳广州维多利广场餐厅",
-          "distance": 418,
-          "address": "体育西路101号维多利广场首层及二层部分",
-          "productCode": "9900017174",
-          "price": 25.0
-        },
-        {
-          "code": "1400194",
-          "name": "麦当劳广州正佳五楼餐厅",
-          "distance": 547,
-          "address": "天河路228号正佳广场五楼561铺",
-          "productCode": "9900017174",
-          "price": 25.0
-        },
-        {
-          "code": "1400489",
-          "name": "麦当劳广州富力盈通餐厅",
-          "distance": 563,
-          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
-          "productCode": "9900017174",
-          "price": 25.0
-        },
-        {
-          "code": "1400095",
-          "name": "麦当劳广州正佳三楼餐厅",
-          "distance": 632,
-          "address": "天河路228号正佳商业广场3楼",
-          "productCode": "9900017174",
-          "price": 25.0
         }
       ],
       "storeCount": 5
@@ -867,61 +756,6 @@
       "storeCount": 5
     },
     {
-      "name": "开心亲子双人餐",
-      "price": 59.5,
-      "priceRange": null,
-      "category": "开心乐园",
-      "tags": [
-        "开心亲子餐",
-        "童年童款",
-        "玩具上新啦"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1400011",
-          "name": "麦当劳广州今日广场餐厅",
-          "distance": 82,
-          "address": "体育西路77号首层及二层",
-          "productCode": "9900017175",
-          "price": 59.5
-        },
-        {
-          "code": "1400401",
-          "name": "麦当劳广州维多利广场餐厅",
-          "distance": 418,
-          "address": "体育西路101号维多利广场首层及二层部分",
-          "productCode": "9900017175",
-          "price": 59.5
-        },
-        {
-          "code": "1400194",
-          "name": "麦当劳广州正佳五楼餐厅",
-          "distance": 547,
-          "address": "天河路228号正佳广场五楼561铺",
-          "productCode": "9900017175",
-          "price": 59.5
-        },
-        {
-          "code": "1400489",
-          "name": "麦当劳广州富力盈通餐厅",
-          "distance": 563,
-          "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
-          "productCode": "9900017175",
-          "price": 59.5
-        },
-        {
-          "code": "1400095",
-          "name": "麦当劳广州正佳三楼餐厅",
-          "distance": 632,
-          "address": "天河路228号正佳商业广场3楼",
-          "productCode": "9900017175",
-          "price": 59.5
-        }
-      ],
-      "storeCount": 5
-    },
-    {
       "name": "蘸酱麦辣大四角",
       "price": 11.9,
       "priceRange": null,
@@ -963,52 +797,6 @@
           "address": "天河路228号正佳商业广场3楼",
           "productCode": "9900016939",
           "price": 11.9
-        }
-      ],
-      "storeCount": 4
-    },
-    {
-      "name": "经典布朗尼风味麦旋风",
-      "price": 16.5,
-      "priceRange": null,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1400011",
-          "name": "麦当劳广州今日广场餐厅",
-          "distance": 82,
-          "address": "体育西路77号首层及二层",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1400401",
-          "name": "麦当劳广州维多利广场餐厅",
-          "distance": 418,
-          "address": "体育西路101号维多利广场首层及二层部分",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1400194",
-          "name": "麦当劳广州正佳五楼餐厅",
-          "distance": 547,
-          "address": "天河路228号正佳广场五楼561铺",
-          "productCode": "522081",
-          "price": 16.5
-        },
-        {
-          "code": "1400095",
-          "name": "麦当劳广州正佳三楼餐厅",
-          "distance": 632,
-          "address": "天河路228号正佳商业广场3楼",
-          "productCode": "522081",
-          "price": 16.5
         }
       ],
       "storeCount": 4
@@ -1059,35 +847,6 @@
       "storeCount": 4
     },
     {
-      "name": "EVA联动套餐",
-      "price": 59.9,
-      "priceRange": null,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1400011",
-          "name": "麦当劳广州今日广场餐厅",
-          "distance": 82,
-          "address": "体育西路77号首层及二层",
-          "productCode": "517044",
-          "price": 59.9
-        },
-        {
-          "code": "1400401",
-          "name": "麦当劳广州维多利广场餐厅",
-          "distance": 418,
-          "address": "体育西路101号维多利广场首层及二层部分",
-          "productCode": "517044",
-          "price": 59.9
-        }
-      ],
-      "storeCount": 2
-    },
-    {
       "name": "2号机款薯条盒",
       "price": 66.0,
       "priceRange": null,
@@ -1104,6 +863,27 @@
           "address": "珠江新城华夏路30号富力盈通大厦首层108号商铺",
           "productCode": "522071",
           "price": 66.0
+        }
+      ],
+      "storeCount": 1
+    },
+    {
+      "name": "EVA联动套餐",
+      "price": null,
+      "priceRange": null,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400401",
+          "name": "麦当劳广州维多利广场餐厅",
+          "distance": 418,
+          "address": "体育西路101号维多利广场首层及二层部分",
+          "productCode": "517044",
+          "price": null
         }
       ],
       "storeCount": 1
