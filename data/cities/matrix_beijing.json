@@ -3,7 +3,7 @@
     "date": "2026-12-23",
     "city": "北京市",
     "anchor": "国贸",
-    "generatedAt": "2026-12-23 03:01:45",
+    "generatedAt": "2026-12-23 09:04:16",
     "stores": [
       {
         "code": "1950564",
@@ -681,14 +681,6 @@
       "variants": null,
       "stores": [
         {
-          "code": "1950564",
-          "name": "麦当劳北京建外SOHO(A座)餐厅",
-          "distance": 269,
-          "address": "东三环中路39号院建外SOHO-A座",
-          "productCode": "522084",
-          "price": null
-        },
-        {
           "code": "1950581",
           "name": "麦当劳北京光华东里餐厅",
           "distance": 394,
@@ -705,7 +697,7 @@
           "price": null
         }
       ],
-      "storeCount": 3
+      "storeCount": 2
     }
   ]
 }

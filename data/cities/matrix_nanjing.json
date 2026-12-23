@@ -3,7 +3,7 @@
     "date": "2026-12-23",
     "city": "南京市",
     "anchor": "新街口",
-    "generatedAt": "2026-12-23 03:08:31",
+    "generatedAt": "2026-12-23 09:12:11",
     "stores": [
       {
         "code": "1990346",
@@ -38,11 +38,11 @@
     ]
   },
   "stats": {
-    "raw_new": 13,
+    "raw_new": 14,
     "dropped_nonfood": [
       "薯条脆卜卜绒绒耳机包"
     ],
-    "items": 12
+    "items": 13
   },
   "items": [
     {
@@ -517,6 +517,36 @@
         }
       ],
       "storeCount": 3
+    },
+    {
+      "name": "经典布朗尼风味麦旋风",
+      "price": 16.5,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1990346",
+          "name": "麦当劳南京新百餐厅",
+          "distance": 182,
+          "address": "中山南路1号A座负一层G-A-025号商铺",
+          "productCode": "522081",
+          "price": 16.5
+        },
+        {
+          "code": "1990675",
+          "name": "麦当劳南京新街口苏宁餐厅",
+          "distance": 645,
+          "address": "淮海路 88 号苏宁广场一层101B商铺",
+          "productCode": "522081",
+          "price": 16.5
+        }
+      ],
+      "storeCount": 2
     },
     {
       "name": "蘸酱炸鸡",
