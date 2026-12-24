@@ -1,5 +1,5 @@
 window.CITY_MANIFEST = {
- "generatedAt": "2026-12-24 03:10:54",
+ "generatedAt": "2026-12-24 09:26:01",
  "default": "shanghai",
  "cities": [
   {
@@ -45,7 +45,7 @@ window.CITY_MANIFEST = {
   {
    "slug": "chongqing",
    "name": "重庆",
-   "size_kb": 10
+   "size_kb": 7
   },
   {
    "slug": "xian",
@@ -55,7 +55,7 @@ window.CITY_MANIFEST = {
   {
    "slug": "jiaxing",
    "name": "嘉兴",
-   "size_kb": 17
+   "size_kb": 16
   }
  ]
 };

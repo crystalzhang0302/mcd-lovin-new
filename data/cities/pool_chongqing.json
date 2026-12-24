@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 03:07:57",
+  "generated_at": "2026-12-24 09:22:14",
   "date": "2026-12-24",
   "anchor": {
     "city": "重庆市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 101,
-    "tagged_new": 9,
+    "menu_total": 95,
+    "tagged_new": 7,
     "non_food_dropped": 2,
-    "food_new": 7,
-    "after_fold": 7
+    "food_new": 5,
+    "after_fold": 5
   },
   "dropped_non_food": [
     "旋旋水手帽",
@@ -77,30 +77,6 @@
       "tags": [
         "蘸酱炸鸡",
         "蘸酱炸鸡新吃法"
-      ]
-    },
-    {
-      "code": "1406",
-      "name": "板烧鸡腿堡",
-      "price_fen": 2700,
-      "price_yuan": 27.0,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "上新",
-        "板烧滋滋",
-        "多汁惹味"
-      ]
-    },
-    {
-      "code": "9900005462",
-      "name": "板烧鸡腿堡三件套",
-      "price_fen": 5250,
-      "price_yuan": 52.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "新升级",
-        "更多汁"
       ]
     }
   ]

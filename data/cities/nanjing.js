@@ -5,7 +5,7 @@ window.NEW_DATA = {
   "anchor": "新街口",
   "poolAt": "nanjing",
   "matrixAt": "2026-12-24 03:06:20",
-  "generatedAt": "2026-12-24 03:10:54",
+  "generatedAt": "2026-12-24 09:26:01",
   "stores": [
    {
     "code": "1990346",

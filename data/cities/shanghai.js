@@ -5,7 +5,7 @@ window.NEW_DATA = {
   "anchor": "人民广场",
   "poolAt": "shanghai",
   "matrixAt": "2026-12-24 02:59:05",
-  "generatedAt": "2026-12-24 03:10:54",
+  "generatedAt": "2026-12-24 09:26:01",
   "stores": [
    {
     "code": "1450713",

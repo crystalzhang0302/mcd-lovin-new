@@ -5,7 +5,7 @@ window.NEW_DATA = {
   "anchor": "春熙路",
   "poolAt": "chengdu",
   "matrixAt": "2026-12-24 03:03:58",
-  "generatedAt": "2026-12-24 03:10:54",
+  "generatedAt": "2026-12-24 09:26:01",
   "stores": [
    {
     "code": "3450410",
