@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23 09:06:30",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24 03:01:51",
+  "date": "2026-12-24",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
@@ -17,8 +17,8 @@
     "menu_total": 128,
     "tagged_new": 21,
     "non_food_dropped": 3,
-    "food_new": 18,
-    "after_fold": 18
+    "food_new": 17,
+    "after_fold": 17
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -170,16 +170,6 @@
         "单品",
         "全新升级",
         "川香风味"
-      ]
-    },
-    {
-      "code": "522071",
-      "name": "2号机款薯条盒",
-      "price_fen": 6600,
-      "price_yuan": 66.0,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新"
       ]
     },
     {

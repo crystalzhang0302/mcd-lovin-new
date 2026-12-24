@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23 09:12:41",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24 03:06:45",
+  "date": "2026-12-24",
   "anchor": {
     "city": "武汉市",
     "keyword": "江汉路"
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 122,
+    "menu_total": 124,
     "tagged_new": 17,
     "non_food_dropped": 3,
     "food_new": 13,
