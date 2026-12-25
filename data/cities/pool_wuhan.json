@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 09:20:44",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25 03:01:39",
+  "date": "2026-12-25",
   "anchor": {
     "city": "武汉市",
     "keyword": "江汉路"
@@ -17,8 +17,8 @@
     "menu_total": 124,
     "tagged_new": 17,
     "non_food_dropped": 3,
-    "food_new": 13,
-    "after_fold": 13
+    "food_new": 12,
+    "after_fold": 12
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -89,17 +89,6 @@
       "tags": [
         "蘸酱炸鸡",
         "蘸酱炸鸡新吃法"
-      ]
-    },
-    {
-      "code": "517042",
-      "name": "好好吃饭一人食",
-      "price_fen": 3990,
-      "price_yuan": 39.9,
-      "category": "精选单人餐",
-      "tags": [
-        "上新",
-        "整整五件套"
       ]
     },
     {

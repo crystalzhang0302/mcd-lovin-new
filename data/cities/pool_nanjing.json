@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 03:05:23",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25 02:59:42",
+  "date": "2026-12-25",
   "anchor": {
     "city": "南京市",
     "keyword": "新街口"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 127,
-    "tagged_new": 13,
+    "menu_total": 125,
+    "tagged_new": 12,
     "non_food_dropped": 0,
-    "food_new": 11,
-    "after_fold": 11
+    "food_new": 10,
+    "after_fold": 10
   },
   "dropped_non_food": [],
   "pool": [
@@ -122,17 +122,6 @@
         "单品",
         "全新升级",
         "川香风味"
-      ]
-    },
-    {
-      "code": "522081",
-      "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
       ]
     },
     {

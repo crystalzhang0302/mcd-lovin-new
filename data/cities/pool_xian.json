@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 09:23:40",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25 03:04:42",
+  "date": "2026-12-25",
   "anchor": {
     "city": "西安市",
     "keyword": "钟楼"
@@ -17,8 +17,8 @@
     "menu_total": 116,
     "tagged_new": 14,
     "non_food_dropped": 0,
-    "food_new": 13,
-    "after_fold": 13
+    "food_new": 12,
+    "after_fold": 12
   },
   "dropped_non_food": [],
   "pool": [
@@ -155,16 +155,6 @@
         "单品",
         "全新升级",
         "川香风味"
-      ]
-    },
-    {
-      "code": "522084",
-      "name": "初号机款炸鸡桶",
-      "price_fen": 6600,
-      "price_yuan": 66.0,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新"
       ]
     }
   ]
