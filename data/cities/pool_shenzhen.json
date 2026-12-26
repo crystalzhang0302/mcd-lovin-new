@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25 09:32:28",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26 02:45:42",
+  "date": "2026-12-26",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 128,
-    "tagged_new": 21,
+    "menu_total": 133,
+    "tagged_new": 20,
     "non_food_dropped": 3,
-    "food_new": 16,
-    "after_fold": 16
+    "food_new": 15,
+    "after_fold": 15
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -61,17 +61,6 @@
     {
       "code": "9900016941",
       "name": "蘸酱麦辣鸡翅",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016940",
-      "name": "蘸酱麦麦脆汁鸡",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",

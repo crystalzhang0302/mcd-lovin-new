@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25 09:45:11",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26 02:53:50",
+  "date": "2026-12-26",
   "anchor": {
     "city": "嘉兴市",
     "keyword": "月河历史街区"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 86,
-    "tagged_new": 12,
+    "menu_total": 102,
+    "tagged_new": 14,
     "non_food_dropped": 1,
-    "food_new": 9,
-    "after_fold": 9
+    "food_new": 11,
+    "after_fold": 11
   },
   "dropped_non_food": [
     "旋旋水手帽"
@@ -79,6 +79,18 @@
       ]
     },
     {
+      "code": "1406",
+      "name": "板烧鸡腿堡",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ]
+    },
+    {
       "code": "515295",
       "name": "双层脆鸡堡",
       "price_fen": 1190,
@@ -87,6 +99,18 @@
       "tags": [
         "上新",
         "特惠"
+      ]
+    },
+    {
+      "code": "9900005462",
+      "name": "板烧鸡腿堡三件套",
+      "price_fen": 3450,
+      "price_yuan": 34.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "新升级",
+        "更多汁"
       ]
     },
     {
