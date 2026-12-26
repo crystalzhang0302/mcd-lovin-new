@@ -3,7 +3,7 @@
     "date": "2026-12-26",
     "city": "深圳市",
     "anchor": "华强北",
-    "generatedAt": "2026-12-26 02:46:30",
+    "generatedAt": "2026-12-26 09:04:21",
     "stores": [
       {
         "code": "1421180",
@@ -38,15 +38,14 @@
     ]
   },
   "stats": {
-    "raw_new": 22,
+    "raw_new": 20,
     "dropped_nonfood": [
-      "薯条脆卜卜嘭嘭单肩包",
       "旋旋水手帽",
       "旋旋星愿贴",
       "麦当劳联名徽章",
       "麦当劳限定丝巾"
     ],
-    "items": 17
+    "items": 16
   },
   "items": [
     {
@@ -611,36 +610,6 @@
         }
       ],
       "storeCount": 3
-    },
-    {
-      "name": "苹果橙子热饮",
-      "price": 9.9,
-      "priceRange": null,
-      "category": "饮品",
-      "tags": [
-        "上新",
-        "双重果香"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1421180",
-          "name": "麦当劳深圳华强北茂业餐厅",
-          "distance": 127,
-          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-          "productCode": "522074",
-          "price": 9.9
-        },
-        {
-          "code": "1420077",
-          "name": "麦当劳深圳华强北餐厅",
-          "distance": 430,
-          "address": "华强北上步工业区102栋部分一层、部分二层",
-          "productCode": "522074",
-          "price": 9.9
-        }
-      ],
-      "storeCount": 2
     },
     {
       "name": "麦麦蛋挞",

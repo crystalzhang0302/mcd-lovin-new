@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 02:51:42",
+  "generated_at": "2026-12-26 09:10:44",
   "date": "2026-12-26",
   "anchor": {
     "city": "重庆市",
@@ -14,14 +14,15 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 106,
-    "tagged_new": 8,
-    "non_food_dropped": 1,
+    "menu_total": 94,
+    "tagged_new": 9,
+    "non_food_dropped": 2,
     "food_new": 7,
     "after_fold": 7
   },
   "dropped_non_food": [
-    "旋旋水手帽"
+    "旋旋水手帽",
+    "旋旋星愿贴"
   ],
   "pool": [
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 02:44:24",
+  "generated_at": "2026-12-26 09:01:31",
   "date": "2026-12-26",
   "anchor": {
     "city": "广州市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 119,
-    "tagged_new": 18,
+    "menu_total": 118,
+    "tagged_new": 17,
     "non_food_dropped": 3,
-    "food_new": 14,
-    "after_fold": 14
+    "food_new": 12,
+    "after_fold": 12
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -72,17 +72,6 @@
     {
       "code": "9900016940",
       "name": "蘸酱麦麦脆汁鸡",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016099",
-      "name": "蘸酱脆皮鸡块",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",
@@ -159,16 +148,6 @@
         "单品",
         "全新升级",
         "川香风味"
-      ]
-    },
-    {
-      "code": "522084",
-      "name": "初号机款炸鸡桶",
-      "price_fen": 6600,
-      "price_yuan": 66.0,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新"
       ]
     },
     {
