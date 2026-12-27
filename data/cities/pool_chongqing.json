@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 02:11:38",
+  "generated_at": "2026-12-27 09:35:17",
   "date": "2026-12-27",
   "anchor": {
     "city": "重庆市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 70,
-    "tagged_new": 3,
+    "menu_total": 77,
+    "tagged_new": 5,
     "non_food_dropped": 2,
-    "food_new": 1,
-    "after_fold": 1
+    "food_new": 3,
+    "after_fold": 3
   },
   "dropped_non_food": [
     "旋旋水手帽",
@@ -26,14 +26,37 @@
   ],
   "pool": [
     {
-      "code": "521817",
-      "name": "【美汁源】“多汁柠柠”",
-      "price_fen": 1350,
-      "price_yuan": 13.5,
-      "category": "饮品",
+      "code": "522096",
+      "name": "双层脆鸡堡",
+      "price_fen": 2700,
+      "price_yuan": 27.0,
+      "category": "人气热卖",
+      "tags": [
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "1406",
+      "name": "板烧鸡腿堡",
+      "price_fen": 2700,
+      "price_yuan": 27.0,
+      "category": "鸡肉汉堡/卷",
       "tags": [
         "上新",
-        "清爽上新"
+        "板烧滋滋",
+        "多汁惹味"
+      ]
+    },
+    {
+      "code": "9900005462",
+      "name": "板烧鸡腿堡三件套",
+      "price_fen": 5250,
+      "price_yuan": 52.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "新升级",
+        "更多汁"
       ]
     }
   ]
