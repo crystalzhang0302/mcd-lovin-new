@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 02:39:18",
+  "generated_at": "2026-12-28 10:23:46",
   "date": "2026-12-28",
   "anchor": {
     "city": "南京市",
@@ -14,7 +14,7 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 125,
+    "menu_total": 123,
     "tagged_new": 12,
     "non_food_dropped": 0,
     "food_new": 10,

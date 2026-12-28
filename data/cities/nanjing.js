@@ -4,8 +4,8 @@ window.NEW_DATA = {
   "city": "南京市",
   "anchor": "新街口",
   "poolAt": "nanjing",
-  "matrixAt": "2026-12-28 02:40:30",
-  "generatedAt": "2026-12-28 02:45:16",
+  "matrixAt": "2026-12-28 10:24:42",
+  "generatedAt": "2026-12-28 10:29:26",
   "stores": [
    {
     "code": "1990346",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 02:33:51",
+  "generated_at": "2026-12-28 10:18:36",
   "date": "2026-12-28",
   "anchor": {
     "city": "广州市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 101,
-    "tagged_new": 13,
+    "menu_total": 117,
+    "tagged_new": 17,
     "non_food_dropped": 3,
-    "food_new": 8,
-    "after_fold": 8
+    "food_new": 12,
+    "after_fold": 12
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -70,6 +70,17 @@
       ]
     },
     {
+      "code": "9900016940",
+      "name": "蘸酱麦麦脆汁鸡",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
       "price_fen": 4280,
@@ -78,6 +89,41 @@
       "tags": [
         "蘸酱炸鸡",
         "蘸酱炸鸡新吃法"
+      ]
+    },
+    {
+      "code": "1406",
+      "name": "板烧鸡腿堡",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ]
+    },
+    {
+      "code": "515295",
+      "name": "双层脆鸡堡",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "特惠"
+      ]
+    },
+    {
+      "code": "9900005462",
+      "name": "板烧鸡腿堡三件套",
+      "price_fen": 3450,
+      "price_yuan": 34.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "新升级",
+        "更多汁"
       ]
     },
     {
