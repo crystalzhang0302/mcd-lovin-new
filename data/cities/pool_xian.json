@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27 09:36:59",
-  "date": "2026-12-27",
+  "generated_at": "2026-12-28 02:43:20",
+  "date": "2026-12-28",
   "anchor": {
     "city": "西安市",
     "keyword": "钟楼"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 119,
-    "tagged_new": 13,
+    "menu_total": 114,
+    "tagged_new": 14,
     "non_food_dropped": 0,
-    "food_new": 11,
-    "after_fold": 11
+    "food_new": 12,
+    "after_fold": 12
   },
   "dropped_non_food": [],
   "pool": [
@@ -57,6 +57,17 @@
     {
       "code": "9900016941",
       "name": "蘸酱麦辣鸡翅",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016940",
+      "name": "蘸酱麦麦脆汁鸡",
       "price_fen": 1190,
       "price_yuan": 11.9,
       "category": "蘸酱炸鸡",

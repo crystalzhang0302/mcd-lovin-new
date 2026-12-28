@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27 09:35:17",
-  "date": "2026-12-27",
+  "generated_at": "2026-12-28 02:42:08",
+  "date": "2026-12-28",
   "anchor": {
     "city": "重庆市",
     "keyword": "解放碑"
@@ -14,27 +14,17 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 77,
-    "tagged_new": 5,
+    "menu_total": 80,
+    "tagged_new": 4,
     "non_food_dropped": 2,
-    "food_new": 3,
-    "after_fold": 3
+    "food_new": 2,
+    "after_fold": 2
   },
   "dropped_non_food": [
     "旋旋水手帽",
     "旋旋星愿贴"
   ],
   "pool": [
-    {
-      "code": "522096",
-      "name": "双层脆鸡堡",
-      "price_fen": 2700,
-      "price_yuan": 27.0,
-      "category": "人气热卖",
-      "tags": [
-        "蘸酱炸鸡上新"
-      ]
-    },
     {
       "code": "1406",
       "name": "板烧鸡腿堡",
