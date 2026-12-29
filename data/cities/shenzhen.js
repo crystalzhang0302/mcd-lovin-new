@@ -4,8 +4,8 @@ window.NEW_DATA = {
   "city": "深圳市",
   "anchor": "华强北",
   "poolAt": "shenzhen",
-  "matrixAt": "2026-12-29 04:35:29",
-  "generatedAt": "2026-12-29 04:45:07",
+  "matrixAt": "2026-12-29 10:01:20",
+  "generatedAt": "2026-12-29 10:08:58",
   "stores": [
    {
     "code": "1421180",

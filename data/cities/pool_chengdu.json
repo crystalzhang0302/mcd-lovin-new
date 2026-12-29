@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 04:35:58",
+  "generated_at": "2026-12-29 10:01:48",
   "date": "2026-12-29",
   "anchor": {
     "city": "成都市",
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 113,
+    "menu_total": 115,
     "tagged_new": 17,
     "non_food_dropped": 0,
     "food_new": 17,
