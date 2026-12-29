@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28 10:28:36",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29 04:44:22",
+  "date": "2026-12-29",
   "anchor": {
     "city": "嘉兴市",
     "keyword": "月河历史街区"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 85,
-    "tagged_new": 10,
+    "menu_total": 105,
+    "tagged_new": 14,
     "non_food_dropped": 1,
-    "food_new": 7,
-    "after_fold": 7
+    "food_new": 11,
+    "after_fold": 11
   },
   "dropped_non_food": [
     "旋旋水手帽"
@@ -57,14 +57,48 @@
       ]
     },
     {
+      "code": "9900016941",
+      "name": "蘸酱麦辣鸡翅",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016940",
+      "name": "蘸酱麦麦脆汁鸡",
+      "price_fen": 1190,
+      "price_yuan": 11.9,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 4230,
-      "price_yuan": 42.3,
+      "price_fen": 4280,
+      "price_yuan": 42.8,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
         "蘸酱炸鸡新吃法"
+      ]
+    },
+    {
+      "code": "1406",
+      "name": "板烧鸡腿堡",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
       ]
     },
     {
@@ -76,6 +110,18 @@
       "tags": [
         "上新",
         "特惠"
+      ]
+    },
+    {
+      "code": "9900005462",
+      "name": "板烧鸡腿堡三件套",
+      "price_fen": 3450,
+      "price_yuan": 34.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "新升级",
+        "更多汁"
       ]
     },
     {
