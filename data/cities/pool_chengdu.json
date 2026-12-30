@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 03:13:32",
+  "generated_at": "2026-12-30 09:53:04",
   "date": "2026-12-30",
   "anchor": {
     "city": "成都市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 113,
-    "tagged_new": 16,
+    "menu_total": 99,
+    "tagged_new": 13,
     "non_food_dropped": 0,
-    "food_new": 16,
-    "after_fold": 16
+    "food_new": 13,
+    "after_fold": 13
   },
   "dropped_non_food": [],
   "pool": [
@@ -66,17 +66,6 @@
       ]
     },
     {
-      "code": "9900016940",
-      "name": "蘸酱麦麦脆汁鸡",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
       "code": "9900016099",
       "name": "蘸酱脆皮鸡块",
       "price_fen": 1190,
@@ -110,18 +99,6 @@
       ]
     },
     {
-      "code": "1406",
-      "name": "板烧鸡腿堡",
-      "price_fen": 2350,
-      "price_yuan": 23.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "上新",
-        "板烧滋滋",
-        "多汁惹味"
-      ]
-    },
-    {
       "code": "515295",
       "name": "双层脆鸡堡",
       "price_fen": 1190,
@@ -130,18 +107,6 @@
       "tags": [
         "上新",
         "特惠"
-      ]
-    },
-    {
-      "code": "9900005462",
-      "name": "板烧鸡腿堡三件套",
-      "price_fen": 3450,
-      "price_yuan": 34.5,
-      "category": "鸡肉汉堡/卷",
-      "tags": [
-        "套餐",
-        "新升级",
-        "更多汁"
       ]
     },
     {

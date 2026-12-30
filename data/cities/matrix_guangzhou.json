@@ -3,7 +3,7 @@
     "date": "2026-12-30",
     "city": "广州市",
     "anchor": "体育西路",
-    "generatedAt": "2026-12-30 03:11:54",
+    "generatedAt": "2026-12-30 09:51:33",
     "stores": [
       {
         "code": "1400011",
@@ -38,7 +38,7 @@
     ]
   },
   "stats": {
-    "raw_new": 21,
+    "raw_new": 22,
     "dropped_nonfood": [
       "薯条脆卜卜嘭嘭单肩包",
       "旋旋水手帽",
@@ -46,7 +46,7 @@
       "麦当劳联名徽章",
       "麦当劳限定丝巾"
     ],
-    "items": 15
+    "items": 16
   },
   "items": [
     {
@@ -785,6 +785,36 @@
         }
       ],
       "storeCount": 3
+    },
+    {
+      "name": "泷愿成真麦旋风——大米风味",
+      "price": 16.5,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1400011",
+          "name": "麦当劳广州今日广场餐厅",
+          "distance": 82,
+          "address": "体育西路77号首层及二层",
+          "productCode": "521917",
+          "price": 16.5
+        },
+        {
+          "code": "1400095",
+          "name": "麦当劳广州正佳三楼餐厅",
+          "distance": 632,
+          "address": "天河路228号正佳商业广场3楼",
+          "productCode": "521917",
+          "price": 16.5
+        }
+      ],
+      "storeCount": 2
     },
     {
       "name": "2号机款薯条盒",

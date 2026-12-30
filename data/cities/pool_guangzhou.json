@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 03:11:07",
+  "generated_at": "2026-12-30 09:50:44",
   "date": "2026-12-30",
   "anchor": {
     "city": "广州市",
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 117,
-    "tagged_new": 17,
+    "menu_total": 119,
+    "tagged_new": 19,
     "non_food_dropped": 3,
-    "food_new": 12,
-    "after_fold": 12
+    "food_new": 13,
+    "after_fold": 13
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -153,6 +153,17 @@
     {
       "code": "522081",
       "name": "经典布朗尼风味麦旋风",
+      "price_fen": 1650,
+      "price_yuan": 16.5,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "第二份半价"
+      ]
+    },
+    {
+      "code": "521917",
+      "name": "泷愿成真麦旋风——大米风味",
       "price_fen": 1650,
       "price_yuan": 16.5,
       "category": "小食甜品/其他",
