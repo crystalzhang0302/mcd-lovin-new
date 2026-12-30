@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29 10:01:48",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-30 03:13:32",
+  "date": "2026-12-30",
   "anchor": {
     "city": "成都市",
     "keyword": "春熙路"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 115,
-    "tagged_new": 17,
+    "menu_total": 113,
+    "tagged_new": 16,
     "non_food_dropped": 0,
-    "food_new": 17,
-    "after_fold": 17
+    "food_new": 16,
+    "after_fold": 16
   },
   "dropped_non_food": [],
   "pool": [
@@ -176,17 +176,6 @@
       "category": "小食甜品/其他",
       "tags": [
         "上新"
-      ]
-    },
-    {
-      "code": "522081",
-      "name": "经典布朗尼风味麦旋风",
-      "price_fen": 1650,
-      "price_yuan": 16.5,
-      "category": "小食甜品/其他",
-      "tags": [
-        "上新",
-        "第二份半价"
       ]
     },
     {
