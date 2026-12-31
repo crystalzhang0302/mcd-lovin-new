@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 03:21:18",
+  "generated_at": "2026-12-31 09:54:47",
   "date": "2026-12-31",
   "anchor": {
     "city": "杭州市",
@@ -10,8 +10,8 @@
     "storeName": "麦当劳杭州国大城市广场餐厅",
     "address": "延安路609号B2层B234麦当劳铺位",
     "distance_m": 162,
-    "businessStartTime": "07:00",
-    "businessEndTime": "22:00"
+    "businessStartTime": "00:00",
+    "businessEndTime": "23:59"
   },
   "stats": {
     "menu_total": 116,
