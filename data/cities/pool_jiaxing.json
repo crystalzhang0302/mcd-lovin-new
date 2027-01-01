@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 03:40:05",
+  "generated_at": "2027-01-01 10:27:08",
   "date": "2027-01-01",
   "anchor": {
     "city": "嘉兴市",
@@ -14,27 +14,16 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 127,
-    "tagged_new": 22,
+    "menu_total": 124,
+    "tagged_new": 20,
     "non_food_dropped": 1,
-    "food_new": 20,
-    "after_fold": 20
+    "food_new": 18,
+    "after_fold": 18
   },
   "dropped_non_food": [
     "旋旋水手帽"
   ],
   "pool": [
-    {
-      "code": "9900017234",
-      "name": "买金桶送金派6件套",
-      "price_fen": 3990,
-      "price_yuan": 39.9,
-      "category": "小食拼盘/多人餐",
-      "tags": [
-        "上新",
-        "足足6件"
-      ]
-    },
     {
       "code": "9900017242",
       "name": "麦麦周末金品双人餐",
@@ -47,7 +36,7 @@
       ]
     },
     {
-      "code": "9900017231",
+      "code": "9900017232",
       "name": "脆皮芝心金牛堡三件套",
       "price_fen": 2990,
       "price_yuan": 29.9,
@@ -58,7 +47,7 @@
       ]
     },
     {
-      "code": "9900017256",
+      "code": "9900017254",
       "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味) 三件套",
       "price_fen": 2790,
       "price_yuan": 27.9,
@@ -69,7 +58,7 @@
       ]
     },
     {
-      "code": "9900017255",
+      "code": "9900017253",
       "name": "紫气「金」来厚松饼猪柳堡(蓝莓味) 三件套",
       "price_fen": 2390,
       "price_yuan": 23.9,
@@ -77,17 +66,6 @@
       "tags": [
         "上新",
         "含真实蓝莓果粒"
-      ]
-    },
-    {
-      "code": "9900016938",
-      "name": "蘸蘸脆鸡柳3重奏",
-      "price_fen": 1750,
-      "price_yuan": 17.5,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
       ]
     },
     {
@@ -126,8 +104,8 @@
     {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 4280,
-      "price_yuan": 42.8,
+      "price_fen": 4330,
+      "price_yuan": 43.3,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",

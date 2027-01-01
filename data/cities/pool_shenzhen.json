@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 03:29:55",
+  "generated_at": "2027-01-01 10:14:08",
   "date": "2027-01-01",
   "anchor": {
     "city": "深圳市",
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 133,
-    "tagged_new": 23,
+    "menu_total": 138,
+    "tagged_new": 24,
     "non_food_dropped": 3,
-    "food_new": 19,
-    "after_fold": 19
+    "food_new": 20,
+    "after_fold": 20
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -27,7 +27,7 @@
   ],
   "pool": [
     {
-      "code": "9900017234",
+      "code": "9900017235",
       "name": "买金桶送金派6件套",
       "price_fen": 3990,
       "price_yuan": 39.9,
@@ -49,7 +49,7 @@
       ]
     },
     {
-      "code": "9900017231",
+      "code": "9900017232",
       "name": "脆皮芝心金牛堡三件套",
       "price_fen": 2990,
       "price_yuan": 29.9,
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "code": "9900017256",
+      "code": "9900017254",
       "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味) 三件套",
       "price_fen": 2790,
       "price_yuan": 27.9,
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "code": "9900017255",
+      "code": "9900017253",
       "name": "紫气「金」来厚松饼猪柳堡(蓝莓味) 三件套",
       "price_fen": 2390,
       "price_yuan": 23.9,
@@ -97,6 +97,17 @@
       "name": "蘸酱麦辣大四角",
       "price_fen": 1900,
       "price_yuan": 19.0,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
+      "code": "9900016941",
+      "name": "蘸酱麦辣鸡翅",
+      "price_fen": 1800,
+      "price_yuan": 18.0,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",

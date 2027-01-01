@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 03:25:37",
+  "generated_at": "2027-01-01 10:08:27",
   "date": "2027-01-01",
   "anchor": {
     "city": "上海市",
@@ -14,16 +14,16 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 141,
-    "tagged_new": 22,
+    "menu_total": 143,
+    "tagged_new": 23,
     "non_food_dropped": 0,
-    "food_new": 21,
-    "after_fold": 21
+    "food_new": 22,
+    "after_fold": 22
   },
   "dropped_non_food": [],
   "pool": [
     {
-      "code": "9900017234",
+      "code": "9900017235",
       "name": "买金桶送金派6件套",
       "price_fen": 3990,
       "price_yuan": 39.9,
@@ -45,7 +45,7 @@
       ]
     },
     {
-      "code": "9900017231",
+      "code": "9900017232",
       "name": "脆皮芝心金牛堡三件套",
       "price_fen": 2990,
       "price_yuan": 29.9,
@@ -56,7 +56,7 @@
       ]
     },
     {
-      "code": "9900017256",
+      "code": "9900017254",
       "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味) 三件套",
       "price_fen": 2790,
       "price_yuan": 27.9,
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "code": "9900017255",
+      "code": "9900017253",
       "name": "紫气「金」来厚松饼猪柳堡(蓝莓味) 三件套",
       "price_fen": 2390,
       "price_yuan": 23.9,
@@ -232,6 +232,16 @@
       "tags": [
         "上新",
         "港味加倍"
+      ]
+    },
+    {
+      "code": "522183",
+      "name": "麦麦周末笔记本（奶昔大哥款）",
+      "price_fen": 3490,
+      "price_yuan": 34.9,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
       ]
     },
     {

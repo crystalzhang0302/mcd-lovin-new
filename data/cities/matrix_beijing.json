@@ -3,7 +3,7 @@
     "date": "2027-01-01",
     "city": "北京市",
     "anchor": "国贸",
-    "generatedAt": "2027-01-01 03:27:50",
+    "generatedAt": "2027-01-01 10:11:05",
     "stores": [
       {
         "code": "1950564",
@@ -495,7 +495,7 @@
           "name": "麦当劳北京建外SOHO(A座)餐厅",
           "distance": 269,
           "address": "东三环中路39号院建外SOHO-A座",
-          "productCode": "9900017255",
+          "productCode": "9900017253",
           "price": 23.9
         },
         {
@@ -503,7 +503,7 @@
           "name": "麦当劳北京光华东里餐厅",
           "distance": 394,
           "address": "光华东里8号院1号楼B1层B1-03商铺 ",
-          "productCode": "9900017255",
+          "productCode": "9900017253",
           "price": 23.9
         },
         {
@@ -511,7 +511,7 @@
           "name": "麦当劳北京景辉街餐厅",
           "distance": 538,
           "address": "阳光保险金融中心地下一层麦当劳",
-          "productCode": "9900017255",
+          "productCode": "9900017253",
           "price": 23.9
         },
         {
@@ -519,7 +519,7 @@
           "name": "麦当劳北京光华路世纪财富中心餐厅",
           "distance": 649,
           "address": "光华路5号院世纪财富中心B1-107",
-          "productCode": "9900017255",
+          "productCode": "9900017253",
           "price": 23.9
         },
         {
@@ -527,7 +527,7 @@
           "name": "麦当劳北京景华南街餐厅",
           "distance": 729,
           "address": "东三环中路25号住总大厦",
-          "productCode": "9900017255",
+          "productCode": "9900017253",
           "price": 23.9
         }
       ],
@@ -549,7 +549,7 @@
           "name": "麦当劳北京建外SOHO(A座)餐厅",
           "distance": 269,
           "address": "东三环中路39号院建外SOHO-A座",
-          "productCode": "9900017256",
+          "productCode": "9900017254",
           "price": 27.9
         },
         {
@@ -557,7 +557,7 @@
           "name": "麦当劳北京光华东里餐厅",
           "distance": 394,
           "address": "光华东里8号院1号楼B1层B1-03商铺 ",
-          "productCode": "9900017256",
+          "productCode": "9900017254",
           "price": 27.9
         },
         {
@@ -565,7 +565,7 @@
           "name": "麦当劳北京景辉街餐厅",
           "distance": 538,
           "address": "阳光保险金融中心地下一层麦当劳",
-          "productCode": "9900017256",
+          "productCode": "9900017254",
           "price": 27.9
         },
         {
@@ -573,7 +573,7 @@
           "name": "麦当劳北京光华路世纪财富中心餐厅",
           "distance": 649,
           "address": "光华路5号院世纪财富中心B1-107",
-          "productCode": "9900017256",
+          "productCode": "9900017254",
           "price": 27.9
         },
         {
@@ -581,7 +581,7 @@
           "name": "麦当劳北京景华南街餐厅",
           "distance": 729,
           "address": "东三环中路25号住总大厦",
-          "productCode": "9900017256",
+          "productCode": "9900017254",
           "price": 27.9
         }
       ],
@@ -603,7 +603,7 @@
           "name": "麦当劳北京建外SOHO(A座)餐厅",
           "distance": 269,
           "address": "东三环中路39号院建外SOHO-A座",
-          "productCode": "9900017231",
+          "productCode": "9900017232",
           "price": 29.9
         },
         {
@@ -611,7 +611,7 @@
           "name": "麦当劳北京光华东里餐厅",
           "distance": 394,
           "address": "光华东里8号院1号楼B1层B1-03商铺 ",
-          "productCode": "9900017231",
+          "productCode": "9900017232",
           "price": 29.9
         },
         {
@@ -619,7 +619,7 @@
           "name": "麦当劳北京景辉街餐厅",
           "distance": 538,
           "address": "阳光保险金融中心地下一层麦当劳",
-          "productCode": "9900017231",
+          "productCode": "9900017232",
           "price": 29.9
         },
         {
@@ -627,7 +627,7 @@
           "name": "麦当劳北京光华路世纪财富中心餐厅",
           "distance": 649,
           "address": "光华路5号院世纪财富中心B1-107",
-          "productCode": "9900017231",
+          "productCode": "9900017232",
           "price": 29.9
         },
         {
@@ -635,7 +635,7 @@
           "name": "麦当劳北京景华南街餐厅",
           "distance": 729,
           "address": "东三环中路25号住总大厦",
-          "productCode": "9900017231",
+          "productCode": "9900017232",
           "price": 29.9
         }
       ],
@@ -1034,7 +1034,7 @@
           "name": "麦当劳北京建外SOHO(A座)餐厅",
           "distance": 269,
           "address": "东三环中路39号院建外SOHO-A座",
-          "productCode": "9900017234",
+          "productCode": "9900017235",
           "price": 39.9
         },
         {
@@ -1042,7 +1042,7 @@
           "name": "麦当劳北京光华路世纪财富中心餐厅",
           "distance": 649,
           "address": "光华路5号院世纪财富中心B1-107",
-          "productCode": "9900017234",
+          "productCode": "9900017235",
           "price": 39.9
         }
       ],

@@ -3,7 +3,7 @@
     "date": "2027-01-01",
     "city": "重庆市",
     "anchor": "解放碑",
-    "generatedAt": "2027-01-01 03:38:16",
+    "generatedAt": "2027-01-01 10:24:43",
     "stores": [
       {
         "code": "3450149",
@@ -38,12 +38,12 @@
     ]
   },
   "stats": {
-    "raw_new": 19,
+    "raw_new": 15,
     "dropped_nonfood": [
       "旋旋水手帽",
       "旋旋星愿贴"
     ],
-    "items": 14
+    "items": 13
   },
   "items": [
     {
@@ -263,60 +263,6 @@
       "storeCount": 5
     },
     {
-      "name": "蘸酱麦麦脆汁鸡",
-      "price": 19.0,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "3450149",
-          "name": "麦当劳重庆金鹰财富中心餐厅",
-          "distance": 73,
-          "address": "解放碑邹容路82号负一层",
-          "productCode": "9900016940",
-          "price": 19.0
-        },
-        {
-          "code": "3450146",
-          "name": "麦当劳重庆1089艺术美丽中心餐厅",
-          "distance": 236,
-          "address": "八一路53号负一层B01号、第一层103号",
-          "productCode": "9900016940",
-          "price": 19.0
-        },
-        {
-          "code": "3450379",
-          "name": "麦当劳重庆解放碑赛博城市餐厅",
-          "distance": 346,
-          "address": "解放碑街道民族路168号1层L1-2-1号",
-          "productCode": "9900016940",
-          "price": 19.0
-        },
-        {
-          "code": "3450136",
-          "name": "麦当劳重庆中信银行餐厅",
-          "distance": 1705,
-          "address": "江北城西大街5号负5楼",
-          "productCode": "9900016940",
-          "price": 19.0
-        },
-        {
-          "code": "3450303",
-          "name": "麦当劳重庆东原1891餐厅",
-          "distance": 1717,
-          "address": "南滨路80号附2号麦当劳餐厅",
-          "productCode": "9900016940",
-          "price": 19.0
-        }
-      ],
-      "storeCount": 5
-    },
-    {
       "name": "板烧鸡腿堡",
       "price": 27.0,
       "priceRange": null,
@@ -380,18 +326,7 @@
         "上新",
         "含真实蓝莓果粒"
       ],
-      "variants": [
-        {
-          "name": "紫气「金」来厚松饼猪柳堡(蓝莓味) 三件套",
-          "code": "9900017253",
-          "price": 39.0
-        },
-        {
-          "name": "紫气「金」来厚松饼猪柳堡(蓝莓味) 三件套",
-          "code": "9900017255",
-          "price": null
-        }
-      ],
+      "variants": null,
       "stores": [
         {
           "code": "3450149",
@@ -406,8 +341,8 @@
           "name": "麦当劳重庆1089艺术美丽中心餐厅",
           "distance": 236,
           "address": "八一路53号负一层B01号、第一层103号",
-          "productCode": "9900017255",
-          "price": null
+          "productCode": "9900017253",
+          "price": 39.0
         },
         {
           "code": "3450379",
@@ -422,16 +357,16 @@
           "name": "麦当劳重庆中信银行餐厅",
           "distance": 1705,
           "address": "江北城西大街5号负5楼",
-          "productCode": "9900017255",
-          "price": null
+          "productCode": "9900017253",
+          "price": 39.0
         },
         {
           "code": "3450303",
           "name": "麦当劳重庆东原1891餐厅",
           "distance": 1717,
           "address": "南滨路80号附2号麦当劳餐厅",
-          "productCode": "9900017255",
-          "price": null
+          "productCode": "9900017253",
+          "price": 39.0
         }
       ],
       "storeCount": 5
@@ -445,18 +380,7 @@
         "上新",
         "含真实蓝莓果粒"
       ],
-      "variants": [
-        {
-          "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味) 三件套",
-          "code": "9900017254",
-          "price": 43.0
-        },
-        {
-          "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味) 三件套",
-          "code": "9900017256",
-          "price": null
-        }
-      ],
+      "variants": null,
       "stores": [
         {
           "code": "3450149",
@@ -471,8 +395,8 @@
           "name": "麦当劳重庆1089艺术美丽中心餐厅",
           "distance": 236,
           "address": "八一路53号负一层B01号、第一层103号",
-          "productCode": "9900017256",
-          "price": null
+          "productCode": "9900017254",
+          "price": 43.0
         },
         {
           "code": "3450379",
@@ -487,16 +411,16 @@
           "name": "麦当劳重庆中信银行餐厅",
           "distance": 1705,
           "address": "江北城西大街5号负5楼",
-          "productCode": "9900017256",
-          "price": null
+          "productCode": "9900017254",
+          "price": 43.0
         },
         {
           "code": "3450303",
           "name": "麦当劳重庆东原1891餐厅",
           "distance": 1717,
           "address": "南滨路80号附2号麦当劳餐厅",
-          "productCode": "9900017256",
-          "price": null
+          "productCode": "9900017254",
+          "price": 43.0
         }
       ],
       "storeCount": 5
@@ -565,18 +489,7 @@
         "上新",
         "重磅金品爆“芝”拉丝"
       ],
-      "variants": [
-        {
-          "name": "脆皮芝心金牛堡三件套",
-          "code": "9900017232",
-          "price": 55.0
-        },
-        {
-          "name": "脆皮芝心金牛堡三件套",
-          "code": "9900017231",
-          "price": null
-        }
-      ],
+      "variants": null,
       "stores": [
         {
           "code": "3450149",
@@ -591,8 +504,8 @@
           "name": "麦当劳重庆1089艺术美丽中心餐厅",
           "distance": 236,
           "address": "八一路53号负一层B01号、第一层103号",
-          "productCode": "9900017231",
-          "price": null
+          "productCode": "9900017232",
+          "price": 55.0
         },
         {
           "code": "3450379",
@@ -607,16 +520,16 @@
           "name": "麦当劳重庆中信银行餐厅",
           "distance": 1705,
           "address": "江北城西大街5号负5楼",
-          "productCode": "9900017231",
-          "price": null
+          "productCode": "9900017232",
+          "price": 55.0
         },
         {
           "code": "3450303",
           "name": "麦当劳重庆东原1891餐厅",
           "distance": 1717,
           "address": "南滨路80号附2号麦当劳餐厅",
-          "productCode": "9900017231",
-          "price": null
+          "productCode": "9900017232",
+          "price": 55.0
         }
       ],
       "storeCount": 5
@@ -669,7 +582,7 @@
     },
     {
       "name": "蘸酱BFF四宫格小食盘",
-      "price": 64.0,
+      "price": 63.5,
       "priceRange": null,
       "category": "金品季",
       "tags": [
@@ -683,7 +596,7 @@
           "distance": 73,
           "address": "解放碑邹容路82号负一层",
           "productCode": "9900016953",
-          "price": 64.0
+          "price": 63.5
         },
         {
           "code": "3450146",
@@ -691,7 +604,7 @@
           "distance": 236,
           "address": "八一路53号负一层B01号、第一层103号",
           "productCode": "9900016953",
-          "price": 64.0
+          "price": 63.5
         },
         {
           "code": "3450136",
@@ -699,7 +612,7 @@
           "distance": 1705,
           "address": "江北城西大街5号负5楼",
           "productCode": "9900016953",
-          "price": 64.0
+          "price": 63.5
         },
         {
           "code": "3450303",
@@ -707,7 +620,7 @@
           "distance": 1717,
           "address": "南滨路80号附2号麦当劳餐厅",
           "productCode": "9900016953",
-          "price": 64.0
+          "price": 63.5
         }
       ],
       "storeCount": 4
