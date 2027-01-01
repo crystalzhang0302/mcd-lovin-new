@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31 09:51:59",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01 03:29:55",
+  "date": "2027-01-01",
   "anchor": {
     "city": "深圳市",
     "keyword": "华强北"
@@ -14,11 +14,11 @@
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 119,
-    "tagged_new": 19,
+    "menu_total": 133,
+    "tagged_new": 23,
     "non_food_dropped": 3,
-    "food_new": 14,
-    "after_fold": 14
+    "food_new": 19,
+    "after_fold": 19
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -27,20 +27,65 @@
   ],
   "pool": [
     {
-      "code": "9900016936",
-      "name": "蘸酱炸鸡三选一",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "人气热卖",
+      "code": "9900017234",
+      "name": "买金桶送金派6件套",
+      "price_fen": 3990,
+      "price_yuan": 39.9,
+      "category": "小食拼盘/多人餐",
       "tags": [
-        "蘸酱炸鸡上新"
+        "上新",
+        "足足6件"
+      ]
+    },
+    {
+      "code": "9900017242",
+      "name": "麦麦周末金品双人餐",
+      "price_fen": 4990,
+      "price_yuan": 49.9,
+      "category": "小食拼盘/多人餐",
+      "tags": [
+        "上新",
+        "可加价换新品金牛堡"
+      ]
+    },
+    {
+      "code": "9900017231",
+      "name": "脆皮芝心金牛堡三件套",
+      "price_fen": 2990,
+      "price_yuan": 29.9,
+      "category": "巨无霸牛鱼肉堡",
+      "tags": [
+        "上新",
+        "重磅金品爆“芝”拉丝"
+      ]
+    },
+    {
+      "code": "9900017256",
+      "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味) 三件套",
+      "price_fen": 2790,
+      "price_yuan": 27.9,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "含真实蓝莓果粒"
+      ]
+    },
+    {
+      "code": "9900017255",
+      "name": "紫气「金」来厚松饼猪柳堡(蓝莓味) 三件套",
+      "price_fen": 2390,
+      "price_yuan": 23.9,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "含真实蓝莓果粒"
       ]
     },
     {
       "code": "9900016938",
       "name": "蘸蘸脆鸡柳3重奏",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
+      "price_fen": 1750,
+      "price_yuan": 17.5,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
@@ -50,19 +95,8 @@
     {
       "code": "9900016939",
       "name": "蘸酱麦辣大四角",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016941",
-      "name": "蘸酱麦辣鸡翅",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
+      "price_fen": 1900,
+      "price_yuan": 19.0,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
@@ -72,19 +106,8 @@
     {
       "code": "9900016940",
       "name": "蘸酱麦麦脆汁鸡",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016099",
-      "name": "蘸酱脆皮鸡块",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
+      "price_fen": 1800,
+      "price_yuan": 18.0,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",
@@ -117,8 +140,8 @@
     {
       "code": "515295",
       "name": "双层脆鸡堡",
-      "price_fen": 1190,
-      "price_yuan": 11.9,
+      "price_fen": 2350,
+      "price_yuan": 23.5,
       "category": "鸡肉汉堡/卷",
       "tags": [
         "上新",
@@ -162,6 +185,28 @@
       ]
     },
     {
+      "code": "522165",
+      "name": "甜糯糯奶香小金条",
+      "price_fen": 990,
+      "price_yuan": 9.9,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "甜！香！奶！糯！"
+      ]
+    },
+    {
+      "code": "522151",
+      "name": "杨枝金露小金砖派",
+      "price_fen": 950,
+      "price_yuan": 9.5,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "酸甜清爽芒柚流心"
+      ]
+    },
+    {
       "code": "522105",
       "name": "麦麦蛋挞",
       "price_fen": 800,
@@ -181,6 +226,17 @@
       "tags": [
         "上新",
         "奶香酥脆"
+      ]
+    },
+    {
+      "code": "522158",
+      "name": "金品茉莉淳茶",
+      "price_fen": 1200,
+      "price_yuan": 12.0,
+      "category": "饮品",
+      "tags": [
+        "上新",
+        "100%原叶萃取"
       ]
     }
   ]

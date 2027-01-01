@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "city": "深圳市",
     "anchor": "华强北",
-    "generatedAt": "2026-12-31 09:53:02",
+    "generatedAt": "2027-01-01 03:30:53",
     "stores": [
       {
         "code": "1421180",
@@ -38,7 +38,7 @@
     ]
   },
   "stats": {
-    "raw_new": 22,
+    "raw_new": 25,
     "dropped_nonfood": [
       "薯条脆卜卜嘭嘭单肩包",
       "旋旋水手帽",
@@ -46,70 +46,167 @@
       "麦当劳联名徽章",
       "麦当劳限定丝巾"
     ],
-    "items": 16
+    "items": 20
   },
   "items": [
     {
-      "name": "双层脆鸡堡",
-      "price": 11.9,
+      "name": "杨枝金露小金砖派",
+      "price": 9.5,
       "priceRange": null,
-      "category": "鸡肉汉堡/卷",
+      "category": "小食甜品/其他",
       "tags": [
         "上新",
-        "特惠"
+        "酸甜清爽芒柚流心"
       ],
-      "variants": [
-        {
-          "name": "双层脆鸡堡",
-          "code": "515295",
-          "price": 11.9
-        },
-        {
-          "name": "双层脆鸡堡",
-          "code": "522096",
-          "price": 11.9
-        }
-      ],
+      "variants": null,
       "stores": [
         {
           "code": "1421180",
           "name": "麦当劳深圳华强北茂业餐厅",
           "distance": 127,
           "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-          "productCode": "515295",
-          "price": 11.9
+          "productCode": "522151",
+          "price": 9.5
         },
         {
           "code": "1420245",
           "name": "麦当劳深圳振中路餐厅",
           "distance": 169,
           "address": "华强北路华强广场1栋101建筑物的一部分",
-          "productCode": "515295",
-          "price": 11.9
+          "productCode": "522151",
+          "price": 9.5
         },
         {
           "code": "1420609",
           "name": "麦当劳深圳中航城君尚餐厅",
           "distance": 316,
           "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
-          "productCode": "515295",
-          "price": 11.9
+          "productCode": "522151",
+          "price": 9.5
         },
         {
           "code": "1420416",
           "name": "麦当劳深圳中航路餐厅",
           "distance": 385,
           "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
-          "productCode": "515295",
-          "price": 11.9
+          "productCode": "522151",
+          "price": 9.5
         },
         {
           "code": "1420077",
           "name": "麦当劳深圳华强北餐厅",
           "distance": 430,
           "address": "华强北上步工业区102栋部分一层、部分二层",
-          "productCode": "515295",
-          "price": 11.9
+          "productCode": "522151",
+          "price": 9.5
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "甜糯糯奶香小金条",
+      "price": 9.9,
+      "priceRange": null,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新",
+        "甜！香！奶！糯！"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1421180",
+          "name": "麦当劳深圳华强北茂业餐厅",
+          "distance": 127,
+          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
+          "productCode": "522165",
+          "price": 9.9
+        },
+        {
+          "code": "1420245",
+          "name": "麦当劳深圳振中路餐厅",
+          "distance": 169,
+          "address": "华强北路华强广场1栋101建筑物的一部分",
+          "productCode": "522165",
+          "price": 9.9
+        },
+        {
+          "code": "1420609",
+          "name": "麦当劳深圳中航城君尚餐厅",
+          "distance": 316,
+          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
+          "productCode": "522165",
+          "price": 9.9
+        },
+        {
+          "code": "1420416",
+          "name": "麦当劳深圳中航路餐厅",
+          "distance": 385,
+          "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
+          "productCode": "522165",
+          "price": 9.9
+        },
+        {
+          "code": "1420077",
+          "name": "麦当劳深圳华强北餐厅",
+          "distance": 430,
+          "address": "华强北上步工业区102栋部分一层、部分二层",
+          "productCode": "522165",
+          "price": 9.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "金品茉莉淳茶",
+      "price": 12.0,
+      "priceRange": null,
+      "category": "饮品",
+      "tags": [
+        "上新",
+        "100%原叶萃取"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1421180",
+          "name": "麦当劳深圳华强北茂业餐厅",
+          "distance": 127,
+          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
+          "productCode": "522158",
+          "price": 12.0
+        },
+        {
+          "code": "1420245",
+          "name": "麦当劳深圳振中路餐厅",
+          "distance": 169,
+          "address": "华强北路华强广场1栋101建筑物的一部分",
+          "productCode": "522158",
+          "price": 12.0
+        },
+        {
+          "code": "1420609",
+          "name": "麦当劳深圳中航城君尚餐厅",
+          "distance": 316,
+          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
+          "productCode": "522158",
+          "price": 12.0
+        },
+        {
+          "code": "1420416",
+          "name": "麦当劳深圳中航路餐厅",
+          "distance": 385,
+          "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
+          "productCode": "522158",
+          "price": 12.0
+        },
+        {
+          "code": "1420077",
+          "name": "麦当劳深圳华强北餐厅",
+          "distance": 430,
+          "address": "华强北上步工业区102栋部分一层、部分二层",
+          "productCode": "522158",
+          "price": 12.0
         }
       ],
       "storeCount": 5
@@ -225,6 +322,222 @@
       "storeCount": 5
     },
     {
+      "name": "双层脆鸡堡",
+      "price": 23.5,
+      "priceRange": null,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "特惠"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1421180",
+          "name": "麦当劳深圳华强北茂业餐厅",
+          "distance": 127,
+          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
+          "productCode": "515295",
+          "price": 23.5
+        },
+        {
+          "code": "1420245",
+          "name": "麦当劳深圳振中路餐厅",
+          "distance": 169,
+          "address": "华强北路华强广场1栋101建筑物的一部分",
+          "productCode": "515295",
+          "price": 23.5
+        },
+        {
+          "code": "1420609",
+          "name": "麦当劳深圳中航城君尚餐厅",
+          "distance": 316,
+          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
+          "productCode": "515295",
+          "price": 23.5
+        },
+        {
+          "code": "1420416",
+          "name": "麦当劳深圳中航路餐厅",
+          "distance": 385,
+          "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
+          "productCode": "515295",
+          "price": 23.5
+        },
+        {
+          "code": "1420077",
+          "name": "麦当劳深圳华强北餐厅",
+          "distance": 430,
+          "address": "华强北上步工业区102栋部分一层、部分二层",
+          "productCode": "515295",
+          "price": 23.5
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "紫气「金」来厚松饼猪柳堡(蓝莓味) 三件套",
+      "price": 23.9,
+      "priceRange": null,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "含真实蓝莓果粒"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1421180",
+          "name": "麦当劳深圳华强北茂业餐厅",
+          "distance": 127,
+          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
+          "productCode": "9900017255",
+          "price": 23.9
+        },
+        {
+          "code": "1420245",
+          "name": "麦当劳深圳振中路餐厅",
+          "distance": 169,
+          "address": "华强北路华强广场1栋101建筑物的一部分",
+          "productCode": "9900017255",
+          "price": 23.9
+        },
+        {
+          "code": "1420609",
+          "name": "麦当劳深圳中航城君尚餐厅",
+          "distance": 316,
+          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
+          "productCode": "9900017255",
+          "price": 23.9
+        },
+        {
+          "code": "1420416",
+          "name": "麦当劳深圳中航路餐厅",
+          "distance": 385,
+          "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
+          "productCode": "9900017255",
+          "price": 23.9
+        },
+        {
+          "code": "1420077",
+          "name": "麦当劳深圳华强北餐厅",
+          "distance": 430,
+          "address": "华强北上步工业区102栋部分一层、部分二层",
+          "productCode": "9900017255",
+          "price": 23.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味) 三件套",
+      "price": 27.9,
+      "priceRange": null,
+      "category": "精选单人餐",
+      "tags": [
+        "上新",
+        "含真实蓝莓果粒"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1421180",
+          "name": "麦当劳深圳华强北茂业餐厅",
+          "distance": 127,
+          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
+          "productCode": "9900017256",
+          "price": 27.9
+        },
+        {
+          "code": "1420245",
+          "name": "麦当劳深圳振中路餐厅",
+          "distance": 169,
+          "address": "华强北路华强广场1栋101建筑物的一部分",
+          "productCode": "9900017256",
+          "price": 27.9
+        },
+        {
+          "code": "1420609",
+          "name": "麦当劳深圳中航城君尚餐厅",
+          "distance": 316,
+          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
+          "productCode": "9900017256",
+          "price": 27.9
+        },
+        {
+          "code": "1420416",
+          "name": "麦当劳深圳中航路餐厅",
+          "distance": 385,
+          "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
+          "productCode": "9900017256",
+          "price": 27.9
+        },
+        {
+          "code": "1420077",
+          "name": "麦当劳深圳华强北餐厅",
+          "distance": 430,
+          "address": "华强北上步工业区102栋部分一层、部分二层",
+          "productCode": "9900017256",
+          "price": 27.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
+      "name": "脆皮芝心金牛堡三件套",
+      "price": 29.9,
+      "priceRange": null,
+      "category": "巨无霸牛鱼肉堡",
+      "tags": [
+        "上新",
+        "重磅金品爆“芝”拉丝"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1421180",
+          "name": "麦当劳深圳华强北茂业餐厅",
+          "distance": 127,
+          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
+          "productCode": "9900017231",
+          "price": 29.9
+        },
+        {
+          "code": "1420245",
+          "name": "麦当劳深圳振中路餐厅",
+          "distance": 169,
+          "address": "华强北路华强广场1栋101建筑物的一部分",
+          "productCode": "9900017231",
+          "price": 29.9
+        },
+        {
+          "code": "1420609",
+          "name": "麦当劳深圳中航城君尚餐厅",
+          "distance": 316,
+          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
+          "productCode": "9900017231",
+          "price": 29.9
+        },
+        {
+          "code": "1420416",
+          "name": "麦当劳深圳中航路餐厅",
+          "distance": 385,
+          "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
+          "productCode": "9900017231",
+          "price": 29.9
+        },
+        {
+          "code": "1420077",
+          "name": "麦当劳深圳华强北餐厅",
+          "distance": 430,
+          "address": "华强北上步工业区102栋部分一层、部分二层",
+          "productCode": "9900017231",
+          "price": 29.9
+        }
+      ],
+      "storeCount": 5
+    },
+    {
       "name": "酥酥多笋卷三件套",
       "price": 31.5,
       "priceRange": null,
@@ -335,13 +648,13 @@
       "storeCount": 5
     },
     {
-      "name": "蘸酱脆皮鸡块4块",
-      "price": 11.9,
+      "name": "麦麦周末金品双人餐",
+      "price": 49.9,
       "priceRange": null,
-      "category": "蘸酱炸鸡",
+      "category": "小食拼盘/多人餐",
       "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
+        "上新",
+        "可加价换新品金牛堡"
       ],
       "variants": null,
       "stores": [
@@ -350,39 +663,47 @@
           "name": "麦当劳深圳华强北茂业餐厅",
           "distance": 127,
           "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-          "productCode": "9900016099",
-          "price": 11.9
+          "productCode": "9900017242",
+          "price": 49.9
+        },
+        {
+          "code": "1420245",
+          "name": "麦当劳深圳振中路餐厅",
+          "distance": 169,
+          "address": "华强北路华强广场1栋101建筑物的一部分",
+          "productCode": "9900017242",
+          "price": 49.9
         },
         {
           "code": "1420609",
           "name": "麦当劳深圳中航城君尚餐厅",
           "distance": 316,
           "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
-          "productCode": "9900016099",
-          "price": 11.9
+          "productCode": "9900017242",
+          "price": 49.9
         },
         {
           "code": "1420416",
           "name": "麦当劳深圳中航路餐厅",
           "distance": 385,
           "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
-          "productCode": "9900016099",
-          "price": 11.9
+          "productCode": "9900017242",
+          "price": 49.9
         },
         {
           "code": "1420077",
           "name": "麦当劳深圳华强北餐厅",
           "distance": 430,
           "address": "华强北上步工业区102栋部分一层、部分二层",
-          "productCode": "9900016099",
-          "price": 11.9
+          "productCode": "9900017242",
+          "price": 49.9
         }
       ],
-      "storeCount": 4
+      "storeCount": 5
     },
     {
       "name": "蘸酱麦麦脆汁鸡",
-      "price": 11.9,
+      "price": 18.0,
       "priceRange": null,
       "category": "蘸酱炸鸡",
       "tags": [
@@ -397,7 +718,7 @@
           "distance": 127,
           "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
           "productCode": "9900016940",
-          "price": 11.9
+          "price": 18.0
         },
         {
           "code": "1420609",
@@ -405,7 +726,7 @@
           "distance": 316,
           "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
           "productCode": "9900016940",
-          "price": 11.9
+          "price": 18.0
         },
         {
           "code": "1420416",
@@ -413,7 +734,7 @@
           "distance": 385,
           "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
           "productCode": "9900016940",
-          "price": 11.9
+          "price": 18.0
         },
         {
           "code": "1420077",
@@ -421,89 +742,14 @@
           "distance": 430,
           "address": "华强北上步工业区102栋部分一层、部分二层",
           "productCode": "9900016940",
-          "price": 11.9
+          "price": 18.0
         }
       ],
       "storeCount": 4
-    },
-    {
-      "name": "蘸酱麦辣鸡翅",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1421180",
-          "name": "麦当劳深圳华强北茂业餐厅",
-          "distance": 127,
-          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "1420609",
-          "name": "麦当劳深圳中航城君尚餐厅",
-          "distance": 316,
-          "address": "华强北街道华航社区华富路1018号中航城君尚购物中心L116",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "1420416",
-          "name": "麦当劳深圳中航路餐厅",
-          "distance": 385,
-          "address": "深南大道3018号世纪汇广场商场第一层124及125号商铺",
-          "productCode": "9900016941",
-          "price": 11.9
-        },
-        {
-          "code": "1420077",
-          "name": "麦当劳深圳华强北餐厅",
-          "distance": 430,
-          "address": "华强北上步工业区102栋部分一层、部分二层",
-          "productCode": "9900016941",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 4
-    },
-    {
-      "name": "蘸酱炸鸡三选一",
-      "price": 11.9,
-      "priceRange": null,
-      "category": "人气热卖",
-      "tags": [
-        "蘸酱炸鸡上新"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1421180",
-          "name": "麦当劳深圳华强北茂业餐厅",
-          "distance": 127,
-          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-          "productCode": "9900016936",
-          "price": 11.9
-        },
-        {
-          "code": "1420077",
-          "name": "麦当劳深圳华强北餐厅",
-          "distance": 430,
-          "address": "华强北上步工业区102栋部分一层、部分二层",
-          "productCode": "9900016936",
-          "price": 11.9
-        }
-      ],
-      "storeCount": 2
     },
     {
       "name": "蘸蘸脆鸡柳3重奏",
-      "price": 11.9,
+      "price": 17.5,
       "priceRange": null,
       "category": "蘸酱炸鸡",
       "tags": [
@@ -518,7 +764,7 @@
           "distance": 127,
           "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
           "productCode": "9900016938",
-          "price": 11.9
+          "price": 17.5
         },
         {
           "code": "1420077",
@@ -526,14 +772,14 @@
           "distance": 430,
           "address": "华强北上步工业区102栋部分一层、部分二层",
           "productCode": "9900016938",
-          "price": 11.9
+          "price": 17.5
         }
       ],
       "storeCount": 2
     },
     {
       "name": "蘸酱麦辣大四角",
-      "price": 11.9,
+      "price": 19.0,
       "priceRange": null,
       "category": "蘸酱炸鸡",
       "tags": [
@@ -548,7 +794,7 @@
           "distance": 127,
           "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
           "productCode": "9900016939",
-          "price": 11.9
+          "price": 19.0
         },
         {
           "code": "1420077",
@@ -556,7 +802,37 @@
           "distance": 430,
           "address": "华强北上步工业区102栋部分一层、部分二层",
           "productCode": "9900016939",
-          "price": 11.9
+          "price": 19.0
+        }
+      ],
+      "storeCount": 2
+    },
+    {
+      "name": "买金桶送金派6件套",
+      "price": 39.9,
+      "priceRange": null,
+      "category": "小食拼盘/多人餐",
+      "tags": [
+        "上新",
+        "足足6件"
+      ],
+      "variants": null,
+      "stores": [
+        {
+          "code": "1421180",
+          "name": "麦当劳深圳华强北茂业餐厅",
+          "distance": 127,
+          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
+          "productCode": "9900017234",
+          "price": 39.9
+        },
+        {
+          "code": "1420077",
+          "name": "麦当劳深圳华强北餐厅",
+          "distance": 430,
+          "address": "华强北上步工业区102栋部分一层、部分二层",
+          "productCode": "9900017234",
+          "price": 39.9
         }
       ],
       "storeCount": 2
@@ -587,36 +863,6 @@
           "address": "华强北上步工业区102栋部分一层、部分二层",
           "productCode": "9900015729",
           "price": 42.8
-        }
-      ],
-      "storeCount": 2
-    },
-    {
-      "name": "好好吃饭一人食",
-      "price": null,
-      "priceRange": null,
-      "category": "精选单人餐",
-      "tags": [
-        "上新",
-        "整整五件套"
-      ],
-      "variants": null,
-      "stores": [
-        {
-          "code": "1421180",
-          "name": "麦当劳深圳华强北茂业餐厅",
-          "distance": 127,
-          "address": "华强北路与振兴路交汇处东方时代广场（以下简称“建筑物”）的一部分，具体为负101，即-1层B01019X号商铺",
-          "productCode": "517042",
-          "price": null
-        },
-        {
-          "code": "1420077",
-          "name": "麦当劳深圳华强北餐厅",
-          "distance": 430,
-          "address": "华强北上步工业区102栋部分一层、部分二层",
-          "productCode": "517042",
-          "price": null
         }
       ],
       "storeCount": 2
