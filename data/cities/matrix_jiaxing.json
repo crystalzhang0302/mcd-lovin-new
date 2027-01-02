@@ -3,7 +3,7 @@
     "date": "2027-01-02",
     "city": "嘉兴市",
     "anchor": "月河历史街区",
-    "generatedAt": "2027-01-02 03:17:41",
+    "generatedAt": "2027-01-02 09:49:48",
     "stores": [
       {
         "code": "3330756",
@@ -914,7 +914,7 @@
     },
     {
       "name": "蘸酱BFF四宫格小食盘",
-      "price": 43.3,
+      "price": 42.8,
       "priceRange": null,
       "category": "蘸酱炸鸡",
       "tags": [
@@ -929,7 +929,7 @@
           "distance": 251,
           "address": "华庭街购物中心N区营业用房N118、N233号商铺",
           "productCode": "9900015729",
-          "price": 43.3
+          "price": 42.8
         },
         {
           "code": "3330325",
@@ -937,7 +937,7 @@
           "distance": 1316,
           "address": "禾兴南路520号",
           "productCode": "9900015729",
-          "price": 43.3
+          "price": 42.8
         },
         {
           "code": "3330749",
@@ -945,7 +945,7 @@
           "distance": 2408,
           "address": "中山东路",
           "productCode": "9900015729",
-          "price": 43.3
+          "price": 42.8
         },
         {
           "code": "3330225",
@@ -953,7 +953,7 @@
           "distance": 2959,
           "address": "中山西路50号",
           "productCode": "9900015729",
-          "price": 43.3
+          "price": 42.8
         },
         {
           "code": "3330625",
@@ -961,7 +961,7 @@
           "distance": 3476,
           "address": "东栅街道合乐城B区内一层 B-129B号 ",
           "productCode": "9900015729",
-          "price": 43.3
+          "price": 42.8
         }
       ],
       "storeCount": 5
