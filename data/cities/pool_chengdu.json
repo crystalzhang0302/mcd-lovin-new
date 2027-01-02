@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 10:16:02",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02 03:06:34",
+  "date": "2027-01-02",
   "anchor": {
     "city": "成都市",
     "keyword": "春熙路"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 115,
-    "tagged_new": 20,
+    "menu_total": 130,
+    "tagged_new": 23,
     "non_food_dropped": 0,
-    "food_new": 20,
-    "after_fold": 20
+    "food_new": 23,
+    "after_fold": 23
   },
   "dropped_non_food": [],
   "pool": [
@@ -111,6 +111,17 @@
       ]
     },
     {
+      "code": "9900016940",
+      "name": "蘸酱麦麦脆汁鸡",
+      "price_fen": 1800,
+      "price_yuan": 18.0,
+      "category": "蘸酱炸鸡",
+      "tags": [
+        "蘸酱炸鸡",
+        "蘸酱炸鸡上新"
+      ]
+    },
+    {
       "code": "9900015729",
       "name": "蘸酱BFF四宫格小食盘",
       "price_fen": 4280,
@@ -122,6 +133,18 @@
       ]
     },
     {
+      "code": "1406",
+      "name": "板烧鸡腿堡",
+      "price_fen": 2350,
+      "price_yuan": 23.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "上新",
+        "板烧滋滋",
+        "多汁惹味"
+      ]
+    },
+    {
       "code": "515295",
       "name": "双层脆鸡堡",
       "price_fen": 2350,
@@ -130,6 +153,18 @@
       "tags": [
         "上新",
         "特惠"
+      ]
+    },
+    {
+      "code": "9900005462",
+      "name": "板烧鸡腿堡三件套",
+      "price_fen": 3450,
+      "price_yuan": 34.5,
+      "category": "鸡肉汉堡/卷",
+      "tags": [
+        "套餐",
+        "新升级",
+        "更多汁"
       ]
     },
     {

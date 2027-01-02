@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 10:23:30",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02 03:13:12",
+  "date": "2027-01-02",
   "anchor": {
     "city": "重庆市",
     "keyword": "解放碑"
@@ -14,30 +14,16 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 107,
-    "tagged_new": 13,
+    "menu_total": 98,
+    "tagged_new": 10,
     "non_food_dropped": 1,
-    "food_new": 12,
-    "after_fold": 11
+    "food_new": 9,
+    "after_fold": 9
   },
   "dropped_non_food": [
     "旋旋星愿贴"
   ],
   "pool": [
-    {
-      "code": "9900016953",
-      "name": "蘸酱BFF四宫格小食盘",
-      "price_fen": 6350,
-      "price_yuan": 63.5,
-      "category": "金品季",
-      "tags": [
-        "蘸酱炸鸡新吃法"
-      ],
-      "variants": [
-        "蘸酱BFF四宫格小食盘",
-        "蘸酱BFF四宫格小食盘"
-      ]
-    },
     {
       "code": "9900017232",
       "name": "脆皮芝心金牛堡三件套",
@@ -69,17 +55,6 @@
       "tags": [
         "上新",
         "含真实蓝莓果粒"
-      ]
-    },
-    {
-      "code": "9900016941",
-      "name": "蘸酱麦辣鸡翅",
-      "price_fen": 1850,
-      "price_yuan": 18.5,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
       ]
     },
     {

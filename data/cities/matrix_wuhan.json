@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "city": "武汉市",
     "anchor": "江汉路",
-    "generatedAt": "2027-01-01 10:23:02",
+    "generatedAt": "2027-01-02 03:12:54",
     "stores": [
       {
         "code": "1960008",
@@ -1079,7 +1079,7 @@
     },
     {
       "name": "麦麦周末笔记本（奶昔大哥款）",
-      "price": null,
+      "price": 34.9,
       "priceRange": null,
       "category": "小食甜品/其他",
       "tags": [
@@ -1088,12 +1088,20 @@
       "variants": null,
       "stores": [
         {
+          "code": "1960008",
+          "name": "麦当劳武汉HAPPY站台餐厅(江汉路地铁H出口)",
+          "distance": 144,
+          "address": "中山大道888号新佳丽广场负一楼happy站台",
+          "productCode": "522183",
+          "price": 34.9
+        },
+        {
           "code": "1960138",
           "name": "麦当劳武汉江汉路大汉口餐厅",
           "distance": 149,
           "address": "水塔街中山大道539号",
           "productCode": "522183",
-          "price": null
+          "price": 34.9
         },
         {
           "code": "1960073",
@@ -1101,7 +1109,7 @@
           "distance": 169,
           "address": "花楼街198号宝利金国际广场二期四座一层１－２号，二层１－４、30-34号商铺",
           "productCode": "522183",
-          "price": null
+          "price": 34.9
         },
         {
           "code": "1960327",
@@ -1109,10 +1117,10 @@
           "distance": 348,
           "address": "江汉路118号港澳中心一层L104、二层L203号商铺",
           "productCode": "522183",
-          "price": null
+          "price": 34.9
         }
       ],
-      "storeCount": 3
+      "storeCount": 4
     }
   ]
 }

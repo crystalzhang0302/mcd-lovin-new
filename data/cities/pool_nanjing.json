@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 10:19:54",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02 03:09:59",
+  "date": "2027-01-02",
   "anchor": {
     "city": "南京市",
     "keyword": "新街口"
@@ -10,15 +10,15 @@
     "storeName": "麦当劳南京新百餐厅",
     "address": "中山南路1号A座负一层G-A-025号商铺",
     "distance_m": 182,
-    "businessStartTime": "08:00",
+    "businessStartTime": "07:30",
     "businessEndTime": "22:00"
   },
   "stats": {
-    "menu_total": 141,
-    "tagged_new": 21,
+    "menu_total": 147,
+    "tagged_new": 20,
     "non_food_dropped": 0,
-    "food_new": 20,
-    "after_fold": 19
+    "food_new": 19,
+    "after_fold": 18
   },
   "dropped_non_food": [],
   "pool": [
@@ -85,17 +85,6 @@
       "name": "蘸酱麦辣鸡翅",
       "price_fen": 1750,
       "price_yuan": 17.5,
-      "category": "蘸酱炸鸡",
-      "tags": [
-        "蘸酱炸鸡",
-        "蘸酱炸鸡上新"
-      ]
-    },
-    {
-      "code": "9900016940",
-      "name": "蘸酱麦麦脆汁鸡",
-      "price_fen": 1800,
-      "price_yuan": 18.0,
       "category": "蘸酱炸鸡",
       "tags": [
         "蘸酱炸鸡",

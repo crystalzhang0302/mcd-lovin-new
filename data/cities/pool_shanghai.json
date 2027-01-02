@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 10:08:27",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02 02:59:49",
+  "date": "2027-01-02",
   "anchor": {
     "city": "上海市",
     "keyword": "人民广场"
@@ -14,7 +14,7 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 143,
+    "menu_total": 144,
     "tagged_new": 23,
     "non_food_dropped": 0,
     "food_new": 22,

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 10:21:51",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02 03:11:51",
+  "date": "2027-01-02",
   "anchor": {
     "city": "武汉市",
     "keyword": "江汉路"
@@ -14,11 +14,11 @@
     "businessEndTime": "23:59"
   },
   "stats": {
-    "menu_total": 131,
-    "tagged_new": 23,
+    "menu_total": 133,
+    "tagged_new": 24,
     "non_food_dropped": 3,
-    "food_new": 19,
-    "after_fold": 19
+    "food_new": 20,
+    "after_fold": 20
   },
   "dropped_non_food": [
     "麦当劳限定丝巾",
@@ -214,6 +214,16 @@
       "tags": [
         "上新",
         "港味加倍"
+      ]
+    },
+    {
+      "code": "522183",
+      "name": "麦麦周末笔记本（奶昔大哥款）",
+      "price_fen": 3490,
+      "price_yuan": 34.9,
+      "category": "小食甜品/其他",
+      "tags": [
+        "上新"
       ]
     },
     {
